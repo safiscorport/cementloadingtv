@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:49:39+08:00",
+  "updated_at": "2026-11-29T06:33:36+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,40 +11,40 @@
       "balance": 35240,
       "progress": 0.4126666666666667,
       "stockpile": 80,
-      "time": "16:00",
-      "remarks": "LOADING SLING S31",
+      "time": "05:30",
+      "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "CRANE 2",
-      "activity_time": "06:49"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 2",
       "vessel": "LADY OF CONFIDENCE",
       "voyage": 2,
       "booking": 55000,
-      "dispatch": 42000,
-      "loaded": 40000,
-      "balance": 15000,
-      "progress": 0.7272727272727273,
-      "stockpile": 2000,
-      "time": "14:53",
-      "remarks": "LOADING SLING P15",
+      "dispatch": 43000,
+      "loaded": 42000,
+      "balance": 13000,
+      "progress": 0.7636363636363637,
+      "stockpile": 1000,
+      "time": "03:30",
+      "remarks": "LOADING P19 SLING BAGS",
       "equipment": "0",
-      "activity_time": "07:56"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 3",
       "vessel": "EFG 8",
       "voyage": 8,
       "booking": 50000,
-      "dispatch": 25000,
-      "loaded": 24000,
-      "balance": 26000,
-      "progress": 0.48,
-      "stockpile": 1000,
-      "time": "21:04",
-      "remarks": "LOADING S15 SLING BAGS",
+      "dispatch": 26000,
+      "loaded": 26000,
+      "balance": 24000,
+      "progress": 0.52,
+      "stockpile": 0,
+      "time": "05:30",
+      "remarks": "VESSEL CLOSE /  RAIN",
       "equipment": "FL 2",
-      "activity_time": "01:45"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 4",
@@ -52,14 +52,14 @@
       "voyage": 13,
       "booking": 40000,
       "dispatch": 2000,
-      "loaded": 0,
-      "balance": 40000,
-      "progress": 0,
-      "stockpile": 2000,
-      "time": "14:14",
-      "remarks": "DOCKED & SECURED",
+      "loaded": 2000,
+      "balance": 38000,
+      "progress": 0.05,
+      "stockpile": 0,
+      "time": "04:05",
+      "remarks": "LOADING S61 TONNER BAGS",
       "equipment": "0",
-      "activity_time": "08:35"
+      "activity_time": "02:28"
     },
     {
       "berth": "Berth 5",
@@ -67,14 +67,14 @@
       "voyage": 7,
       "booking": 50000,
       "dispatch": 23000,
-      "loaded": 15000,
-      "balance": 35000,
-      "progress": 0.3,
-      "stockpile": 8000,
-      "time": "21:34",
-      "remarks": "LOADING S41 TONNER BAGS",
+      "loaded": 20000,
+      "balance": 30000,
+      "progress": 0.4,
+      "stockpile": 3000,
+      "time": "05:00",
+      "remarks": "LOADING S44 TONNER BAGS",
       "equipment": "FL 1",
-      "activity_time": "01:15"
+      "activity_time": "01:33"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 18000,
       "progress": 0.25,
       "stockpile": 1000,
-      "time": "15:38",
-      "remarks": "WAITING  UCES PLASTADA",
+      "time": "05:30",
+      "remarks": "WAITING UCES PLASTADA",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 19000,
       "progress": 0.32142857142857145,
       "stockpile": 1000,
-      "time": "16:38",
-      "remarks": "LOADING SLING P 6",
+      "time": "05:20",
+      "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "06:11"
+      "activity_time": "01:13"
     },
     {
       "berth": "Berth 9",
@@ -127,14 +127,14 @@
       "voyage": 16,
       "booking": 26000,
       "dispatch": 19000,
-      "loaded": 18000,
-      "balance": 8000,
-      "progress": 0.6923076923076923,
-      "stockpile": 1000,
-      "time": "22:14",
-      "remarks": "LOADING S29 TONNER BAGS",
+      "loaded": 19000,
+      "balance": 7000,
+      "progress": 0.7307692307692307,
+      "stockpile": 0,
+      "time": "05:22",
+      "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "CRANE 3",
-      "activity_time": "00:35"
+      "activity_time": "01:11"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 333000,
-    "dispatch": 152840,
-    "loaded": 136760,
-    "balance": 196240,
-    "progress": 0.39795945720945725,
-    "stockpile": 16080
+    "dispatch": 154840,
+    "loaded": 148760,
+    "balance": 184240,
+    "progress": 0.4310626040626041,
+    "stockpile": 6080
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "22:49"
+      "activity_time": "06:33"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "22:49"
+      "activity_time": "06:33"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "22:49"
+    "activity_time": "06:33"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "22:49"
+    "activity_time": "06:33"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 1149050,
-      "September": 890885,
-      "daily": 27160
+      "September": 892885,
+      "daily": 29160
     },
     {
       "hauler": "LAPU-LAPU",
@@ -323,7 +323,7 @@
     {
       "month": "November",
       "y2025": 1014250,
-      "y2026": 1290810
+      "y2026": 1302810
     },
     {
       "month": "December",
@@ -333,7 +333,7 @@
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16121930
+    "y2026": 16133930
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 7000
+      "qty": 18000
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 14000
+      "volume": 5000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "UCES",
