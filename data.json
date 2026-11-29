@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:19:01+08:00",
+  "updated_at": "2026-11-29T22:27:50+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 35240,
       "progress": 0.4126666666666667,
       "stockpile": 2240,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "22:01",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:18"
+      "activity_time": "00:26"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "17:12",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 2",
-      "activity_time": "02:06"
+      "activity_time": "05:15"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 20000,
       "progress": 0.6,
       "stockpile": 8000,
-      "time": "13:00",
+      "time": "20:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 14",
-      "activity_time": "06:18"
+      "activity_time": "02:27"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "16:48",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:30"
+      "activity_time": "05:39"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 23000,
       "progress": 0.54,
       "stockpile": 7000,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "20:40",
+      "remarks": "LOADING TONNER",
       "equipment": "CRANE 4",
-      "activity_time": "00:18"
+      "activity_time": "01:47"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:33",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "02:45"
+      "activity_time": "05:54"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 18000,
       "progress": 0.35714285714285715,
       "stockpile": 1000,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "20:00",
+      "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "FL 2",
-      "activity_time": "00:18"
+      "activity_time": "02:27"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 6000,
       "progress": 0.7692307692307693,
       "stockpile": 2000,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "20:00",
+      "remarks": "HATCH REPAIR",
       "equipment": "0",
-      "activity_time": "00:18"
+      "activity_time": "02:27"
     },
     {
       "berth": "Berth 10",
@@ -157,23 +157,23 @@
       "voyage": 9,
       "booking": 0,
       "dispatch": 5000,
-      "loaded": 0,
-      "balance": 0,
+      "loaded": 2000,
+      "balance": -2000,
       "progress": 0,
-      "stockpile": 5000,
-      "time": "00:00",
-      "remarks": "-",
+      "stockpile": 3000,
+      "time": "21:34",
+      "remarks": "LOADING SLING S6",
       "equipment": "0",
-      "activity_time": "00:00"
+      "activity_time": "00:53"
     }
   ],
   "total": {
     "booking": 333000,
     "dispatch": 201000,
-    "loaded": 175760,
-    "balance": 157240,
+    "loaded": 177760,
+    "balance": 155240,
     "progress": 0.5139520063270063,
-    "stockpile": 25240
+    "stockpile": 23240
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:18"
+      "activity_time": "22:27"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:18"
+      "activity_time": "22:27"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:18"
+    "activity_time": "22:27"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:18"
+    "activity_time": "22:27"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 159490,
-      "September": 269555,
-      "daily": 6000
+      "September": 270555,
+      "daily": 7000
     },
     {
       "hauler": "UCES",
@@ -323,7 +323,7 @@
     {
       "month": "November",
       "y2025": 1014250,
-      "y2026": 1328810
+      "y2026": 1331810
     },
     {
       "month": "December",
@@ -333,7 +333,7 @@
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16159930
+    "y2026": 16162930
   },
   "daily_production": [
     {
@@ -342,7 +342,7 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 0
+      "qty": 2000
     }
   ],
   "trucking_stockpile": [
