@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:32:05+08:00",
+  "updated_at": "2026-11-29T19:18:12+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "WAITING SHORECRANE",
       "equipment": "0",
-      "activity_time": "09:31"
+      "activity_time": "11:17"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 6000,
       "progress": 0.8909090909090909,
       "stockpile": 0,
-      "time": "16:47",
-      "remarks": "LOADING POUCH S35",
+      "time": "17:12",
+      "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 2",
-      "activity_time": "00:44"
+      "activity_time": "02:05"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "13:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 14",
-      "activity_time": "04:31"
+      "activity_time": "06:17"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 35000,
       "progress": 0.125,
       "stockpile": 0,
-      "time": "16:25",
-      "remarks": "LOADING TONNER S19",
+      "time": "16:48",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:06"
+      "activity_time": "02:29"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 23000,
       "progress": 0.54,
       "stockpile": 7000,
-      "time": "16:53",
-      "remarks": "LOADING TONNER S8",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "CRANE 4",
-      "activity_time": "00:38"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:33",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "00:58"
+      "activity_time": "02:44"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 18000,
       "progress": 0.35714285714285715,
       "stockpile": 1000,
-      "time": "08:11",
-      "remarks": "WAITING MATERIAL",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "FL 2",
-      "activity_time": "09:20"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 6000,
       "progress": 0.7692307692307693,
       "stockpile": 2000,
-      "time": "17:00",
-      "remarks": "LOADING POZZOLAN P12",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:31"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:31"
+      "activity_time": "19:17"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "17:31"
+      "activity_time": "19:17"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:31"
+    "activity_time": "19:17"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:31"
+    "activity_time": "19:17"
   },
   "trucking": [
     {
