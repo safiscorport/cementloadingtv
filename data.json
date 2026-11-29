@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:48:17+08:00",
+  "updated_at": "2026-11-29T09:30:13+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 35240,
       "progress": 0.4126666666666667,
       "stockpile": 80,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "08:00",
+      "remarks": "WAITING STEVEDORE",
       "equipment": "CRANE 2",
-      "activity_time": "02:18"
+      "activity_time": "01:29"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 13000,
       "progress": 0.7636363636363637,
       "stockpile": 1000,
-      "time": "03:30",
-      "remarks": "LOADING P19 SLING BAGS",
+      "time": "08:00",
+      "remarks": "STEVEDORE REPILE",
       "equipment": "0",
-      "activity_time": "04:18"
+      "activity_time": "01:29"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 24000,
       "progress": 0.52,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE /  RAIN",
+      "time": "07:30",
+      "remarks": "LOADING SLING",
       "equipment": "FL 2",
-      "activity_time": "02:18"
+      "activity_time": "01:59"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 38000,
       "progress": 0.05,
       "stockpile": 0,
-      "time": "04:05",
-      "remarks": "LOADING S61 TONNER BAGS",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "03:43"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 30000,
       "progress": 0.4,
       "stockpile": 3000,
-      "time": "05:00",
-      "remarks": "LOADING S44 TONNER BAGS",
+      "time": "07:30",
+      "remarks": "LOADING TONNER",
       "equipment": "FL 1",
-      "activity_time": "02:48"
+      "activity_time": "01:59"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 18000,
       "progress": 0.25,
       "stockpile": 1000,
-      "time": "05:30",
-      "remarks": "WAITING UCES PLASTADA",
+      "time": "07:30",
+      "remarks": "LOADING SLING",
       "equipment": "0",
-      "activity_time": "02:18"
+      "activity_time": "01:59"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 19000,
       "progress": 0.32142857142857145,
       "stockpile": 1000,
-      "time": "05:20",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "07:30",
+      "remarks": "LOADING SLING",
       "equipment": "0",
-      "activity_time": "02:28"
+      "activity_time": "01:59"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 7000,
       "progress": 0.7307692307692307,
       "stockpile": 0,
-      "time": "05:22",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "08:00",
+      "remarks": "WAITING STEVEDORE",
       "equipment": "CRANE 3",
-      "activity_time": "02:26"
+      "activity_time": "01:29"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "07:48"
+      "activity_time": "09:29"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "07:48"
+      "activity_time": "09:29"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:48"
+    "activity_time": "09:29"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:48"
+    "activity_time": "09:29"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 1149050,
       "September": 892885,
-      "daily": 29160
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -248,19 +248,19 @@
       "hauler": "PTMS",
       "August": 159490,
       "September": 263555,
-      "daily": 8080
+      "daily": "-"
     },
     {
       "hauler": "UCES",
       "August": "-",
       "September": 6000,
-      "daily": 1000
+      "daily": "-"
     },
     {
       "hauler": "APLUS",
       "August": 43975,
       "September": 83240,
-      "daily": 3080
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,11 +338,11 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 30320
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 18000
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "0",
-    "checker": "TORRES, JOSE RICHIE",
-    "pmc": "VICKY/EBOY",
+    "supervisor": "BERNABE,A",
+    "checker": "DALUSA / OBIAL",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 3,
     "forklifts": 7,
-    "stevedores": 47
+    "stevedores": 0
   }
 }
