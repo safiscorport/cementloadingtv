@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:22:35+08:00",
+  "updated_at": "2026-11-29T17:24:54+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "WAITING SHORECRANE",
       "equipment": "0",
-      "activity_time": "09:22"
+      "activity_time": "09:24"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "16:47",
       "remarks": "LOADING POUCH S35",
       "equipment": "CRANE 2",
-      "activity_time": "00:35"
+      "activity_time": "00:37"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "13:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 14",
-      "activity_time": "04:22"
+      "activity_time": "04:24"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "16:25",
       "remarks": "LOADING TONNER S19",
       "equipment": "0",
-      "activity_time": "00:57"
+      "activity_time": "00:59"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "16:53",
       "remarks": "LOADING TONNER S8",
       "equipment": "CRANE 4",
-      "activity_time": "00:29"
+      "activity_time": "00:31"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:33",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "00:49"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "08:11",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "09:11"
+      "activity_time": "09:13"
     },
     {
       "berth": "Berth 9",
       "vessel": "NAPOLI",
       "voyage": 16,
       "booking": 26000,
-      "dispatch": 21000,
-      "loaded": 19000,
-      "balance": 7000,
-      "progress": 0.7307692307692307,
+      "dispatch": 22000,
+      "loaded": 20000,
+      "balance": 6000,
+      "progress": 0.7692307692307693,
       "stockpile": 2000,
-      "time": "08:00",
-      "remarks": "WAITING SHORECRANE ASSIST",
+      "time": "17:00",
+      "remarks": "LOADING POZZOLAN P12",
       "equipment": "0",
-      "activity_time": "09:22"
+      "activity_time": "00:24"
     },
     {
       "berth": "Berth 10",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 333000,
-    "dispatch": 200000,
-    "loaded": 174760,
-    "balance": 158240,
-    "progress": 0.509144314019314,
+    "dispatch": 201000,
+    "loaded": 175760,
+    "balance": 157240,
+    "progress": 0.5139520063270063,
     "stockpile": 25240
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:22"
+      "activity_time": "17:24"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "17:22"
+      "activity_time": "17:24"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:22"
+    "activity_time": "17:24"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:22"
+    "activity_time": "17:24"
   },
   "trucking": [
     {
@@ -338,7 +338,7 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 26000
+      "qty": 27000
     },
     {
       "shift": "2ND SHIFT",
