@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:09:49+08:00",
+  "updated_at": "2026-11-30T04:10:58+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "22:01",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "06:08"
+      "activity_time": "06:09"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "17:12",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 2",
-      "activity_time": "10:57"
+      "activity_time": "10:58"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "20:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 14",
-      "activity_time": "08:09"
+      "activity_time": "08:10"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "16:48",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "11:21"
+      "activity_time": "11:22"
     },
     {
       "berth": "Berth 5",
@@ -67,14 +67,14 @@
       "voyage": 7,
       "booking": 50000,
       "dispatch": 36000,
-      "loaded": 31000,
-      "balance": 19000,
-      "progress": 0.62,
-      "stockpile": 5000,
+      "loaded": 34000,
+      "balance": 16000,
+      "progress": 0.68,
+      "stockpile": 2000,
       "time": "03:02",
       "remarks": "LOADING TONNER S30",
       "equipment": "CRANE 4",
-      "activity_time": "01:07"
+      "activity_time": "01:08"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:33",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "11:36"
+      "activity_time": "11:37"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "20:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "FL 2",
-      "activity_time": "08:09"
+      "activity_time": "08:10"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "23:25",
       "remarks": "LOADING TONNER P5",
       "equipment": "0",
-      "activity_time": "04:44"
+      "activity_time": "04:45"
     },
     {
       "berth": "Berth 10",
@@ -164,16 +164,16 @@
       "time": "21:57",
       "remarks": "VESSE CRANE OPTR TAKE REST",
       "equipment": "0",
-      "activity_time": "06:12"
+      "activity_time": "06:13"
     }
   ],
   "total": {
     "booking": 333000,
     "dispatch": 207160,
-    "loaded": 188080,
-    "balance": 144920,
-    "progress": 0.5425673909423909,
-    "stockpile": 19080
+    "loaded": 191080,
+    "balance": 141920,
+    "progress": 0.550067390942391,
+    "stockpile": 16080
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "04:09"
+      "activity_time": "04:10"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "04:09"
+      "activity_time": "04:10"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "04:09"
+    "activity_time": "04:10"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "04:09"
+    "activity_time": "04:10"
   },
   "trucking": [
     {
@@ -323,7 +323,7 @@
     {
       "month": "November",
       "y2025": 1014250,
-      "y2026": 1342130
+      "y2026": 1345130
     },
     {
       "month": "December",
@@ -333,7 +333,7 @@
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16173250
+    "y2026": 16176250
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 12320
+      "qty": 15320
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 19000
+      "volume": 17000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "UCES",
