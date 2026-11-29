@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:58:51+08:00",
+  "updated_at": "2026-11-29T10:32:47+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "WAITING SHORECRANE",
       "equipment": "0",
-      "activity_time": "01:58"
+      "activity_time": "02:32"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 13000,
       "progress": 0.7636363636363637,
       "stockpile": 1000,
-      "time": "08:00",
-      "remarks": "STEVEDORE REPILE",
+      "time": "09:48",
+      "remarks": "LOADING SLING S43",
       "equipment": "CRANE 2",
-      "activity_time": "01:58"
+      "activity_time": "00:44"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 24000,
       "progress": 0.52,
       "stockpile": 4000,
-      "time": "07:30",
-      "remarks": "LOADING SLING",
+      "time": "09:04",
+      "remarks": "LOADING SLING P14",
       "equipment": "FL 14",
-      "activity_time": "02:28"
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:58"
+      "activity_time": "03:32"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 30000,
       "progress": 0.4,
       "stockpile": 7000,
-      "time": "07:30",
-      "remarks": "LOADING TONNER",
+      "time": "09:08",
+      "remarks": "LOADING TONNER S19",
       "equipment": "CRANE 4",
-      "activity_time": "02:28"
+      "activity_time": "01:24"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 18000,
       "progress": 0.25,
       "stockpile": 1000,
-      "time": "07:30",
-      "remarks": "LOADING SLING",
+      "time": "08:53",
+      "remarks": "LOADING POZZOLAN U3",
       "equipment": "FL 1",
-      "activity_time": "02:28"
+      "activity_time": "01:39"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 19000,
       "progress": 0.32142857142857145,
       "stockpile": 1000,
-      "time": "07:30",
-      "remarks": "LOADING SLING",
+      "time": "08:11",
+      "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "02:28"
+      "activity_time": "02:21"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "08:00",
       "remarks": "WAITING STEVEDORE",
       "equipment": "0",
-      "activity_time": "01:58"
+      "activity_time": "02:32"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:58"
+      "activity_time": "10:32"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "09:58"
+      "activity_time": "10:32"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:58"
+    "activity_time": "10:32"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:58"
+    "activity_time": "10:32"
   },
   "trucking": [
     {
