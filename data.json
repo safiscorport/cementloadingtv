@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:50:42+08:00",
+  "updated_at": "2026-11-30T02:01:21+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "22:01",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:49"
+      "activity_time": "04:00"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "17:12",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 2",
-      "activity_time": "06:38"
+      "activity_time": "08:49"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "20:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 14",
-      "activity_time": "03:50"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "16:48",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:02"
+      "activity_time": "09:13"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 20000,
       "progress": 0.6,
       "stockpile": 5000,
-      "time": "21:25",
-      "remarks": "LOADING TONNER P19",
+      "time": "23:11",
+      "remarks": "LOADING TONNER S15",
       "equipment": "CRANE 4",
-      "activity_time": "02:25"
+      "activity_time": "02:50"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:33",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "07:17"
+      "activity_time": "09:28"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "20:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "FL 2",
-      "activity_time": "03:50"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 6000,
       "progress": 0.7692307692307693,
       "stockpile": 2000,
-      "time": "20:00",
-      "remarks": "HATCH REPAIR",
+      "time": "23:25",
+      "remarks": "LOADING TONNER P5",
       "equipment": "0",
-      "activity_time": "03:50"
+      "activity_time": "02:36"
     },
     {
       "berth": "Berth 10",
@@ -164,7 +164,7 @@
       "time": "21:57",
       "remarks": "VESSE CRANE OPTR TAKE REST",
       "equipment": "0",
-      "activity_time": "01:53"
+      "activity_time": "04:04"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "23:50"
+      "activity_time": "02:01"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "23:50"
+      "activity_time": "02:01"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "23:50"
+    "activity_time": "02:01"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "23:50"
+    "activity_time": "02:01"
   },
   "trucking": [
     {
