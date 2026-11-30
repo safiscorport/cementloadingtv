@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:32:32+08:00",
+  "updated_at": "2026-11-30T19:37:14+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,22 +14,22 @@
       "time": "19:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:32"
+      "activity_time": "00:36"
     },
     {
       "berth": "Berth 2",
-      "vessel": "LADY OF CONFIDENCE",
-      "voyage": 2,
-      "booking": 55000,
-      "dispatch": 55000,
-      "loaded": 55000,
-      "balance": 0,
-      "progress": 1,
+      "vessel": "INFINITY 8",
+      "voyage": 9,
+      "booking": 45000,
+      "dispatch": 5000,
+      "loaded": 5000,
+      "balance": 40000,
+      "progress": 0.1111111111111111,
       "stockpile": 0,
       "time": "16:02",
       "remarks": "COMPLETE LOADING",
-      "equipment": "CRANE 2",
-      "activity_time": "03:30"
+      "equipment": "0",
+      "activity_time": "03:34"
     },
     {
       "berth": "Berth 3",
@@ -59,7 +59,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:32"
+      "activity_time": "00:36"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "KY TOOLBOX",
       "equipment": "CRANE 4",
-      "activity_time": "00:32"
+      "activity_time": "00:36"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "19:00",
       "remarks": "KY TOOLBOX",
       "equipment": "FL 1",
-      "activity_time": "00:32"
+      "activity_time": "00:36"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "19:00",
       "remarks": "KY TOOLBOX",
       "equipment": "FL 2",
-      "activity_time": "00:32"
+      "activity_time": "00:36"
     },
     {
       "berth": "Berth 9",
-      "vessel": "NAPOLI",
-      "voyage": 16,
-      "booking": 26000,
-      "dispatch": 26000,
-      "loaded": 26000,
+      "vessel": "LADY OF DIVINE GRACE",
+      "voyage": 12,
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
       "time": "14:18",
       "remarks": "COMPLETE LOADING",
-      "equipment": "CRANE 3",
-      "activity_time": "05:14"
+      "equipment": "0",
+      "activity_time": "05:18"
     },
     {
       "berth": "Berth 10",
@@ -153,26 +153,26 @@
     },
     {
       "berth": "Jetty",
-      "vessel": "INFINITY 8",
-      "voyage": 9,
-      "booking": 45000,
-      "dispatch": 5000,
-      "loaded": 5000,
-      "balance": 40000,
-      "progress": 0.1111111111111111,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
       "stockpile": 0,
       "time": "19:00",
       "remarks": "VESSEL SHIFTING TO BERTH 2",
       "equipment": "0",
-      "activity_time": "00:32"
+      "activity_time": "00:36"
     }
   ],
   "total": {
-    "booking": 378000,
-    "dispatch": 232640,
-    "loaded": 224560,
+    "booking": 297000,
+    "dispatch": 151640,
+    "loaded": 143560,
     "balance": 153440,
-    "progress": 0.5805520282186949,
+    "progress": 0.4607097505668934,
     "stockpile": 8080
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:32"
+      "activity_time": "19:36"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:32"
+      "activity_time": "19:36"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:32"
+    "activity_time": "19:36"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:32"
+    "activity_time": "19:36"
   },
   "trucking": [
     {
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 12080
+      "volume": 8080
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "UCES",
