@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:12:53+08:00",
+  "updated_at": "2026-11-30T17:15:12+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:42"
+      "activity_time": "05:44"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "15:37",
       "remarks": "LOADING P19 SLING BAGS",
       "equipment": "CRANE 2",
-      "activity_time": "01:35"
+      "activity_time": "01:37"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "14:40",
       "remarks": "LOADING S54 LOOSEBAG",
       "equipment": "FL 14",
-      "activity_time": "02:32"
+      "activity_time": "02:34"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "11:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:42"
+      "activity_time": "05:44"
     },
     {
       "berth": "Berth 5",
       "vessel": "EFG 7",
       "voyage": 7,
       "booking": 50000,
-      "dispatch": 42000,
-      "loaded": 40000,
-      "balance": 10000,
-      "progress": 0.8,
-      "stockpile": 2000,
-      "time": "15:01",
-      "remarks": "LOADING S29 TONNER BAGS",
+      "dispatch": 43000,
+      "loaded": 42000,
+      "balance": 8000,
+      "progress": 0.84,
+      "stockpile": 1000,
+      "time": "17:00",
+      "remarks": "LOADING S41 TONNER BAS",
       "equipment": "CRANE 4",
-      "activity_time": "02:11"
+      "activity_time": "00:14"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:50",
       "remarks": "LOADING U3 SLING BAGS",
       "equipment": "FL 1",
-      "activity_time": "00:22"
+      "activity_time": "00:24"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "05:42"
+      "activity_time": "05:44"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "14:18",
       "remarks": "LOADING S32 TONNER BAGS",
       "equipment": "CRANE 3",
-      "activity_time": "02:54"
+      "activity_time": "02:56"
     },
     {
       "berth": "Berth 10",
@@ -164,16 +164,16 @@
       "time": "11:30",
       "remarks": "BUNKERING",
       "equipment": "0",
-      "activity_time": "05:42"
+      "activity_time": "05:44"
     }
   ],
   "total": {
     "booking": 378000,
-    "dispatch": 227400,
-    "loaded": 212160,
-    "balance": 165840,
-    "progress": 0.5547046657046657,
-    "stockpile": 15240
+    "dispatch": 228400,
+    "loaded": 214160,
+    "balance": 163840,
+    "progress": 0.5591491101491101,
+    "stockpile": 14240
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:12"
+      "activity_time": "17:14"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "17:12"
+      "activity_time": "17:14"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:12"
+    "activity_time": "17:14"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:12"
+    "activity_time": "17:14"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 1149050,
-      "September": 945285,
-      "daily": 11160
+      "September": 946285,
+      "daily": 12160
     },
     {
       "hauler": "LAPU-LAPU",
@@ -323,7 +323,7 @@
     {
       "month": "November",
       "y2025": 1014250,
-      "y2026": 1366210
+      "y2026": 1368210
     },
     {
       "month": "December",
@@ -333,12 +333,12 @@
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16197330
+    "y2026": 16199330
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 16000
+      "qty": 18000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 15160
+      "volume": 14160
     },
     {
       "client": "LAPU-LAPU",
