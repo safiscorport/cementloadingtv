@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:42:14+08:00",
+  "updated_at": "2026-12-01T15:48:24+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:25",
       "remarks": "LOADING U3 SLING BAGS",
       "equipment": "0",
-      "activity_time": "05:17"
+      "activity_time": "05:23"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "10:49",
       "remarks": "LOADING S41 TONNER BAGS",
       "equipment": "0",
-      "activity_time": "04:53"
+      "activity_time": "04:59"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "09:45",
       "remarks": "LOADING P19 SLING BAGS",
       "equipment": "FL 1",
-      "activity_time": "05:57"
+      "activity_time": "06:03"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "10:36",
       "remarks": "LOADING A1 TONNER BAGS",
       "equipment": "0",
-      "activity_time": "05:06"
+      "activity_time": "05:12"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "COMPLETE LOAD",
       "equipment": "CRANE 4",
-      "activity_time": "08:42"
+      "activity_time": "08:48"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "10:44",
       "remarks": "LOADING S10 TONNER BAGS",
       "equipment": "0",
-      "activity_time": "04:58"
+      "activity_time": "05:04"
     },
     {
       "berth": "Berth 8",
       "vessel": "NIEVES",
       "voyage": 7,
       "booking": 28000,
-      "dispatch": 14000,
-      "loaded": 13000,
-      "balance": 15000,
-      "progress": 0.4642857142857143,
+      "dispatch": 16000,
+      "loaded": 15000,
+      "balance": 13000,
+      "progress": 0.5357142857142857,
       "stockpile": 1000,
       "time": "10:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:12"
+      "activity_time": "05:18"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "10:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:12"
+      "activity_time": "05:18"
     },
     {
       "berth": "Berth 10",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 314500,
-    "dispatch": 211200,
-    "loaded": 196120,
-    "balance": 118380,
-    "progress": 0.5677301587301588,
+    "dispatch": 213200,
+    "loaded": 198120,
+    "balance": 116380,
+    "progress": 0.5766587301587301,
     "stockpile": 15080
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "15:42"
+      "activity_time": "15:48"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "15:42"
+      "activity_time": "15:48"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:42"
+    "activity_time": "15:48"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:42"
+    "activity_time": "15:48"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 1080,
-      "daily": 1080
+      "September": 3080,
+      "daily": 3080
     },
     {
       "hauler": "UCES",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 5080
+      "y2026": 7080
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16262290
+    "y2026": 16264290
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 17240
+      "qty": 19240
     },
     {
       "shift": "2ND SHIFT",
