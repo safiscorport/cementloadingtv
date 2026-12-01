@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:51:34+08:00",
+  "updated_at": "2026-12-01T16:52:16+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -22,10 +22,10 @@
       "voyage": 9,
       "booking": 45000,
       "dispatch": 14000,
-      "loaded": 13000,
-      "balance": 32000,
-      "progress": 0.28888888888888886,
-      "stockpile": 1000,
+      "loaded": 14000,
+      "balance": 31000,
+      "progress": 0.3111111111111111,
+      "stockpile": 0,
       "time": "10:49",
       "remarks": "LOADING S41 TONNER BAGS",
       "equipment": "0",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 314500,
     "dispatch": 219360,
-    "loaded": 203120,
-    "balance": 111380,
-    "progress": 0.6004682539682539,
-    "stockpile": 16240
+    "loaded": 204120,
+    "balance": 110380,
+    "progress": 0.6032460317460316,
+    "stockpile": 15240
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 12080
+      "y2026": 13080
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16269290
+    "y2026": 16270290
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 24240
+      "qty": 25240
     },
     {
       "shift": "2ND SHIFT",
@@ -372,7 +372,7 @@
     },
     {
       "client": "FULACHE",
-      "volume": 1000
+      "volume": "-"
     }
   ],
   "status": {
