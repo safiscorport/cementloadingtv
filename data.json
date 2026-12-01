@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-01T17:34:40+08:00",
+  "updated_at": "2026-12-01T19:27:11+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "JOHANNAH 7",
       "voyage": 8,
       "booking": 60000,
-      "dispatch": 47440,
+      "dispatch": 48520,
       "loaded": 44200,
       "balance": 15800,
       "progress": 0.7366666666666667,
-      "stockpile": 3240,
+      "stockpile": 4320,
       "time": "16:12",
       "remarks": "LOADING SLING P12",
       "equipment": "0",
-      "activity_time": "01:22"
+      "activity_time": "03:14"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 9,
       "booking": 45000,
-      "dispatch": 14000,
+      "dispatch": 16000,
       "loaded": 14000,
       "balance": 31000,
       "progress": 0.3111111111111111,
-      "stockpile": 0,
+      "stockpile": 2000,
       "time": "10:49",
       "remarks": "LOADING S41 TONNER BAGS",
       "equipment": "0",
-      "activity_time": "06:45"
+      "activity_time": "08:37"
     },
     {
       "berth": "Berth 3",
@@ -44,22 +44,22 @@
       "time": "17:00",
       "remarks": "LOADING SLING S24",
       "equipment": "FL 1",
-      "activity_time": "00:34"
+      "activity_time": "02:26"
     },
     {
       "berth": "Berth 4",
       "vessel": "QUEEN CAROLYN",
       "voyage": 13,
       "booking": 40000,
-      "dispatch": 15000,
+      "dispatch": 18000,
       "loaded": 12000,
       "balance": 28000,
       "progress": 0.3,
-      "stockpile": 3000,
+      "stockpile": 6000,
       "time": "15:14",
       "remarks": "LOADING SS S25",
       "equipment": "0",
-      "activity_time": "02:20"
+      "activity_time": "04:12"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "COMPLETE LOAD",
       "equipment": "CRANE 4",
-      "activity_time": "10:34"
+      "activity_time": "12:26"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:30",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "01:04"
+      "activity_time": "02:56"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "16:45",
       "remarks": "LOADING SLING S29",
       "equipment": "0",
-      "activity_time": "00:49"
+      "activity_time": "02:41"
     },
     {
       "berth": "Berth 9",
       "vessel": "LADY OF DIVINE GRACE",
       "voyage": 12,
       "booking": 17500,
-      "dispatch": 3000,
+      "dispatch": 4000,
       "loaded": 2000,
       "balance": 15500,
       "progress": 0.11428571428571428,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "16:59",
       "remarks": "LOADING SLING S59",
       "equipment": "0",
-      "activity_time": "00:35"
+      "activity_time": "02:27"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 314500,
-    "dispatch": 223440,
+    "dispatch": 230520,
     "loaded": 211200,
     "balance": 103300,
     "progress": 0.6286507936507936,
-    "stockpile": 12240
+    "stockpile": 19320
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:34"
+      "activity_time": "19:26"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "17:34"
+      "activity_time": "19:26"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:34"
+    "activity_time": "19:26"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:34"
+    "activity_time": "19:26"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 18080,
-      "daily": 18080
+      "September": 24160,
+      "daily": 24160
     },
     {
       "hauler": "LAPU-LAPU",
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 1000,
-      "daily": 1000
+      "September": 2000,
+      "daily": 2000
     },
     {
       "hauler": "FULACHE",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 8080
+      "volume": 14160
     },
     {
       "client": "LAPU-LAPU",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": 1000
+      "volume": 2000
     },
     {
       "client": "FULACHE",
