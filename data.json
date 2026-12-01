@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:16:32+08:00",
+  "updated_at": "2026-12-01T21:17:01+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,7 +13,7 @@
       "stockpile": 4320,
       "time": "19:00",
       "remarks": "VESSEL CLOSED / RAIN",
-      "equipment": "0",
+      "equipment": "CRANE 2",
       "activity_time": "02:16"
     },
     {
@@ -43,7 +43,7 @@
       "stockpile": 2000,
       "time": "21:00",
       "remarks": "RESUME LOADING SLING",
-      "equipment": "FL 1",
+      "equipment": "CRANE 3",
       "activity_time": "00:16"
     },
     {
@@ -376,9 +376,9 @@
     }
   ],
   "status": {
-    "supervisor": "PELIMER,J",
-    "checker": "CANOY/OBIAL/TORRES",
-    "pmc": "VICKY/EBOY",
+    "supervisor": "BERNABE,A",
+    "checker": "DALUSA,E / TORREGOSA,J",
+    "pmc": "JOAN . WILLIAM",
     "cranes": 4,
     "forklifts": 6,
     "stevedores": 41
