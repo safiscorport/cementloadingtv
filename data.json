@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T13:40:48+08:00",
+  "updated_at": "2026-12-02T15:07:20+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "JOHANNAH 7",
       "voyage": 8,
       "booking": 60000,
-      "dispatch": 56080,
+      "dispatch": 56680,
       "loaded": 44200,
       "balance": 15800,
       "progress": 0.7366666666666667,
-      "stockpile": 11880,
+      "stockpile": 12480,
       "time": "13:00",
       "remarks": "HOLD BOOKING",
       "equipment": "CRANE 2",
-      "activity_time": "00:40"
+      "activity_time": "02:06"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "00:40"
+      "activity_time": "02:06"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "21:49",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "15:51"
+      "activity_time": "17:17"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "10:20",
       "remarks": "LOADING BB P15",
       "equipment": "FL 3",
-      "activity_time": "03:20"
+      "activity_time": "04:46"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "NEW DOCKING VESSEL",
       "equipment": "0",
-      "activity_time": "06:40"
+      "activity_time": "08:06"
     },
     {
       "berth": "Berth 6",
@@ -111,30 +111,30 @@
       "vessel": "NIEVES",
       "voyage": 7,
       "booking": 28000,
-      "dispatch": 27000,
+      "dispatch": 28000,
       "loaded": 23000,
       "balance": 5000,
       "progress": 0.8214285714285714,
-      "stockpile": 4000,
+      "stockpile": 5000,
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:40"
+      "activity_time": "02:06"
     },
     {
       "berth": "Berth 9",
       "vessel": "LADY OF DIVINE GRACE",
       "voyage": 12,
       "booking": 17500,
-      "dispatch": 9000,
+      "dispatch": 11000,
       "loaded": 7000,
       "balance": 10500,
       "progress": 0.4,
-      "stockpile": 2000,
+      "stockpile": 4000,
       "time": "13:00",
       "remarks": "WAITING PREMIUM",
       "equipment": "0",
-      "activity_time": "00:40"
+      "activity_time": "02:06"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 190500,
-    "dispatch": 147080,
+    "dispatch": 150680,
     "loaded": 118200,
     "balance": 72300,
     "progress": 0.5977301587301587,
-    "stockpile": 28880
+    "stockpile": 32480
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:40"
+      "activity_time": "15:06"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "13:40"
+      "activity_time": "15:06"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:40"
+    "activity_time": "15:06"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:40"
+    "activity_time": "15:06"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 46400,
-      "daily": 9160
+      "September": 47000,
+      "daily": 9760
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 19560,
-      "daily": 5240
+      "September": 22560,
+      "daily": 8240
     },
     {
       "hauler": "UCES",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 18400
+      "volume": 19000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 8480
+      "volume": 11480
     },
     {
       "client": "UCES",
