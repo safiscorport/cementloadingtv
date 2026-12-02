@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:05:21+08:00",
+  "updated_at": "2026-12-02T21:15:33+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,22 +14,22 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "CRANE 2",
-      "activity_time": "02:05"
+      "activity_time": "02:15"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 9,
       "booking": 45000,
-      "dispatch": 30000,
+      "dispatch": 31000,
       "loaded": 26000,
       "balance": 19000,
       "progress": 0.5777777777777777,
-      "stockpile": 4000,
+      "stockpile": 5000,
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "0",
-      "activity_time": "02:05"
+      "activity_time": "02:15"
     },
     {
       "berth": "Berth 3",
@@ -59,7 +59,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "CRANE 4",
-      "activity_time": "02:05"
+      "activity_time": "02:15"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "NEW DOCKING VESSEL",
       "equipment": "0",
-      "activity_time": "14:05"
+      "activity_time": "14:15"
     },
     {
       "berth": "Berth 6",
@@ -119,7 +119,7 @@
       "time": "17:07",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "03:58"
+      "activity_time": "04:08"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "20:10",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "00:55"
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 190500,
-    "dispatch": 160680,
+    "dispatch": 161680,
     "loaded": 134200,
     "balance": 56300,
     "progress": 0.7007460317460318,
-    "stockpile": 26480
+    "stockpile": 27480
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:05"
+      "activity_time": "21:15"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "21:05"
+      "activity_time": "21:15"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "21:05"
+    "activity_time": "21:15"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "21:05"
+    "activity_time": "21:15"
   },
   "trucking": [
     {
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 4000,
-      "daily": 2000
+      "September": 5000,
+      "daily": 3000
     },
     {
       "hauler": "FULACHE",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "FULACHE",
