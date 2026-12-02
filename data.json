@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:07:20+08:00",
+  "updated_at": "2026-12-02T15:10:59+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "13:00",
       "remarks": "HOLD BOOKING",
       "equipment": "CRANE 2",
-      "activity_time": "02:06"
+      "activity_time": "02:10"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "02:06"
+      "activity_time": "02:10"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "21:49",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "17:17"
+      "activity_time": "17:21"
     },
     {
       "berth": "Berth 4",
@@ -52,14 +52,14 @@
       "voyage": 13,
       "booking": 40000,
       "dispatch": 29000,
-      "loaded": 19000,
-      "balance": 21000,
-      "progress": 0.475,
-      "stockpile": 10000,
+      "loaded": 20000,
+      "balance": 20000,
+      "progress": 0.5,
+      "stockpile": 9000,
       "time": "10:20",
       "remarks": "LOADING BB P15",
       "equipment": "FL 3",
-      "activity_time": "04:46"
+      "activity_time": "04:50"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "NEW DOCKING VESSEL",
       "equipment": "0",
-      "activity_time": "08:06"
+      "activity_time": "08:10"
     },
     {
       "berth": "Berth 6",
@@ -112,14 +112,14 @@
       "voyage": 7,
       "booking": 28000,
       "dispatch": 28000,
-      "loaded": 23000,
-      "balance": 5000,
-      "progress": 0.8214285714285714,
-      "stockpile": 5000,
+      "loaded": 25000,
+      "balance": 3000,
+      "progress": 0.8928571428571429,
+      "stockpile": 3000,
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:06"
+      "activity_time": "02:10"
     },
     {
       "berth": "Berth 9",
@@ -127,14 +127,14 @@
       "voyage": 12,
       "booking": 17500,
       "dispatch": 11000,
-      "loaded": 7000,
-      "balance": 10500,
-      "progress": 0.4,
-      "stockpile": 4000,
+      "loaded": 8000,
+      "balance": 9500,
+      "progress": 0.45714285714285713,
+      "stockpile": 3000,
       "time": "13:00",
       "remarks": "WAITING PREMIUM",
       "equipment": "0",
-      "activity_time": "02:06"
+      "activity_time": "02:10"
     },
     {
       "berth": "Berth 10",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 190500,
     "dispatch": 150680,
-    "loaded": 118200,
-    "balance": 72300,
-    "progress": 0.5977301587301587,
-    "stockpile": 32480
+    "loaded": 122200,
+    "balance": 68300,
+    "progress": 0.6284444444444445,
+    "stockpile": 28480
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "15:06"
+      "activity_time": "15:10"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "15:06"
+      "activity_time": "15:10"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:06"
+    "activity_time": "15:10"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:06"
+    "activity_time": "15:10"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 46160
+      "y2026": 50160
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16308370
+    "y2026": 16312370
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 7000
+      "qty": 11000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 19000
+      "volume": 17000
     },
     {
       "client": "LAPU-LAPU",
@@ -368,11 +368,11 @@
     },
     {
       "client": "APLUS",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "FULACHE",
-      "volume": 1000
+      "volume": "-"
     }
   ],
   "status": {
