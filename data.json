@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:03:52+08:00",
+  "updated_at": "2026-12-02T21:05:21+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "CRANE 2",
-      "activity_time": "02:03"
+      "activity_time": "02:05"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "0",
-      "activity_time": "02:03"
+      "activity_time": "02:05"
     },
     {
       "berth": "Berth 3",
@@ -59,7 +59,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "CRANE 4",
-      "activity_time": "02:03"
+      "activity_time": "02:05"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "NEW DOCKING VESSEL",
       "equipment": "0",
-      "activity_time": "14:03"
+      "activity_time": "14:05"
     },
     {
       "berth": "Berth 6",
@@ -119,7 +119,7 @@
       "time": "17:07",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "03:56"
+      "activity_time": "03:58"
     },
     {
       "berth": "Berth 9",
@@ -127,14 +127,14 @@
       "voyage": 12,
       "booking": 17500,
       "dispatch": 14000,
-      "loaded": 8000,
-      "balance": 9500,
-      "progress": 0.45714285714285713,
-      "stockpile": 6000,
+      "loaded": 9000,
+      "balance": 8500,
+      "progress": 0.5142857142857142,
+      "stockpile": 5000,
       "time": "20:10",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "00:53"
+      "activity_time": "00:55"
     },
     {
       "berth": "Berth 10",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 190500,
     "dispatch": 160680,
-    "loaded": 133200,
-    "balance": 57300,
-    "progress": 0.6893174603174603,
-    "stockpile": 27480
+    "loaded": 134200,
+    "balance": 56300,
+    "progress": 0.7007460317460318,
+    "stockpile": 26480
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:03"
+      "activity_time": "21:05"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "21:03"
+      "activity_time": "21:05"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "21:03"
+    "activity_time": "21:05"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "21:03"
+    "activity_time": "21:05"
   },
   "trucking": [
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 61160
+      "y2026": 62160
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16323370
+    "y2026": 16324370
   },
   "daily_production": [
     {
@@ -342,7 +342,7 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 0
+      "qty": 1000
     }
   ],
   "trucking_stockpile": [
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 9480
+      "volume": 8480
     },
     {
       "client": "UCES",
