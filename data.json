@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:05:40+08:00",
+  "updated_at": "2026-12-02T11:06:50+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "JOHANNAH 7",
       "equipment": "CRANE 2",
-      "activity_time": "16:05"
+      "activity_time": "16:06"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "09:00",
       "remarks": "LOADING BB S1",
       "equipment": "FL 1",
-      "activity_time": "02:05"
+      "activity_time": "02:06"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "21:49",
       "remarks": "LOADING COMPLETE",
       "equipment": "CRANE 3",
-      "activity_time": "13:16"
+      "activity_time": "13:17"
     },
     {
       "berth": "Berth 4",
@@ -52,14 +52,14 @@
       "voyage": 13,
       "booking": 40000,
       "dispatch": 27000,
-      "loaded": 18000,
-      "balance": 22000,
-      "progress": 0.45,
-      "stockpile": 9000,
+      "loaded": 19000,
+      "balance": 21000,
+      "progress": 0.475,
+      "stockpile": 8000,
       "time": "10:20",
       "remarks": "LOADING BB P15",
       "equipment": "FL 3",
-      "activity_time": "00:45"
+      "activity_time": "00:46"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "COMPLETE LOAD",
       "equipment": "CRANE 4",
-      "activity_time": "04:05"
+      "activity_time": "04:06"
     },
     {
       "berth": "Berth 6",
@@ -112,14 +112,14 @@
       "voyage": 7,
       "booking": 28000,
       "dispatch": 23000,
-      "loaded": 22000,
-      "balance": 6000,
-      "progress": 0.7857142857142857,
-      "stockpile": 1000,
+      "loaded": 23000,
+      "balance": 5000,
+      "progress": 0.8214285714285714,
+      "stockpile": 0,
       "time": "10:40",
       "remarks": "LOADING SLING F2",
       "equipment": "0",
-      "activity_time": "00:25"
+      "activity_time": "00:26"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "03:54",
       "remarks": "LADY OF DIVINE GRACE",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "07:12"
     },
     {
       "berth": "Berth 10",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 314500,
     "dispatch": 258840,
-    "loaded": 240200,
-    "balance": 74300,
-    "progress": 0.7409920634920636,
-    "stockpile": 18640
+    "loaded": 242200,
+    "balance": 72300,
+    "progress": 0.7485813492063492,
+    "stockpile": 16640
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:05"
+      "activity_time": "11:06"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:05"
+      "activity_time": "11:06"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:05"
+    "activity_time": "11:06"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:05"
+    "activity_time": "11:06"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 44160
+      "y2026": 46160
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16306370
+    "y2026": 16308370
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 6000
+      "qty": 7000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 4240
+      "volume": 3240
     },
     {
       "client": "UCES",
@@ -372,7 +372,7 @@
     },
     {
       "client": "FULACHE",
-      "volume": 1000
+      "volume": "-"
     }
   ],
   "status": {
