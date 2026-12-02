@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:39:31+08:00",
+  "updated_at": "2026-12-02T20:12:55+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,22 +14,22 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "CRANE 2",
-      "activity_time": "00:39"
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 9,
       "booking": 45000,
-      "dispatch": 29000,
+      "dispatch": 30000,
       "loaded": 26000,
       "balance": 19000,
       "progress": 0.5777777777777777,
-      "stockpile": 3000,
+      "stockpile": 4000,
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
-      "equipment": "FL 1",
-      "activity_time": "00:39"
+      "equipment": "0",
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "21:49",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "21:50"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 4",
@@ -58,8 +58,8 @@
       "stockpile": 4000,
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
-      "equipment": "FL 3",
-      "activity_time": "00:39"
+      "equipment": "CRANE 4",
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "NEW DOCKING VESSEL",
       "equipment": "0",
-      "activity_time": "12:39"
+      "activity_time": "13:12"
     },
     {
       "berth": "Berth 6",
@@ -119,22 +119,22 @@
       "time": "17:07",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "02:32"
+      "activity_time": "03:05"
     },
     {
       "berth": "Berth 9",
       "vessel": "LADY OF DIVINE GRACE",
       "voyage": 12,
       "booking": 17500,
-      "dispatch": 13000,
+      "dispatch": 14000,
       "loaded": 8000,
       "balance": 9500,
       "progress": 0.45714285714285713,
-      "stockpile": 5000,
+      "stockpile": 6000,
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
       "equipment": "0",
-      "activity_time": "00:39"
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 190500,
-    "dispatch": 157680,
+    "dispatch": 159680,
     "loaded": 133200,
     "balance": 57300,
     "progress": 0.6893174603174603,
-    "stockpile": 24480
+    "stockpile": 26480
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:39"
+      "activity_time": "20:12"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:39"
+      "activity_time": "20:12"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:39"
+    "activity_time": "20:12"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:39"
+    "activity_time": "20:12"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 52000,
-      "daily": 14760
+      "September": 54000,
+      "daily": 16760
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 15000
+      "volume": 17000
     },
     {
       "client": "LAPU-LAPU",
