@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:38:10+08:00",
+  "updated_at": "2026-12-03T11:43:30+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,14 +7,14 @@
       "voyage": 8,
       "booking": 60000,
       "dispatch": 57760,
-      "loaded": 48440,
-      "balance": 11560,
-      "progress": 0.8073333333333333,
-      "stockpile": 9320,
+      "loaded": 48520,
+      "balance": 11480,
+      "progress": 0.8086666666666666,
+      "stockpile": 9240,
       "time": "08:57",
       "remarks": "LOADING SLING P5",
       "equipment": "CRANE 2",
-      "activity_time": "02:40"
+      "activity_time": "02:46"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "09:56",
       "remarks": "LOADING TONNER P2",
       "equipment": "0",
-      "activity_time": "01:41"
+      "activity_time": "01:47"
     },
     {
       "berth": "Berth 3",
@@ -59,7 +59,7 @@
       "time": "09:40",
       "remarks": "LOADING TONNER S38",
       "equipment": "CRANE 4",
-      "activity_time": "01:57"
+      "activity_time": "02:03"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:07"
+      "activity_time": "02:13"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "09:22",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:15"
+      "activity_time": "02:21"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "09:21",
       "remarks": "LOADING SLING S59",
       "equipment": "0",
-      "activity_time": "02:16"
+      "activity_time": "02:22"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "09:30",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:07"
+      "activity_time": "02:13"
     },
     {
       "berth": "Jetty",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 190500,
     "dispatch": 182260,
-    "loaded": 157940,
-    "balance": 32560,
-    "progress": 0.8513873015873017,
-    "stockpile": 24320
+    "loaded": 158020,
+    "balance": 32480,
+    "progress": 0.8516539682539683,
+    "stockpile": 24240
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:37"
+      "activity_time": "11:43"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:37"
+      "activity_time": "11:43"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:37"
+    "activity_time": "11:43"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:37"
+    "activity_time": "11:43"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 85900
+      "y2026": 85980
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16348110
+    "y2026": 16348190
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 21740
+      "qty": 21820
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 4400
+      "volume": 4320
     },
     {
       "client": "UCES",
