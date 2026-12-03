@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:10:25+08:00",
+  "updated_at": "2026-12-03T19:58:11+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,8 +13,8 @@
       "stockpile": 7080,
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "CRANE 2",
-      "activity_time": "00:10"
+      "equipment": "0",
+      "activity_time": "00:57"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "00:10"
+      "activity_time": "00:57"
     },
     {
       "berth": "Berth 3",
@@ -48,18 +48,18 @@
     },
     {
       "berth": "Berth 4",
-      "vessel": "QUEEN CAROLYN",
-      "voyage": 13,
-      "booking": 40000,
-      "dispatch": 40000,
-      "loaded": 40000,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
-      "time": "16:02",
-      "remarks": "COMPLETE LOADING",
-      "equipment": "CRANE 4",
-      "activity_time": "03:08"
+      "time": "00:00",
+      "remarks": "-",
+      "equipment": "0",
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "00:10"
+      "activity_time": "00:57"
     },
     {
       "berth": "Berth 6",
@@ -104,17 +104,17 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "00:10"
+      "activity_time": "00:57"
     },
     {
       "berth": "Berth 8",
-      "vessel": "NIEVES",
-      "voyage": 7,
-      "booking": 28000,
-      "dispatch": 28000,
-      "loaded": 28000,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
       "time": "00:00",
       "remarks": "-",
@@ -134,7 +134,7 @@
       "time": "11:05",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "08:05"
+      "activity_time": "08:52"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "00:10"
+      "activity_time": "00:57"
     },
     {
       "berth": "Jetty",
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 220500,
-    "dispatch": 192340,
-    "loaded": 167260,
+    "booking": 152500,
+    "dispatch": 124340,
+    "loaded": 99260,
     "balance": 53240,
-    "progress": 0.7451005291005292,
+    "progress": 0.6176507936507937,
     "stockpile": 25080
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:10"
+      "activity_time": "19:57"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:10"
+      "activity_time": "19:57"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:10"
+    "activity_time": "19:57"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:10"
+    "activity_time": "19:57"
   },
   "trucking": [
     {
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "PELIMER,J",
-    "checker": "CANOY/OBIAL/TORRES",
-    "pmc": "VICKY/WILLIAM",
+    "supervisor": "BERNABE,A",
+    "checker": "DALUSA,E",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 4,
-    "forklifts": 6,
-    "stevedores": 0
+    "forklifts": 8,
+    "stevedores": 39
   }
 }
