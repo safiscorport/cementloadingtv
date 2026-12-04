@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:26:38+08:00",
+  "updated_at": "2026-12-05T03:36:09+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,22 +14,22 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "08:26"
+      "activity_time": "08:35"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 9,
       "booking": 45000,
-      "dispatch": 44000,
-      "loaded": 33000,
-      "balance": 12000,
-      "progress": 0.7333333333333333,
-      "stockpile": 11000,
-      "time": "02:06",
-      "remarks": "LOADING TONNER S50",
+      "dispatch": 45000,
+      "loaded": 35000,
+      "balance": 10000,
+      "progress": 0.7777777777777778,
+      "stockpile": 10000,
+      "time": "03:01",
+      "remarks": "LOADING TONNER P3",
       "equipment": "CRANE 4",
-      "activity_time": "01:20"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "01:57",
       "remarks": "LOADING SLING S59",
       "equipment": "FL 3",
-      "activity_time": "01:29"
+      "activity_time": "01:38"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "01:20",
       "remarks": "LOADING SLING S6",
       "equipment": "0",
-      "activity_time": "02:06"
+      "activity_time": "02:15"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "08:26"
+      "activity_time": "08:35"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "01:40",
       "remarks": "RESUME LOADING",
       "equipment": "CRANE2/FL1",
-      "activity_time": "01:46"
+      "activity_time": "01:55"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "02:34",
       "remarks": "LOADING SLING S54",
       "equipment": "0",
-      "activity_time": "00:52"
+      "activity_time": "01:01"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "20:30",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "06:56"
+      "activity_time": "07:05"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 252000,
-    "dispatch": 163790,
-    "loaded": 110760,
-    "balance": 141240,
-    "progress": 0.3295009149465671,
-    "stockpile": 53030
+    "dispatch": 164790,
+    "loaded": 112760,
+    "balance": 139240,
+    "progress": 0.3350564705021226,
+    "stockpile": 52030
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "03:26"
+      "activity_time": "03:35"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "03:26"
+      "activity_time": "03:35"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "03:26"
+    "activity_time": "03:35"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "03:26"
+    "activity_time": "03:35"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 43720,
-      "daily": 9000
+      "September": 44720,
+      "daily": 10000
     },
     {
       "hauler": "UCES",
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 122220
+      "y2026": 124220
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16384430
+    "y2026": 16386430
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 14000
+      "qty": 16000
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 38870
+      "volume": 37870
     },
     {
       "client": "LAPU-LAPU",
