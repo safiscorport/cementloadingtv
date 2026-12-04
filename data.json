@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:51:21+08:00",
+  "updated_at": "2026-12-04T19:52:10+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -43,7 +43,7 @@
       "stockpile": 6000,
       "time": "19:00",
       "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "0",
+      "equipment": "FL 3",
       "activity_time": "00:51"
     },
     {
@@ -103,7 +103,7 @@
       "stockpile": 7000,
       "time": "19:00",
       "remarks": "-",
-      "equipment": "0",
+      "equipment": "FL 1",
       "activity_time": "00:51"
     },
     {
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "PELIMER, JOVIC",
-    "checker": "OBIAL, R/ TORRES, J",
-    "pmc": "VICKY/EBOY",
+    "supervisor": "BERNABE,A",
+    "checker": "DALUSA",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 4,
-    "forklifts": 8,
-    "stevedores": 43
+    "forklifts": 9,
+    "stevedores": 0
   }
 }
