@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:31:40+08:00",
+  "updated_at": "2026-12-05T07:32:40+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -12,9 +12,9 @@
       "progress": 0.8626666666666667,
       "stockpile": 7080,
       "time": "19:00",
-      "remarks": "VESSEL CLOSED",
+      "remarks": "JOHANNAH 7",
       "equipment": "0",
-      "activity_time": "12:31"
+      "activity_time": "12:32"
     },
     {
       "berth": "Berth 2",
@@ -27,9 +27,9 @@
       "progress": 0.8444444444444444,
       "stockpile": 7000,
       "time": "04:48",
-      "remarks": "LOADING TONNER P14",
+      "remarks": "INFINITY 8",
       "equipment": "CRANE 4",
-      "activity_time": "02:43"
+      "activity_time": "02:44"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 15000,
       "progress": 0.4,
       "stockpile": 0,
-      "time": "04:08",
-      "remarks": "WAITING MATERIAL",
+      "time": "00:00",
+      "remarks": "STAR FREEDOM",
       "equipment": "FL 3",
-      "activity_time": "03:23"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 19000,
       "progress": 0.13636363636363635,
       "stockpile": 4450,
-      "time": "02:55",
-      "remarks": "WAITING FL ONBOARD",
+      "time": "00:00",
+      "remarks": "JOHANNAH 5",
       "equipment": "0",
-      "activity_time": "04:36"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 5",
@@ -72,9 +72,9 @@
       "progress": 0.2,
       "stockpile": 8000,
       "time": "19:00",
-      "remarks": "VESSEL CLOSED",
+      "remarks": "LADY OF COURAGE",
       "equipment": "0",
-      "activity_time": "12:31"
+      "activity_time": "12:32"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 13000,
       "progress": 0.35,
       "stockpile": 5000,
-      "time": "03:31",
-      "remarks": "STEVEDORES REFUSE TO LOAD",
+      "time": "00:00",
+      "remarks": "STAR SOGOD",
       "equipment": "CRANE2/FL1",
-      "activity_time": "04:00"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 8",
@@ -132,9 +132,9 @@
       "progress": 0.17391304347826086,
       "stockpile": 3500,
       "time": "03:03",
-      "remarks": "WAITING FL ONBOARD",
+      "remarks": "LADY OF ROSARY",
       "equipment": "0",
-      "activity_time": "04:28"
+      "activity_time": "04:29"
     },
     {
       "berth": "Berth 10",
@@ -147,9 +147,9 @@
       "progress": 0.18518518518518517,
       "stockpile": 5000,
       "time": "20:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "remarks": "EASTERN CEBU",
       "equipment": "0",
-      "activity_time": "11:01"
+      "activity_time": "11:02"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "07:31"
+      "activity_time": "07:32"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "07:31"
+      "activity_time": "07:32"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:31"
+    "activity_time": "07:32"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:31"
+    "activity_time": "07:32"
   },
   "trucking": [
     {
@@ -381,6 +381,6 @@
     "pmc": "EBOY/WILLIAM",
     "cranes": 4,
     "forklifts": 9,
-    "stevedores": 33
+    "stevedores": 0
   }
 }
