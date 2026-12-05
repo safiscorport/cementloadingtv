@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:49:12+08:00",
+  "updated_at": "2026-12-05T19:27:46+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 680,
       "progress": 0.9886666666666667,
       "stockpile": 1680,
-      "time": "17:20",
-      "remarks": "VESSEL CLOSE DUE TO RAIN",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 3000,
       "progress": 0.9333333333333333,
       "stockpile": 3000,
-      "time": "16:00",
-      "remarks": "VESSEL CLOSE DUE TO RAIN",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 4",
-      "activity_time": "01:48"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 12000,
       "progress": 0.52,
       "stockpile": 7000,
-      "time": "16:00",
-      "remarks": "VESSEL CLOSE DUE TO RAIN",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 3",
-      "activity_time": "01:48"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 19000,
       "progress": 0.13636363636363635,
       "stockpile": 12450,
-      "time": "08:00",
-      "remarks": "WAITING SHORE CRANE",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "09:48"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 17000,
       "progress": 0.43333333333333335,
       "stockpile": 4000,
-      "time": "16:35",
-      "remarks": "U",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 6",
@@ -101,25 +101,25 @@
       "balance": 9000,
       "progress": 0.55,
       "stockpile": 2000,
-      "time": "16:00",
-      "remarks": "VESSEL CLOSE DUE TO RAIN",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE2/FL1",
-      "activity_time": "01:48"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 8",
-      "vessel": "VACANT",
-      "voyage": "-",
-      "booking": 0,
-      "dispatch": 0,
-      "loaded": 0,
-      "balance": 0,
-      "progress": 0,
+      "vessel": "EASTERN CEBU",
+      "voyage": 18,
+      "booking": 27000,
+      "dispatch": 12000,
+      "loaded": 12000,
+      "balance": 15000,
+      "progress": 0.4444444444444444,
       "stockpile": 0,
-      "time": "00:00",
-      "remarks": "-",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "00:00"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 9",
@@ -131,25 +131,25 @@
       "balance": 18000,
       "progress": 0.21739130434782608,
       "stockpile": 7500,
-      "time": "16:00",
-      "remarks": "VESSEL CLOSE DUE TO RAIN",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "01:48"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 10",
-      "vessel": "EASTERN CEBU",
-      "voyage": 18,
-      "booking": 27000,
-      "dispatch": 12000,
-      "loaded": 12000,
-      "balance": 15000,
-      "progress": 0.4444444444444444,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
       "stockpile": 0,
-      "time": "16:00",
-      "remarks": "VESSEL CLOSE DUE TO RAIN",
+      "time": "20:30",
+      "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "01:48"
+      "activity_time": "22:57"
     },
     {
       "berth": "Jetty",
@@ -161,10 +161,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "15:30",
-      "remarks": "NEW DOCKING VESSEL",
+      "time": "19:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "02:18"
+      "activity_time": "00:27"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:48"
+      "activity_time": "19:27"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "17:48"
+      "activity_time": "19:27"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:48"
+    "activity_time": "19:27"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:48"
+    "activity_time": "19:27"
   },
   "trucking": [
     {
