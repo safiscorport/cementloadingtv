@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:58:09+08:00",
+  "updated_at": "2026-12-05T13:31:53+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:00",
       "remarks": "LOADING SLING P9",
       "equipment": "0",
-      "activity_time": "01:57"
+      "activity_time": "03:31"
     },
     {
       "berth": "Berth 2",
@@ -29,52 +29,52 @@
       "time": "09:22",
       "remarks": "LOADING TONNER S30",
       "equipment": "CRANE 4",
-      "activity_time": "02:35"
+      "activity_time": "04:09"
     },
     {
       "berth": "Berth 3",
       "vessel": "STAR FREEDOM",
       "voyage": 17,
       "booking": 25000,
-      "dispatch": 15000,
+      "dispatch": 16000,
       "loaded": 10000,
       "balance": 15000,
       "progress": 0.4,
-      "stockpile": 5000,
+      "stockpile": 6000,
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "FL 3",
-      "activity_time": "04:57"
+      "activity_time": "06:31"
     },
     {
       "berth": "Berth 4",
       "vessel": "JOHANNAH 5",
       "voyage": 8,
       "booking": 22000,
-      "dispatch": 7450,
+      "dispatch": 10450,
       "loaded": 3000,
       "balance": 19000,
       "progress": 0.13636363636363635,
-      "stockpile": 4450,
+      "stockpile": 7450,
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "04:57"
+      "activity_time": "06:31"
     },
     {
       "berth": "Berth 5",
       "vessel": "LADY OF COURAGE",
       "voyage": 14,
       "booking": 30000,
-      "dispatch": 15000,
+      "dispatch": 16000,
       "loaded": 9000,
       "balance": 21000,
       "progress": 0.3,
-      "stockpile": 6000,
+      "stockpile": 7000,
       "time": "10:25",
       "remarks": "LOADING SLING P5",
       "equipment": "0",
-      "activity_time": "01:32"
+      "activity_time": "03:06"
     },
     {
       "berth": "Berth 6",
@@ -96,15 +96,15 @@
       "vessel": "STAR SOGOD",
       "voyage": 15,
       "booking": 20000,
-      "dispatch": 12000,
+      "dispatch": 13000,
       "loaded": 10000,
       "balance": 10000,
       "progress": 0.5,
-      "stockpile": 2000,
+      "stockpile": 3000,
       "time": "10:18",
       "remarks": "LOADING SLING S51",
       "equipment": "CRANE2/FL1",
-      "activity_time": "01:39"
+      "activity_time": "03:13"
     },
     {
       "berth": "Berth 8",
@@ -131,25 +131,25 @@
       "balance": 18000,
       "progress": 0.21739130434782608,
       "stockpile": 5500,
-      "time": "08:11",
-      "remarks": "LOADING TONNER A17",
+      "time": "13:00",
+      "remarks": "WAITING FORKLIFT",
       "equipment": "0",
-      "activity_time": "03:46"
+      "activity_time": "00:31"
     },
     {
       "berth": "Berth 10",
       "vessel": "EASTERN CEBU",
       "voyage": 18,
       "booking": 27000,
-      "dispatch": 10000,
+      "dispatch": 12000,
       "loaded": 9000,
       "balance": 18000,
       "progress": 0.3333333333333333,
-      "stockpile": 1000,
+      "stockpile": 3000,
       "time": "10:28",
       "remarks": "LOADING SLING P11",
       "equipment": "0",
-      "activity_time": "01:29"
+      "activity_time": "03:03"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 252000,
-    "dispatch": 173790,
+    "dispatch": 181790,
     "loaded": 139920,
     "balance": 112080,
     "progress": 0.4593304787000439,
-    "stockpile": 33870
+    "stockpile": 41870
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:57"
+      "activity_time": "13:31"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:57"
+      "activity_time": "13:31"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:57"
+    "activity_time": "13:31"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:57"
+    "activity_time": "13:31"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 123450,
-      "daily": 6000
+      "September": 129450,
+      "daily": 12000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 46720,
-      "daily": 2000
+      "September": 48720,
+      "daily": 4000
     },
     {
       "hauler": "UCES",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 29870
+      "volume": 35870
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 3000
+      "volume": 5000
     },
     {
       "client": "UCES",
