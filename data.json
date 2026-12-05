@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:26:28+08:00",
+  "updated_at": "2026-12-05T09:43:51+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "02:26"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "CRANE 4",
-      "activity_time": "02:26"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "FL 3",
-      "activity_time": "02:26"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "02:26"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 5",
       "vessel": "LADY OF COURAGE",
       "voyage": 14,
       "booking": 30000,
-      "dispatch": 14000,
+      "dispatch": 15000,
       "loaded": 7000,
       "balance": 23000,
       "progress": 0.23333333333333334,
-      "stockpile": 7000,
+      "stockpile": 8000,
       "time": "08:40",
       "remarks": "LOADING SLING S42",
       "equipment": "0",
-      "activity_time": "00:46"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "CRANE2/FL1",
-      "activity_time": "02:26"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 8",
@@ -126,15 +126,15 @@
       "vessel": "LADY OF ROSARY",
       "voyage": 10,
       "booking": 23000,
-      "dispatch": 8500,
+      "dispatch": 10500,
       "loaded": 5000,
       "balance": 18000,
       "progress": 0.21739130434782608,
-      "stockpile": 3500,
+      "stockpile": 5500,
       "time": "08:11",
       "remarks": "LOADING TONNER A17",
       "equipment": "0",
-      "activity_time": "01:15"
+      "activity_time": "01:32"
     },
     {
       "berth": "Berth 10",
@@ -142,14 +142,14 @@
       "voyage": 18,
       "booking": 27000,
       "dispatch": 10000,
-      "loaded": 5000,
-      "balance": 22000,
-      "progress": 0.18518518518518517,
-      "stockpile": 5000,
+      "loaded": 8000,
+      "balance": 19000,
+      "progress": 0.2962962962962963,
+      "stockpile": 2000,
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "02:26"
+      "activity_time": "02:43"
     },
     {
       "berth": "Jetty",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 252000,
-    "dispatch": 165790,
-    "loaded": 126760,
-    "balance": 125240,
-    "progress": 0.4036730712926365,
+    "dispatch": 168790,
+    "loaded": 129760,
+    "balance": 122240,
+    "progress": 0.4175619601815254,
     "stockpile": 39030
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:26"
+      "activity_time": "09:43"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "09:26"
+      "activity_time": "09:43"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:26"
+    "activity_time": "09:43"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:26"
+    "activity_time": "09:43"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 117450,
-      "daily": "-"
+      "September": 119450,
+      "daily": 2000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 44720,
-      "daily": "-"
+      "September": 45720,
+      "daily": 1000
     },
     {
       "hauler": "UCES",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 138220
+      "y2026": 141220
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16400430
+    "y2026": 16403430
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 2000
+      "qty": 5000
     },
     {
       "shift": "2ND SHIFT",
