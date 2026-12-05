@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:16:38+08:00",
+  "updated_at": "2026-12-05T16:17:37+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:00",
       "remarks": "LOADING SLING P9",
       "equipment": "0",
-      "activity_time": "06:16"
+      "activity_time": "06:17"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "09:22",
       "remarks": "LOADING TONNER S30",
       "equipment": "CRANE 4",
-      "activity_time": "06:54"
+      "activity_time": "06:55"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "15:15",
       "remarks": "WAITING ASSIST SHORE CRANE",
       "equipment": "FL 3",
-      "activity_time": "01:01"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "08:00",
       "remarks": "WAITING SHORE CRANE",
       "equipment": "0",
-      "activity_time": "08:16"
+      "activity_time": "08:17"
     },
     {
       "berth": "Berth 5",
@@ -67,14 +67,14 @@
       "voyage": 14,
       "booking": 30000,
       "dispatch": 17000,
-      "loaded": 10000,
-      "balance": 20000,
-      "progress": 0.3333333333333333,
-      "stockpile": 7000,
+      "loaded": 11000,
+      "balance": 19000,
+      "progress": 0.36666666666666664,
+      "stockpile": 6000,
       "time": "14:32",
       "remarks": "LOADING SLING S17",
       "equipment": "0",
-      "activity_time": "01:44"
+      "activity_time": "01:45"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "14:12",
       "remarks": "LOADING SLING S39",
       "equipment": "CRANE2/FL1",
-      "activity_time": "02:04"
+      "activity_time": "02:05"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "13:00",
       "remarks": "WAITING FORKLIFT",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:17"
     },
     {
       "berth": "Berth 10",
@@ -142,14 +142,14 @@
       "voyage": 18,
       "booking": 27000,
       "dispatch": 12000,
-      "loaded": 10000,
-      "balance": 17000,
-      "progress": 0.37037037037037035,
-      "stockpile": 2000,
+      "loaded": 11000,
+      "balance": 16000,
+      "progress": 0.4074074074074074,
+      "stockpile": 1000,
       "time": "15:40",
       "remarks": "LOADING SLING P12",
       "equipment": "0",
-      "activity_time": "00:36"
+      "activity_time": "00:37"
     },
     {
       "berth": "Jetty",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 252000,
     "dispatch": 191790,
-    "loaded": 144920,
-    "balance": 107080,
-    "progress": 0.4831267749963402,
-    "stockpile": 46870
+    "loaded": 146920,
+    "balance": 105080,
+    "progress": 0.4919230712926365,
+    "stockpile": 44870
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:16"
+      "activity_time": "16:17"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "16:16"
+      "activity_time": "16:17"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:16"
+    "activity_time": "16:17"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:16"
+    "activity_time": "16:17"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 156380
+      "y2026": 158380
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16418590
+    "y2026": 16420590
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 20160
+      "qty": 22160
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 40870
+      "volume": 39870
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 5000
+      "volume": 4000
     },
     {
       "client": "UCES",
