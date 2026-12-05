@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:17:37+08:00",
+  "updated_at": "2026-12-05T16:20:37+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 6080,
       "progress": 0.8986666666666666,
       "stockpile": 4920,
-      "time": "10:00",
-      "remarks": "LOADING SLING P9",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "06:17"
+      "activity_time": "00:20"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 5000,
       "progress": 0.8888888888888888,
       "stockpile": 5000,
-      "time": "09:22",
-      "remarks": "LOADING TONNER S30",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "CRANE 4",
-      "activity_time": "06:55"
+      "activity_time": "00:20"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 12000,
       "progress": 0.52,
       "stockpile": 6000,
-      "time": "15:15",
-      "remarks": "WAITING ASSIST SHORE CRANE",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "FL 3",
-      "activity_time": "01:02"
+      "activity_time": "00:20"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "08:00",
       "remarks": "WAITING SHORE CRANE",
       "equipment": "0",
-      "activity_time": "08:17"
+      "activity_time": "08:20"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 19000,
       "progress": 0.36666666666666664,
       "stockpile": 6000,
-      "time": "14:32",
-      "remarks": "LOADING SLING S17",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "01:45"
+      "activity_time": "00:20"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 10000,
       "progress": 0.5,
       "stockpile": 3000,
-      "time": "14:12",
-      "remarks": "LOADING SLING S39",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "CRANE2/FL1",
-      "activity_time": "02:05"
+      "activity_time": "00:20"
     },
     {
       "berth": "Berth 8",
@@ -131,10 +131,10 @@
       "balance": 18000,
       "progress": 0.21739130434782608,
       "stockpile": 7500,
-      "time": "13:00",
-      "remarks": "WAITING FORKLIFT",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "03:17"
+      "activity_time": "00:20"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 16000,
       "progress": 0.4074074074074074,
       "stockpile": 1000,
-      "time": "15:40",
-      "remarks": "LOADING SLING P12",
+      "time": "16:00",
+      "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "00:37"
+      "activity_time": "00:20"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:17"
+      "activity_time": "16:20"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "16:17"
+      "activity_time": "16:20"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:17"
+    "activity_time": "16:20"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:17"
+    "activity_time": "16:20"
   },
   "trucking": [
     {
