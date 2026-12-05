@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:22:03+08:00",
+  "updated_at": "2026-12-05T16:34:35+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 2",
@@ -29,37 +29,37 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "CRANE 4",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 3",
       "vessel": "STAR FREEDOM",
       "voyage": 17,
       "booking": 25000,
-      "dispatch": 19000,
+      "dispatch": 20000,
       "loaded": 13000,
       "balance": 12000,
       "progress": 0.52,
-      "stockpile": 6000,
+      "stockpile": 7000,
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "FL 3",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 4",
       "vessel": "JOHANNAH 5",
       "voyage": 8,
       "booking": 22000,
-      "dispatch": 14450,
+      "dispatch": 15450,
       "loaded": 3000,
       "balance": 19000,
       "progress": 0.13636363636363635,
-      "stockpile": 11450,
+      "stockpile": 12450,
       "time": "08:00",
       "remarks": "WAITING SHORE CRANE",
       "equipment": "0",
-      "activity_time": "08:21"
+      "activity_time": "08:34"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "CRANE2/FL1",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSE DUE TO RAIN",
       "equipment": "0",
-      "activity_time": "00:21"
+      "activity_time": "00:34"
     },
     {
       "berth": "Jetty",
@@ -164,16 +164,16 @@
       "time": "15:30",
       "remarks": "NEW DOCKING VESSEL",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "01:04"
     }
   ],
   "total": {
     "booking": 252000,
-    "dispatch": 191790,
+    "dispatch": 193790,
     "loaded": 146920,
     "balance": 105080,
     "progress": 0.4919230712926365,
-    "stockpile": 44870
+    "stockpile": 46870
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:21"
+      "activity_time": "16:34"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "16:21"
+      "activity_time": "16:34"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:21"
+    "activity_time": "16:34"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:21"
+    "activity_time": "16:34"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 137450,
-      "daily": 20000
+      "September": 139450,
+      "daily": 22000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 39870
+      "volume": 41870
     },
     {
       "client": "LAPU-LAPU",
