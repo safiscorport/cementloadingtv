@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:08:08+08:00",
+  "updated_at": "2026-12-06T14:07:13+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "07:06"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 3000,
       "progress": 0.9333333333333333,
       "stockpile": 3000,
-      "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "time": "11:00",
+      "remarks": "LOADING TONNER S21",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "03:06"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 12000,
       "progress": 0.52,
       "stockpile": 13000,
-      "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "time": "11:06",
+      "remarks": "LOADING SLING S54",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "03:00"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "07:06"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "07:06"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "07:06"
     },
     {
       "berth": "Berth 8",
       "vessel": "EASTERN CEBU",
       "voyage": 18,
       "booking": 27000,
-      "dispatch": 13000,
+      "dispatch": 14000,
       "loaded": 12000,
       "balance": 15000,
       "progress": 0.4444444444444444,
-      "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "stockpile": 2000,
+      "time": "10:43",
+      "remarks": "LOADING SLING S8",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "03:23"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 18000,
       "progress": 0.21739130434782608,
       "stockpile": 8500,
-      "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "time": "10:58",
+      "remarks": "LOADING TONNER S58",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "03:08"
     },
     {
       "berth": "Berth 10",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "07:06"
     }
   ],
   "total": {
     "booking": 252000,
-    "dispatch": 204950,
+    "dispatch": 205950,
     "loaded": 158320,
     "balance": 93680,
     "progress": 0.527941589811155,
-    "stockpile": 46630
+    "stockpile": 47630
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "08:07"
+      "activity_time": "14:06"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "08:07"
+      "activity_time": "14:06"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:07"
+    "activity_time": "14:06"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:07"
+    "activity_time": "14:06"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 148610,
-      "daily": 7000
+      "September": 149610,
+      "daily": 8000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 40630
+      "volume": 41630
     },
     {
       "client": "LAPU-LAPU",
