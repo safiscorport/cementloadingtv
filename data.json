@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:29:06+08:00",
+  "updated_at": "2026-12-06T08:05:28+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 680,
       "progress": 0.9886666666666667,
       "stockpile": 1680,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 2",
@@ -26,25 +26,25 @@
       "balance": 3000,
       "progress": 0.9333333333333333,
       "stockpile": 3000,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
-      "equipment": "CRANE 4",
-      "activity_time": "00:28"
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
+      "equipment": "0",
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 3",
       "vessel": "STAR FREEDOM",
       "voyage": 17,
       "booking": 25000,
-      "dispatch": 20000,
+      "dispatch": 26000,
       "loaded": 13000,
       "balance": 12000,
       "progress": 0.52,
-      "stockpile": 7000,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
-      "equipment": "FL 3",
-      "activity_time": "00:28"
+      "stockpile": 13000,
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
+      "equipment": "0",
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 19000,
       "progress": 0.13636363636363635,
       "stockpile": 12450,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 17000,
       "progress": 0.43333333333333335,
       "stockpile": 4000,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 6",
@@ -101,40 +101,40 @@
       "balance": 9000,
       "progress": 0.55,
       "stockpile": 2000,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
-      "equipment": "CRANE2/FL1",
-      "activity_time": "00:28"
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
+      "equipment": "0",
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 8",
       "vessel": "EASTERN CEBU",
       "voyage": 18,
       "booking": 27000,
-      "dispatch": 12000,
+      "dispatch": 13000,
       "loaded": 12000,
       "balance": 15000,
       "progress": 0.4444444444444444,
-      "stockpile": 0,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "stockpile": 1000,
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 9",
       "vessel": "LADY OF ROSARY",
       "voyage": 10,
       "booking": 23000,
-      "dispatch": 12500,
+      "dispatch": 13500,
       "loaded": 5000,
       "balance": 18000,
       "progress": 0.21739130434782608,
-      "stockpile": 7500,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "stockpile": 8500,
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "01:05"
     },
     {
       "berth": "Berth 10",
@@ -156,24 +156,24 @@
       "vessel": "NAPOLI",
       "voyage": 17,
       "booking": 0,
-      "dispatch": 0,
+      "dispatch": 1000,
       "loaded": 0,
       "balance": 0,
       "progress": 0,
-      "stockpile": 0,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "stockpile": 1000,
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:28"
+      "activity_time": "01:05"
     }
   ],
   "total": {
     "booking": 252000,
-    "dispatch": 195950,
+    "dispatch": 204950,
     "loaded": 158320,
     "balance": 93680,
     "progress": 0.527941589811155,
-    "stockpile": 37630
+    "stockpile": 46630
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:28"
+      "activity_time": "08:05"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:28"
+      "activity_time": "08:05"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:28"
+    "activity_time": "08:05"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:28"
+    "activity_time": "08:05"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 141610,
-      "daily": 24160
+      "September": 148610,
+      "daily": 7000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 50720,
-      "daily": 6000
+      "September": 52720,
+      "daily": 2000
     },
     {
       "hauler": "UCES",
@@ -260,7 +260,7 @@
       "hauler": "APLUS",
       "August": 90320,
       "September": 10000,
-      "daily": 1000
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,7 +338,7 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 33560
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 33630
+      "volume": 40630
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 3000
+      "volume": 5000
     },
     {
       "client": "UCES",
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "PELIMER,J",
-    "checker": "CANOY,TORRES,OBIAL",
-    "pmc": "EBOY/WILLIAM",
+    "supervisor": "BERNABE,A",
+    "checker": "DALUSA / TORREGOSA",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 4,
     "forklifts": 9,
-    "stevedores": 44
+    "stevedores": 0
   }
 }
