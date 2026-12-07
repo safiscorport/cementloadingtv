@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:24:26+08:00",
+  "updated_at": "2026-12-07T16:57:00+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:15",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "06:09"
+      "activity_time": "06:41"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "14:40",
       "remarks": "VESSEL WATER BALLAST",
       "equipment": "0",
-      "activity_time": "01:44"
+      "activity_time": "02:16"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "10:00",
       "remarks": "DOCK AND SECURE",
       "equipment": "0",
-      "activity_time": "06:24"
+      "activity_time": "06:56"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "10:38",
       "remarks": "LOADING SLING S31",
       "equipment": "0",
-      "activity_time": "05:46"
+      "activity_time": "06:18"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:33",
       "remarks": "LOADING TONNER P16",
       "equipment": "0",
-      "activity_time": "06:51"
+      "activity_time": "07:23"
     },
     {
       "berth": "Berth 6",
@@ -111,15 +111,15 @@
       "vessel": "EASTERN CEBU",
       "voyage": 18,
       "booking": 27000,
-      "dispatch": 26350,
-      "loaded": 24000,
-      "balance": 3000,
-      "progress": 0.8888888888888888,
+      "dispatch": 27350,
+      "loaded": 25000,
+      "balance": 2000,
+      "progress": 0.9259259259259259,
       "stockpile": 2350,
       "time": "14:13",
       "remarks": "LOADING BB P4",
       "equipment": "0",
-      "activity_time": "02:11"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "15:30",
       "remarks": "LOADING BB P3",
       "equipment": "0",
-      "activity_time": "00:54"
+      "activity_time": "01:26"
     },
     {
       "berth": "Berth 10",
@@ -164,15 +164,15 @@
       "time": "09:00",
       "remarks": "WAITING AVAILBLE GANGWAY",
       "equipment": "0",
-      "activity_time": "07:24"
+      "activity_time": "07:56"
     }
   ],
   "total": {
     "booking": 242000,
-    "dispatch": 180975,
-    "loaded": 158225,
-    "balance": 83775,
-    "progress": 0.7127054708576447,
+    "dispatch": 181975,
+    "loaded": 159225,
+    "balance": 82775,
+    "progress": 0.7179964761486499,
     "stockpile": 22750
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:24"
+      "activity_time": "16:56"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "16:24"
+      "activity_time": "16:56"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:24"
+    "activity_time": "16:56"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:24"
+    "activity_time": "16:56"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 182635,
-      "daily": 25125
+      "September": 183635,
+      "daily": 26125
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 240685
+      "y2026": 241685
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16502895
+    "y2026": 16503895
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 20505
+      "qty": 21505
     },
     {
       "shift": "2ND SHIFT",
