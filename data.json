@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:28:04+08:00",
+  "updated_at": "2026-12-07T10:37:26+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "WAITING AVAILBLE SHORE CRANE",
       "equipment": "0",
-      "activity_time": "02:27"
+      "activity_time": "02:37"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "09:15",
       "remarks": "DOCK AND SECURE",
       "equipment": "0",
-      "activity_time": "01:12"
+      "activity_time": "01:22"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "10:00",
       "remarks": "DOCK AND SECURE",
       "equipment": "0",
-      "activity_time": "00:27"
+      "activity_time": "00:37"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "08:40",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "01:47"
+      "activity_time": "01:57"
     },
     {
       "berth": "Berth 5",
       "vessel": "LADY OF COURAGE",
       "voyage": 14,
       "booking": 30000,
-      "dispatch": 17000,
+      "dispatch": 18000,
       "loaded": 15000,
       "balance": 15000,
       "progress": 0.5,
-      "stockpile": 2000,
+      "stockpile": 3000,
       "time": "08:40",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "01:47"
+      "activity_time": "01:57"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "08:36",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "01:51"
+      "activity_time": "02:01"
     },
     {
       "berth": "Berth 8",
       "vessel": "EASTERN CEBU",
       "voyage": 18,
       "booking": 27000,
-      "dispatch": 21000,
+      "dispatch": 22000,
       "loaded": 20000,
       "balance": 7000,
       "progress": 0.7407407407407407,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "08:37",
       "remarks": "CONDCUT KY",
       "equipment": "0",
-      "activity_time": "01:50"
+      "activity_time": "02:00"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "08:45",
       "remarks": "CONT LOADING BB S17",
       "equipment": "0",
-      "activity_time": "01:42"
+      "activity_time": "01:52"
     },
     {
       "berth": "Berth 10",
@@ -164,16 +164,16 @@
       "time": "09:00",
       "remarks": "WAITING AVAILBLE GANGWAY",
       "equipment": "0",
-      "activity_time": "01:27"
+      "activity_time": "01:37"
     }
   ],
   "total": {
     "booking": 182000,
-    "dispatch": 150975,
+    "dispatch": 152975,
     "loaded": 139845,
     "balance": 42155,
     "progress": 0.7216173083491925,
-    "stockpile": 11130
+    "stockpile": 13130
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:27"
+      "activity_time": "10:37"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:27"
+      "activity_time": "10:37"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:27"
+    "activity_time": "10:37"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:27"
+    "activity_time": "10:37"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 160635,
-      "daily": 3125
+      "September": 162635,
+      "daily": 5125
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 9130
+      "volume": 11130
     },
     {
       "client": "LAPU-LAPU",
