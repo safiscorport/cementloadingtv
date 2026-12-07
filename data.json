@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:56:03+08:00",
+  "updated_at": "2026-12-08T05:11:34+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:15",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "18:40"
+      "activity_time": "18:56"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "23:22",
       "remarks": "LOADING SLING P16",
       "equipment": "0",
-      "activity_time": "05:33"
+      "activity_time": "05:49"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "16:00",
       "remarks": "VESSEL WATER PUMP OUT",
       "equipment": "0",
-      "activity_time": "12:55"
+      "activity_time": "13:11"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "17:23",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "11:32"
+      "activity_time": "11:48"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "23:10",
       "remarks": "LOADING TONNER S54",
       "equipment": "0",
-      "activity_time": "05:45"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 6",
@@ -119,7 +119,7 @@
       "time": "17:30",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "11:25"
+      "activity_time": "11:41"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "21:11",
       "remarks": "LOADING TONNER S48",
       "equipment": "0",
-      "activity_time": "07:44"
+      "activity_time": "08:00"
     },
     {
       "berth": "Berth 10",
@@ -164,7 +164,7 @@
       "time": "22:04",
       "remarks": "LOADING SLING S3",
       "equipment": "0",
-      "activity_time": "06:51"
+      "activity_time": "07:07"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "04:55"
+      "activity_time": "05:11"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "04:55"
+      "activity_time": "05:11"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "04:55"
+    "activity_time": "05:11"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "04:55"
+    "activity_time": "05:11"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 193635,
-      "daily": 36125
+      "September": 195635,
+      "daily": 38125
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 282685
+      "y2026": 284685
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16544895
+    "y2026": 16546895
   },
   "daily_production": [
     {
@@ -342,7 +342,7 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 28800
+      "qty": 30800
     }
   ],
   "trucking_stockpile": [
