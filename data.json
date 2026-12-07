@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:04:04+08:00",
+  "updated_at": "2026-12-07T09:07:12+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "WAITING AVAILBLE SHORE CRANE",
       "equipment": "0",
-      "activity_time": "01:03"
+      "activity_time": "01:06"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "11:00",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "22:03"
+      "activity_time": "22:06"
     },
     {
       "berth": "Berth 3",
@@ -59,7 +59,7 @@
       "time": "08:40",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "00:23"
+      "activity_time": "00:26"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "08:40",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "00:23"
+      "activity_time": "00:26"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "08:36",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "00:27"
+      "activity_time": "00:30"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "08:37",
       "remarks": "CONDCUT KY",
       "equipment": "0",
-      "activity_time": "00:26"
+      "activity_time": "00:29"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:11",
       "remarks": "VESSEL CLOSE DUE RAIN",
       "equipment": "0",
-      "activity_time": "01:52"
+      "activity_time": "01:55"
     },
     {
       "berth": "Berth 10",
@@ -161,10 +161,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 1000,
-      "time": "08:43",
-      "remarks": "CONDUCT KY",
+      "time": "09:00",
+      "remarks": "WAITING AVAILBLE GANGWAY",
       "equipment": "0",
-      "activity_time": "00:20"
+      "activity_time": "00:06"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:03"
+      "activity_time": "09:06"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "09:03"
+      "activity_time": "09:06"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:03"
+    "activity_time": "09:06"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:03"
+    "activity_time": "09:06"
   },
   "trucking": [
     {
@@ -381,6 +381,6 @@
     "pmc": "JOAN / WILLIAM",
     "cranes": 4,
     "forklifts": 9,
-    "stevedores": 38
+    "stevedores": 39
   }
 }
