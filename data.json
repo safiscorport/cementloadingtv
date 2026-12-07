@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:07:32+08:00",
+  "updated_at": "2026-12-07T09:09:22+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "WAITING AVAILBLE SHORE CRANE",
       "equipment": "0",
-      "activity_time": "01:07"
+      "activity_time": "01:09"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "11:00",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "22:07"
+      "activity_time": "22:09"
     },
     {
       "berth": "Berth 3",
@@ -59,7 +59,7 @@
       "time": "08:40",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "00:27"
+      "activity_time": "00:29"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "08:40",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "00:27"
+      "activity_time": "00:29"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "08:36",
       "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "00:31"
+      "activity_time": "00:33"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "08:37",
       "remarks": "CONDCUT KY",
       "equipment": "0",
-      "activity_time": "00:30"
+      "activity_time": "00:32"
     },
     {
       "berth": "Berth 9",
       "vessel": "LADY OF ROSARY",
       "voyage": 10,
       "booking": 23000,
-      "dispatch": 17400,
-      "loaded": 16400,
-      "balance": 6600,
-      "progress": 0.7130434782608696,
+      "dispatch": 17525,
+      "loaded": 16525,
+      "balance": 6475,
+      "progress": 0.7184782608695652,
       "stockpile": 1000,
       "time": "07:11",
       "remarks": "VESSEL CLOSE DUE RAIN",
       "equipment": "0",
-      "activity_time": "01:56"
+      "activity_time": "01:58"
     },
     {
       "berth": "Berth 10",
@@ -164,15 +164,15 @@
       "time": "09:00",
       "remarks": "WAITING AVAILBLE GANGWAY",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "00:09"
     }
   ],
   "total": {
     "booking": 182000,
-    "dispatch": 145850,
-    "loaded": 137720,
-    "balance": 44280,
-    "progress": 0.7083658322353975,
+    "dispatch": 145975,
+    "loaded": 137845,
+    "balance": 44155,
+    "progress": 0.7092716293368468,
     "stockpile": 8130
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:07"
+      "activity_time": "09:09"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "09:07"
+      "activity_time": "09:09"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:07"
+    "activity_time": "09:09"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:07"
+    "activity_time": "09:09"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 157510,
-      "daily": "-"
+      "September": 157635,
+      "daily": 125
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 220180
+      "y2026": 220305
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16482390
+    "y2026": 16482515
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 0
+      "qty": 125
     },
     {
       "shift": "2ND SHIFT",
