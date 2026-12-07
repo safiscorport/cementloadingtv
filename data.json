@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:42:21+08:00",
+  "updated_at": "2026-12-07T15:15:06+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:15",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "04:27"
+      "activity_time": "04:59"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "14:40",
       "remarks": "VESSEL WATER BALLAST",
       "equipment": "0",
-      "activity_time": "00:02"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "10:00",
       "remarks": "DOCK AND SECURE",
       "equipment": "0",
-      "activity_time": "04:42"
+      "activity_time": "05:14"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "10:38",
       "remarks": "LOADING SLING S31",
       "equipment": "0",
-      "activity_time": "04:04"
+      "activity_time": "04:36"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:33",
       "remarks": "LOADING TONNER P16",
       "equipment": "0",
-      "activity_time": "05:09"
+      "activity_time": "05:41"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "08:29",
       "remarks": "LOADING SLING S1",
       "equipment": "0",
-      "activity_time": "06:13"
+      "activity_time": "06:45"
     },
     {
       "berth": "Berth 8",
       "vessel": "EASTERN CEBU",
       "voyage": 18,
       "booking": 27000,
-      "dispatch": 25350,
-      "loaded": 23000,
-      "balance": 4000,
-      "progress": 0.8518518518518519,
+      "dispatch": 26350,
+      "loaded": 24000,
+      "balance": 3000,
+      "progress": 0.8888888888888888,
       "stockpile": 2350,
       "time": "13:31",
       "remarks": "LOADING BB S61",
       "equipment": "0",
-      "activity_time": "01:11"
+      "activity_time": "01:43"
     },
     {
       "berth": "Berth 9",
@@ -127,14 +127,14 @@
       "voyage": 10,
       "booking": 23000,
       "dispatch": 19525,
-      "loaded": 17525,
-      "balance": 5475,
-      "progress": 0.7619565217391304,
-      "stockpile": 2000,
+      "loaded": 18525,
+      "balance": 4475,
+      "progress": 0.8054347826086956,
+      "stockpile": 1000,
       "time": "09:46",
       "remarks": "LOADING BB A20",
       "equipment": "0",
-      "activity_time": "04:56"
+      "activity_time": "05:28"
     },
     {
       "berth": "Berth 10",
@@ -164,16 +164,16 @@
       "time": "09:00",
       "remarks": "WAITING AVAILBLE GANGWAY",
       "equipment": "0",
-      "activity_time": "05:42"
+      "activity_time": "06:14"
     }
   ],
   "total": {
     "booking": 242000,
-    "dispatch": 169225,
-    "loaded": 150225,
-    "balance": 91775,
-    "progress": 0.6718319321580192,
-    "stockpile": 19000
+    "dispatch": 170225,
+    "loaded": 152225,
+    "balance": 89775,
+    "progress": 0.683334117573248,
+    "stockpile": 18000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:42"
+      "activity_time": "15:14"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "14:42"
+      "activity_time": "15:14"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:42"
+    "activity_time": "15:14"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:42"
+    "activity_time": "15:14"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 61720,
-      "daily": 6000
+      "September": 62720,
+      "daily": 7000
     },
     {
       "hauler": "UCES",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 232685
+      "y2026": 234685
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16494895
+    "y2026": 16496895
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 12505
+      "qty": 14505
     },
     {
       "shift": "2ND SHIFT",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "FULACHE",
