@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:19:15+08:00",
+  "updated_at": "2026-12-08T08:24:04+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -28,23 +28,23 @@
       "stockpile": 1650,
       "time": "08:00",
       "remarks": "LOADING SLING",
-      "equipment": "0",
-      "activity_time": "00:18"
+      "equipment": "CRANE 4",
+      "activity_time": "00:23"
     },
     {
       "berth": "Berth 3",
       "vessel": "RKK ONCE",
       "voyage": 2,
-      "booking": 0,
+      "booking": 30000,
       "dispatch": 0,
       "loaded": 0,
-      "balance": 0,
+      "balance": 30000,
       "progress": 0,
       "stockpile": 0,
       "time": "08:00",
       "remarks": "LOADING SLING",
-      "equipment": "0",
-      "activity_time": "00:18"
+      "equipment": "FL 14",
+      "activity_time": "00:23"
     },
     {
       "berth": "Berth 4",
@@ -103,8 +103,8 @@
       "stockpile": 350,
       "time": "08:00",
       "remarks": "LOADING SLING",
-      "equipment": "0",
-      "activity_time": "00:18"
+      "equipment": "CRANE3/FL19",
+      "activity_time": "00:23"
     },
     {
       "berth": "Berth 8",
@@ -155,24 +155,24 @@
       "berth": "Jetty",
       "vessel": "NAPOLI",
       "voyage": 17,
-      "booking": 0,
+      "booking": 26000,
       "dispatch": 9000,
       "loaded": 7000,
-      "balance": -7000,
-      "progress": 0,
+      "balance": 19000,
+      "progress": 0.2692307692307692,
       "stockpile": 2000,
       "time": "08:00",
       "remarks": "FORKLIFT PULLOUT",
-      "equipment": "0",
-      "activity_time": "00:18"
+      "equipment": "FL 1",
+      "activity_time": "00:23"
     }
   ],
   "total": {
-    "booking": 80000,
+    "booking": 136000,
     "dispatch": 42900,
     "loaded": 38900,
-    "balance": 41100,
-    "progress": 0.5366666666666666,
+    "balance": 97100,
+    "progress": 0.3356410256410256,
     "stockpile": 4000
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:23"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:23"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:18"
+    "activity_time": "08:23"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:18"
+    "activity_time": "08:23"
   },
   "trucking": [
     {
