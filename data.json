@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:03:40+08:00",
+  "updated_at": "2026-12-08T12:03:59+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -157,10 +157,10 @@
       "voyage": 17,
       "booking": 26000,
       "dispatch": 11000,
-      "loaded": 8000,
-      "balance": 18000,
-      "progress": 0.3076923076923077,
-      "stockpile": 3000,
+      "loaded": 9000,
+      "balance": 17000,
+      "progress": 0.34615384615384615,
+      "stockpile": 2000,
       "time": "11:02",
       "remarks": "LOADING SLING S45",
       "equipment": "FL 1",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 156000,
     "dispatch": 50900,
-    "loaded": 41900,
-    "balance": 114100,
-    "progress": 0.28287179487179487,
-    "stockpile": 9000
+    "loaded": 42900,
+    "balance": 113100,
+    "progress": 0.29056410256410253,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 294610
+      "y2026": 295610
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16556820
+    "y2026": 16557820
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 5000
+      "qty": 6000
     },
     {
       "shift": "2ND SHIFT",
