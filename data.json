@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:02:33+08:00",
+  "updated_at": "2026-12-08T17:04:03+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -29,7 +29,7 @@
       "time": "13:54",
       "remarks": "LOADING SLING P6",
       "equipment": "CRANE 4",
-      "activity_time": "03:08"
+      "activity_time": "03:09"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "16:20",
       "remarks": "LOADING POUCH S38",
       "equipment": "FL 14",
-      "activity_time": "00:42"
+      "activity_time": "00:43"
     },
     {
       "berth": "Berth 4",
@@ -74,7 +74,7 @@
       "time": "13:58",
       "remarks": "COMMENCE LOADING A1",
       "equipment": "FL 3",
-      "activity_time": "03:04"
+      "activity_time": "03:05"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "09:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE3/FL19",
-      "activity_time": "08:02"
+      "activity_time": "08:03"
     },
     {
       "berth": "Berth 8",
@@ -164,7 +164,7 @@
       "time": "14:24",
       "remarks": "LOADING SLING S52",
       "equipment": "FL 1",
-      "activity_time": "02:38"
+      "activity_time": "02:39"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:02"
+      "activity_time": "17:03"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "17:02"
+      "activity_time": "17:03"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:02"
+    "activity_time": "17:03"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:02"
+    "activity_time": "17:03"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 222635,
-      "daily": 26000
+      "September": 223635,
+      "daily": 27000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 301610
+      "y2026": 304610
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16563820
+    "y2026": 16566820
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 12000
+      "qty": 15000
     },
     {
       "shift": "2ND SHIFT",
