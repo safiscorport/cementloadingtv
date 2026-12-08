@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:10:06+08:00",
+  "updated_at": "2026-12-08T10:34:29+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -21,15 +21,15 @@
       "vessel": "SF JOURNEY",
       "voyage": 5,
       "booking": 60000,
-      "dispatch": 20300,
+      "dispatch": 23300,
       "loaded": 16650,
       "balance": 43350,
       "progress": 0.2775,
-      "stockpile": 3650,
+      "stockpile": 6650,
       "time": "09:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 4",
-      "activity_time": "01:09"
+      "activity_time": "01:34"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "09:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 14",
-      "activity_time": "01:09"
+      "activity_time": "01:34"
     },
     {
       "berth": "Berth 4",
@@ -74,7 +74,7 @@
       "time": "08:45",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "01:24"
+      "activity_time": "01:49"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "09:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE3/FL19",
-      "activity_time": "01:09"
+      "activity_time": "01:34"
     },
     {
       "berth": "Berth 8",
@@ -164,16 +164,16 @@
       "time": "09:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 1",
-      "activity_time": "01:09"
+      "activity_time": "01:34"
     }
   ],
   "total": {
     "booking": 156000,
-    "dispatch": 45900,
+    "dispatch": 48900,
     "loaded": 39900,
     "balance": 116100,
     "progress": 0.27184615384615385,
-    "stockpile": 6000
+    "stockpile": 9000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:09"
+      "activity_time": "10:34"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:09"
+      "activity_time": "10:34"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:09"
+    "activity_time": "10:34"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:09"
+    "activity_time": "10:34"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 199635,
-      "daily": 3000
+      "September": 202635,
+      "daily": 6000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 6000
+      "volume": 9000
     },
     {
       "client": "LAPU-LAPU",
