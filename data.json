@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:48:34+08:00",
+  "updated_at": "2026-12-09T08:14:35+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -26,10 +26,10 @@
       "balance": 33350,
       "progress": 0.44416666666666665,
       "stockpile": 6650,
-      "time": "06:00",
-      "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "CRANE 4",
-      "activity_time": "23:48"
+      "time": "07:00",
+      "remarks": "VESSEL CLOSED / RAIN",
+      "equipment": "0",
+      "activity_time": "01:14"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 12000,
       "progress": 0.6,
       "stockpile": 3425,
-      "time": "06:00",
-      "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "FL 14",
-      "activity_time": "23:48"
+      "time": "07:00",
+      "remarks": "VESSEL CLOSED / RAIN",
+      "equipment": "0",
+      "activity_time": "01:14"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 12000,
       "progress": 0.5384615384615384,
       "stockpile": 7000,
-      "time": "06:00",
-      "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "FL 1",
-      "activity_time": "23:48"
+      "time": "07:00",
+      "remarks": "VESSEL CLOSED / RAIN",
+      "equipment": "0",
+      "activity_time": "01:14"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 14000,
       "progress": 0.3,
       "stockpile": 3575,
-      "time": "06:00",
-      "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "FL 3",
-      "activity_time": "23:48"
+      "time": "07:00",
+      "remarks": "VESSEL CLOSED / RAIN",
+      "equipment": "0",
+      "activity_time": "01:14"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 3750,
       "progress": 0.8125,
       "stockpile": 350,
-      "time": "06:00",
-      "remarks": "VESSEL CLOSE / RAIN",
-      "equipment": "CRANE3/FL19",
-      "activity_time": "23:48"
+      "time": "07:00",
+      "remarks": "VESSEL CLOSED / RAIN",
+      "equipment": "0",
+      "activity_time": "01:14"
     },
     {
       "berth": "Berth 8",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "05:48"
+      "activity_time": "08:14"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "05:48"
+      "activity_time": "08:14"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "05:48"
+    "activity_time": "08:14"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "05:48"
+    "activity_time": "08:14"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
       "September": 235635,
-      "daily": 39000
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -248,7 +248,7 @@
       "hauler": "PTMS",
       "August": 290955,
       "September": 89295,
-      "daily": 11000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -260,7 +260,7 @@
       "hauler": "APLUS",
       "August": 90320,
       "September": 17000,
-      "daily": 3000
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,11 +338,11 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 19000
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 16000
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
