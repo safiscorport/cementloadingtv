@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:14:58+08:00",
+  "updated_at": "2026-12-09T20:28:41+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:30",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "08:44"
+      "activity_time": "08:58"
     },
     {
       "berth": "Berth 2",
@@ -28,8 +28,8 @@
       "stockpile": 12150,
       "time": "19:00",
       "remarks": "KY TOOLBOX",
-      "equipment": "FL 19",
-      "activity_time": "01:14"
+      "equipment": "0",
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 3",
@@ -43,8 +43,8 @@
       "stockpile": 6925,
       "time": "19:00",
       "remarks": "KY TOOLBOX",
-      "equipment": "CRANE 4",
-      "activity_time": "01:14"
+      "equipment": "0",
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 4",
@@ -58,8 +58,8 @@
       "stockpile": 6000,
       "time": "19:00",
       "remarks": "KY TOOLBOX",
-      "equipment": "FL 1",
-      "activity_time": "01:14"
+      "equipment": "0",
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 5",
@@ -73,8 +73,8 @@
       "stockpile": 2575,
       "time": "19:00",
       "remarks": "KY TOOLBOX",
-      "equipment": "CRANE 3",
-      "activity_time": "01:14"
+      "equipment": "0",
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 6",
@@ -103,38 +103,38 @@
       "stockpile": 1000,
       "time": "19:00",
       "remarks": "KY TOOLBOX",
-      "equipment": "FL 3",
-      "activity_time": "01:14"
+      "equipment": "0",
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
-      "booking": 0,
+      "booking": 24000,
       "dispatch": 1000,
       "loaded": 0,
-      "balance": 0,
+      "balance": 24000,
       "progress": 0,
       "stockpile": 1000,
       "time": "19:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:14"
+      "activity_time": "01:28"
     },
     {
       "berth": "Berth 9",
       "vessel": "NIEVES",
       "voyage": 8,
-      "booking": 0,
+      "booking": 28000,
       "dispatch": 0,
       "loaded": 0,
-      "balance": 0,
+      "balance": 28000,
       "progress": 0,
       "stockpile": 0,
       "time": "16:10",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "04:04"
+      "activity_time": "04:18"
     },
     {
       "berth": "Berth 10",
@@ -155,24 +155,24 @@
       "berth": "Jetty",
       "vessel": "BARGE JB 5",
       "voyage": 3,
-      "booking": 0,
+      "booking": 85000,
       "dispatch": 4000,
       "loaded": 0,
-      "balance": 0,
+      "balance": 85000,
       "progress": 0,
       "stockpile": 4000,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "09:25",
+      "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "01:14"
+      "activity_time": "11:03"
     }
   ],
   "total": {
-    "booking": 155000,
+    "booking": 292000,
     "dispatch": 139725,
     "loaded": 106075,
-    "balance": 48925,
-    "progress": 0.7245216622458002,
+    "balance": 185925,
+    "progress": 0.4528260389036251,
     "stockpile": 33650
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "20:14"
+      "activity_time": "20:28"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "20:14"
+      "activity_time": "20:28"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:14"
+    "activity_time": "20:28"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:14"
+    "activity_time": "20:28"
   },
   "trucking": [
     {
