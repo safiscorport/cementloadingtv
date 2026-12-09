@@ -3930,12 +3930,14 @@ startRotation();
    ========================================================= */
 html, body {
   width:100%;
-  height:100%;
+  height:auto !important;
   min-width:0;
-  min-height:0;
+  min-height:100%;
   margin:0;
   padding:0;
-  overflow:hidden !important;
+  overflow-x:hidden !important;
+  overflow-y:auto !important;
+  scrollbar-width:auto;
 }
 .app {
   /* 75% kiosk zoom while keeping the dashboard fitted to the full TV */
@@ -3944,10 +3946,10 @@ html, body {
   max-width:133.333vw !important;
   height:133.333vh !important;
   height:133.333dvh !important;
-  min-height:0 !important;
-  max-height:111.111vh !important;
-  max-height:111.111dvh !important;
-  overflow:hidden !important;
+  min-height:133.333vh !important;
+  min-height:133.333dvh !important;
+  max-height:none !important;
+  overflow:visible !important;
   box-sizing:border-box !important;
 }
 .app, .app * {
@@ -4004,14 +4006,17 @@ html, body {
   font-size:clamp(13px,1.1vw,24px);
 }
 
-/* Main dashboard: stay within the available area. */
+/* Main dashboard: allow vertical scrolling when content extends below the visible area. */
 .main-content {
   flex:1 1 0;
   min-height:0;
   min-width:0;
   width:100%;
   max-width:100%;
-  overflow:hidden !important;
+  overflow-x:hidden !important;
+  overflow-y:auto !important;
+  overscroll-behavior-y:contain;
+  scrollbar-width:thin;
   padding:clamp(2px,.3vh,5px) clamp(4px,.45vw,10px);
   gap:clamp(2px,.25vh,5px);
 }
