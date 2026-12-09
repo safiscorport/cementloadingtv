@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:10:03+08:00",
+  "updated_at": "2026-12-09T13:25:23+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,37 +14,37 @@
       "time": "11:00",
       "remarks": "DOCKING MANUEVER",
       "equipment": "0",
-      "activity_time": "00:09"
+      "activity_time": "02:25"
     },
     {
       "berth": "Berth 2",
       "vessel": "SF JOURNEY",
       "voyage": 5,
       "booking": 60000,
-      "dispatch": 40300,
+      "dispatch": 42300,
       "loaded": 26650,
       "balance": 33350,
       "progress": 0.44416666666666665,
-      "stockpile": 13650,
+      "stockpile": 15650,
       "time": "07:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:09"
+      "activity_time": "06:25"
     },
     {
       "berth": "Berth 3",
       "vessel": "RKK ONCE",
       "voyage": 2,
       "booking": 30000,
-      "dispatch": 22425,
+      "dispatch": 27425,
       "loaded": 18000,
       "balance": 12000,
       "progress": 0.6,
-      "stockpile": 4425,
+      "stockpile": 9425,
       "time": "07:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:09"
+      "activity_time": "06:25"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:09"
+      "activity_time": "06:25"
     },
     {
       "berth": "Berth 5",
       "vessel": "LADY OF GOOD SUCCESS",
       "voyage": 2,
       "booking": 20000,
-      "dispatch": 9575,
+      "dispatch": 10575,
       "loaded": 6000,
       "balance": 14000,
       "progress": 0.3,
-      "stockpile": 3575,
+      "stockpile": 4575,
       "time": "07:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:09"
+      "activity_time": "06:25"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:09"
+      "activity_time": "06:25"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "09:04",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "02:05"
+      "activity_time": "04:21"
     },
     {
       "berth": "Berth 9",
@@ -164,16 +164,16 @@
       "time": "09:25",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "01:44"
+      "activity_time": "04:00"
     }
   ],
   "total": {
     "booking": 156000,
-    "dispatch": 109900,
+    "dispatch": 117900,
     "loaded": 80900,
     "balance": 75100,
     "progress": 0.5390256410256411,
-    "stockpile": 29000
+    "stockpile": 37000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:09"
+      "activity_time": "13:25"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:09"
+      "activity_time": "13:25"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:09"
+    "activity_time": "13:25"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:09"
+    "activity_time": "13:25"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 242635,
-      "daily": 7000
+      "September": 249635,
+      "daily": 14000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 89295,
-      "daily": "-"
+      "September": 90295,
+      "daily": 1000
     },
     {
       "hauler": "UCES",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 24000
+      "volume": 31000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 2000
+      "volume": 3000
     },
     {
       "client": "UCES",
