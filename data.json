@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:12:40+08:00",
+  "updated_at": "2026-12-10T03:13:10+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -22,10 +22,10 @@
       "voyage": 5,
       "booking": 60000,
       "dispatch": 54350,
-      "loaded": 39800,
-      "balance": 20200,
-      "progress": 0.6633333333333333,
-      "stockpile": 14550,
+      "loaded": 41800,
+      "balance": 18200,
+      "progress": 0.6966666666666667,
+      "stockpile": 12550,
       "time": "02:43",
       "remarks": "LOADING SLING S53",
       "equipment": "CRANE 4",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 292000,
     "dispatch": 161725,
-    "loaded": 128225,
-    "balance": 163775,
-    "progress": 0.5497869694960212,
-    "stockpile": 33500
+    "loaded": 130225,
+    "balance": 161775,
+    "progress": 0.5539536361626879,
+    "stockpile": 31500
   },
   "alpha": [
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 372935
+      "y2026": 374935
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16635145
+    "y2026": 16637145
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 22150
+      "qty": 24150
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 25500
+      "volume": 23500
     },
     {
       "client": "LAPU-LAPU",
