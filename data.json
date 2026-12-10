@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:20:09+08:00",
+  "updated_at": "2026-12-10T09:46:19+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "08:00",
+      "remarks": "VESSEL TRANSFER TO BERTH 4",
       "equipment": "0",
-      "activity_time": "02:19"
+      "activity_time": "01:45"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 15200,
       "progress": 0.7466666666666667,
       "stockpile": 12200,
-      "time": "07:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "08:30",
+      "remarks": "CONDUCT KY",
       "equipment": "CRANE 4",
-      "activity_time": "02:19"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "02:31",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "06:48"
+      "activity_time": "07:14"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "21:20",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "11:59"
+      "activity_time": "12:25"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 3000,
       "progress": 0.85,
       "stockpile": 2025,
-      "time": "07:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "08:30",
+      "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "02:19"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "02:25",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "06:54"
+      "activity_time": "07:20"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 23000,
       "progress": 0.041666666666666664,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "08:30",
+      "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "02:19"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 28000,
       "progress": 0,
       "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "08:30",
+      "remarks": "CONDUCT KY",
       "equipment": "0",
-      "activity_time": "02:19"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 10",
@@ -161,10 +161,10 @@
       "balance": 85000,
       "progress": 0,
       "stockpile": 14350,
-      "time": "07:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "09:00",
+      "remarks": "VESSEL TRANSFER TO BERTH 01",
       "equipment": "0",
-      "activity_time": "02:19"
+      "activity_time": "00:45"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:19"
+      "activity_time": "09:45"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "09:19"
+      "activity_time": "09:45"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:19"
+    "activity_time": "09:45"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:19"
+    "activity_time": "09:45"
   },
   "trucking": [
     {
