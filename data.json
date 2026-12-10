@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:02:39+08:00",
+  "updated_at": "2026-12-10T16:03:08+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,7 +13,7 @@
       "stockpile": 16350,
       "time": "14:47",
       "remarks": "LOADING SLING P19",
-      "equipment": "0",
+      "equipment": "CRANE 3",
       "activity_time": "01:15"
     },
     {
@@ -379,8 +379,8 @@
     "supervisor": "BERNABE,A",
     "checker": "CANOY/DALUSA/OBIAL",
     "pmc": "JOAN/WILLIAM",
-    "cranes": 4,
-    "forklifts": 6,
+    "cranes": 3,
+    "forklifts": 7,
     "stevedores": 44
   }
 }
