@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:40:55+08:00",
+  "updated_at": "2026-12-11T01:10:30+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 75650,
       "progress": 0.11,
       "stockpile": 15000,
-      "time": "22:38",
-      "remarks": "LOADING SLING S33",
+      "time": "01:00",
+      "remarks": "RESUME LOADING SLING",
       "equipment": "CRANE 3",
-      "activity_time": "02:02"
+      "activity_time": "00:10"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "16:55",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "07:45"
+      "activity_time": "08:15"
     },
     {
       "berth": "Berth 3",
@@ -56,10 +56,10 @@
       "balance": 30000,
       "progress": 0,
       "stockpile": 15000,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED",
+      "time": "01:00",
+      "remarks": "COMMENCE LOADING",
       "equipment": "FL 1",
-      "activity_time": "05:40"
+      "activity_time": "00:10"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "22:36",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "02:04"
+      "activity_time": "02:34"
     },
     {
       "berth": "Berth 6",
@@ -119,7 +119,7 @@
       "time": "22:10",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:30"
+      "activity_time": "03:00"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "22:46",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:54"
+      "activity_time": "02:24"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "19:00",
       "remarks": "CRANE INSPECTION FAILED",
       "equipment": "0",
-      "activity_time": "05:40"
+      "activity_time": "06:10"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "00:40"
+      "activity_time": "01:10"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "00:40"
+      "activity_time": "01:10"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "00:40"
+    "activity_time": "01:10"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "00:40"
+    "activity_time": "01:10"
   },
   "trucking": [
     {
