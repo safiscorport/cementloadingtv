@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:18:10+08:00",
+  "updated_at": "2026-12-11T11:19:30+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:28",
       "remarks": "LOADING SLING A20",
       "equipment": "CRANE 3",
-      "activity_time": "00:49"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "16:55",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "18:22"
+      "activity_time": "18:24"
     },
     {
       "berth": "Berth 3",
@@ -52,14 +52,14 @@
       "voyage": 4,
       "booking": 30000,
       "dispatch": 18000,
-      "loaded": 10000,
-      "balance": 20000,
-      "progress": 0.3333333333333333,
-      "stockpile": 8000,
+      "loaded": 11000,
+      "balance": 19000,
+      "progress": 0.36666666666666664,
+      "stockpile": 7000,
       "time": "10:52",
       "remarks": "LOADING SLING S38",
       "equipment": "FL 1",
-      "activity_time": "00:25"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "22:36",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "12:41"
+      "activity_time": "12:43"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "10:00",
       "remarks": "WAITING AVAILABLE SHORE CRANE",
       "equipment": "0",
-      "activity_time": "01:17"
+      "activity_time": "01:19"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "10:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:17"
+      "activity_time": "01:19"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "10:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:17"
+      "activity_time": "01:19"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "08:00",
       "remarks": "STAR CEBU TRANSFER TO BERTH 7",
       "equipment": "0",
-      "activity_time": "03:17"
+      "activity_time": "03:19"
     },
     {
       "berth": "Jetty",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 198000,
     "dispatch": 63350,
-    "loaded": 33350,
-    "balance": 164650,
-    "progress": 0.15391876750700278,
-    "stockpile": 30000
+    "loaded": 34350,
+    "balance": 163650,
+    "progress": 0.16058543417366947,
+    "stockpile": 29000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:17"
+      "activity_time": "11:19"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:17"
+      "activity_time": "11:19"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:17"
+    "activity_time": "11:19"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:17"
+    "activity_time": "11:19"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 433410
+      "y2026": 434410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16695620
+    "y2026": 16696620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 8000
+      "qty": 9000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 22000
+      "volume": 21000
     },
     {
       "client": "LAPU-LAPU",
