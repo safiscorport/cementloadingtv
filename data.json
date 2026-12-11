@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T11:20:10+08:00",
+  "updated_at": "2026-12-11T13:27:39+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "BARGE JB 5",
       "voyage": 3,
       "booking": 85000,
-      "dispatch": 34350,
+      "dispatch": 36350,
       "loaded": 17350,
       "balance": 67650,
       "progress": 0.20411764705882354,
-      "stockpile": 17000,
+      "stockpile": 19000,
       "time": "10:28",
       "remarks": "LOADING SLING A20",
       "equipment": "CRANE 3",
-      "activity_time": "00:51"
+      "activity_time": "02:59"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "16:55",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "18:24"
+      "activity_time": "20:32"
     },
     {
       "berth": "Berth 3",
@@ -51,15 +51,15 @@
       "vessel": "LADY OF PROSPERITY",
       "voyage": 4,
       "booking": 30000,
-      "dispatch": 18000,
+      "dispatch": 20000,
       "loaded": 12000,
       "balance": 18000,
       "progress": 0.4,
-      "stockpile": 6000,
+      "stockpile": 8000,
       "time": "10:52",
       "remarks": "LOADING SLING S38",
       "equipment": "FL 1",
-      "activity_time": "00:27"
+      "activity_time": "02:35"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "22:36",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "12:43"
+      "activity_time": "14:51"
     },
     {
       "berth": "Berth 6",
@@ -96,30 +96,30 @@
       "vessel": "STAR CEBU",
       "voyage": 1,
       "booking": 31000,
-      "dispatch": 5000,
+      "dispatch": 9000,
       "loaded": 0,
       "balance": 31000,
       "progress": 0,
-      "stockpile": 5000,
+      "stockpile": 9000,
       "time": "10:00",
       "remarks": "WAITING AVAILABLE SHORE CRANE",
       "equipment": "0",
-      "activity_time": "01:19"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 3000,
+      "dispatch": 4000,
       "loaded": 3000,
       "balance": 21000,
       "progress": 0.125,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "10:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:19"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "10:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:19"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "08:00",
       "remarks": "STAR CEBU TRANSFER TO BERTH 7",
       "equipment": "0",
-      "activity_time": "03:19"
+      "activity_time": "05:27"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 198000,
-    "dispatch": 63350,
+    "dispatch": 72350,
     "loaded": 35350,
     "balance": 162650,
     "progress": 0.16725210084033612,
-    "stockpile": 28000
+    "stockpile": 37000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:19"
+      "activity_time": "13:27"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:19"
+      "activity_time": "13:27"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:19"
+    "activity_time": "13:27"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:19"
+    "activity_time": "13:27"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 319010,
-      "daily": 6000
+      "September": 325010,
+      "daily": 12000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 117370,
-      "daily": 2000
+      "September": 120370,
+      "daily": 5000
     },
     {
       "hauler": "UCES",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 21000
+      "volume": 27000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 5000
+      "volume": 8000
     },
     {
       "client": "UCES",
