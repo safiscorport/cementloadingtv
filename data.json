@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:50:33+08:00",
+  "updated_at": "2026-12-12T20:13:16+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,8 +13,8 @@
       "stockpile": 0,
       "time": "19:00",
       "remarks": "WAITING MATERIAL POZZOLAN",
-      "equipment": "CRANE 4",
-      "activity_time": "00:50"
+      "equipment": "0",
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 2",
@@ -58,8 +58,8 @@
       "stockpile": 6000,
       "time": "19:00",
       "remarks": "VESSEL CLOSED / CLOUDY",
-      "equipment": "0",
-      "activity_time": "00:50"
+      "equipment": "CRANE 3",
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 5",
@@ -103,8 +103,8 @@
       "stockpile": 13000,
       "time": "19:00",
       "remarks": "WAITING PTMS PLASTADA",
-      "equipment": "CRANE 3",
-      "activity_time": "00:50"
+      "equipment": "CRANE 4",
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 8",
@@ -118,8 +118,8 @@
       "stockpile": 0,
       "time": "16:13",
       "remarks": "WAITING MATERIAL",
-      "equipment": "0",
-      "activity_time": "03:37"
+      "equipment": "FL 1",
+      "activity_time": "03:59"
     },
     {
       "berth": "Berth 9",
@@ -133,8 +133,8 @@
       "stockpile": 1000,
       "time": "19:00",
       "remarks": "FORKLIFT ONBOARD",
-      "equipment": "0",
-      "activity_time": "00:50"
+      "equipment": "FL 2",
+      "activity_time": "01:12"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:50"
+      "activity_time": "20:12"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:50"
+      "activity_time": "20:12"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:50"
+    "activity_time": "20:12"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:50"
+    "activity_time": "20:12"
   },
   "trucking": [
     {
