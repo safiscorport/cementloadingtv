@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:42:23+08:00",
+  "updated_at": "2026-12-12T14:48:12+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 43150,
       "progress": 0.4923529411764706,
       "stockpile": 3000,
-      "time": "05:07",
-      "remarks": "LOADING SLING S24",
+      "time": "14:30",
+      "remarks": "RESUME LOADING SLING",
       "equipment": "CRANE 4",
-      "activity_time": "09:34"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 2",
@@ -52,14 +52,14 @@
       "voyage": 4,
       "booking": 30000,
       "dispatch": 28000,
-      "loaded": 17000,
-      "balance": 13000,
-      "progress": 0.5666666666666667,
-      "stockpile": 11000,
-      "time": "21:00",
-      "remarks": "VESSEL REFUSE TO OPEN HATCH",
+      "loaded": 19000,
+      "balance": 11000,
+      "progress": 0.6333333333333333,
+      "stockpile": 9000,
+      "time": "14:30",
+      "remarks": "RESUME LOADING TONNER",
       "equipment": "0",
-      "activity_time": "17:41"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 5",
@@ -101,10 +101,10 @@
       "balance": 16500,
       "progress": 0.46774193548387094,
       "stockpile": 12000,
-      "time": "05:04",
-      "remarks": "LOADING SLING S41",
+      "time": "14:30",
+      "remarks": "RESUME LOADING SLING B2",
       "equipment": "CRANE 3",
-      "activity_time": "09:37"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 19000,
       "progress": 0.20833333333333334,
       "stockpile": 1000,
-      "time": "22:41",
-      "remarks": "WAITING MATERIAL",
+      "time": "13:00",
+      "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "16:00"
+      "activity_time": "01:47"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 24000,
       "progress": 0.14285714285714285,
       "stockpile": 1000,
-      "time": "19:20",
-      "remarks": "WAITING MATERIAL / VESSEL CLOSED",
+      "time": "14:30",
+      "remarks": "LOADING POZZOLAN S5",
       "equipment": "0",
-      "activity_time": "19:21"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 10",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 198000,
     "dispatch": 110350,
-    "loaded": 82350,
-    "balance": 115650,
-    "progress": 0.37559040390349685,
-    "stockpile": 28000
+    "loaded": 84350,
+    "balance": 113650,
+    "progress": 0.3889237372368302,
+    "stockpile": 26000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:41"
+      "activity_time": "14:47"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "14:41"
+      "activity_time": "14:47"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:41"
+    "activity_time": "14:47"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:41"
+    "activity_time": "14:47"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 482410
+      "y2026": 484410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16744620
+    "y2026": 16746620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 1500
+      "qty": 3500
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 20000
+      "volume": 18000
     },
     {
       "client": "LAPU-LAPU",
@@ -377,10 +377,10 @@
   ],
   "status": {
     "supervisor": "0",
-    "checker": "OBIAL / DALUSA/ TORREGOSA",
-    "pmc": "EBOY / VICKY",
-    "cranes": 4,
+    "checker": "OBIAL / DALUSA",
+    "pmc": "JOAN / WILLIAM",
+    "cranes": 3,
     "forklifts": 8,
-    "stevedores": 39
+    "stevedores": 42
   }
 }
