@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:57:42+08:00",
+  "updated_at": "2026-12-12T16:00:02+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,14 +7,14 @@
       "voyage": 3,
       "booking": 85000,
       "dispatch": 44850,
-      "loaded": 41850,
-      "balance": 43150,
-      "progress": 0.4923529411764706,
-      "stockpile": 3000,
+      "loaded": 42850,
+      "balance": 42150,
+      "progress": 0.5041176470588236,
+      "stockpile": 2000,
       "time": "15:07",
       "remarks": "LOADING SLING S42",
       "equipment": "CRANE 4",
-      "activity_time": "00:50"
+      "activity_time": "00:52"
     },
     {
       "berth": "Berth 2",
@@ -51,15 +51,15 @@
       "vessel": "LADY OF PROSPERITY",
       "voyage": 4,
       "booking": 30000,
-      "dispatch": 28000,
-      "loaded": 19000,
-      "balance": 11000,
-      "progress": 0.6333333333333333,
-      "stockpile": 9000,
+      "dispatch": 30000,
+      "loaded": 22000,
+      "balance": 8000,
+      "progress": 0.7333333333333333,
+      "stockpile": 8000,
       "time": "14:52",
       "remarks": "LOADING TONNER P2",
       "equipment": "0",
-      "activity_time": "01:05"
+      "activity_time": "01:07"
     },
     {
       "berth": "Berth 5",
@@ -97,14 +97,14 @@
       "voyage": 1,
       "booking": 31000,
       "dispatch": 26500,
-      "loaded": 14500,
-      "balance": 16500,
-      "progress": 0.46774193548387094,
-      "stockpile": 12000,
+      "loaded": 15500,
+      "balance": 15500,
+      "progress": 0.5,
+      "stockpile": 11000,
       "time": "15:08",
       "remarks": "WAITING SLING",
       "equipment": "CRANE 3",
-      "activity_time": "00:49"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "13:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "02:57"
+      "activity_time": "02:59"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "14:57",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:00"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 198000,
-    "dispatch": 110350,
-    "loaded": 85350,
-    "balance": 112650,
-    "progress": 0.3960665943796874,
-    "stockpile": 25000
+    "dispatch": 112350,
+    "loaded": 90350,
+    "balance": 107650,
+    "progress": 0.42487114845938373,
+    "stockpile": 22000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "15:57"
+      "activity_time": "15:59"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "15:57"
+      "activity_time": "15:59"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:57"
+    "activity_time": "15:59"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:57"
+    "activity_time": "15:59"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 125370,
-      "daily": "-"
+      "September": 127370,
+      "daily": 2000
     },
     {
       "hauler": "UCES",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 485410
+      "y2026": 490410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16747620
+    "y2026": 16752620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 4500
+      "qty": 9500
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 17000
+      "volume": 16000
     },
     {
       "client": "LAPU-LAPU",
@@ -356,11 +356,11 @@
     },
     {
       "client": "BADIE",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "PTMS",
-      "volume": 5000
+      "volume": 4000
     },
     {
       "client": "UCES",
