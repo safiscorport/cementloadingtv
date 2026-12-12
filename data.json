@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:50:43+08:00",
+  "updated_at": "2026-12-12T14:42:03+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,14 +7,14 @@
       "voyage": 3,
       "booking": 85000,
       "dispatch": 44850,
-      "loaded": 40350,
-      "balance": 44650,
-      "progress": 0.4747058823529412,
-      "stockpile": 4500,
+      "loaded": 41850,
+      "balance": 43150,
+      "progress": 0.4923529411764706,
+      "stockpile": 3000,
       "time": "05:07",
       "remarks": "LOADING SLING S24",
       "equipment": "CRANE 4",
-      "activity_time": "00:43"
+      "activity_time": "09:34"
     },
     {
       "berth": "Berth 2",
@@ -59,7 +59,7 @@
       "time": "21:00",
       "remarks": "VESSEL REFUSE TO OPEN HATCH",
       "equipment": "0",
-      "activity_time": "08:50"
+      "activity_time": "17:41"
     },
     {
       "berth": "Berth 5",
@@ -96,45 +96,45 @@
       "vessel": "STAR CEBU",
       "voyage": 1,
       "booking": 31000,
-      "dispatch": 20500,
+      "dispatch": 26500,
       "loaded": 14500,
       "balance": 16500,
       "progress": 0.46774193548387094,
-      "stockpile": 6000,
+      "stockpile": 12000,
       "time": "05:04",
       "remarks": "LOADING SLING S41",
       "equipment": "CRANE 3",
-      "activity_time": "00:46"
+      "activity_time": "09:37"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 5000,
+      "dispatch": 6000,
       "loaded": 5000,
       "balance": 19000,
       "progress": 0.20833333333333334,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "22:41",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:09"
+      "activity_time": "16:00"
     },
     {
       "berth": "Berth 9",
       "vessel": "NIEVES",
       "voyage": 8,
       "booking": 28000,
-      "dispatch": 4000,
+      "dispatch": 5000,
       "loaded": 4000,
       "balance": 24000,
       "progress": 0.14285714285714285,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "19:20",
       "remarks": "WAITING MATERIAL / VESSEL CLOSED",
       "equipment": "0",
-      "activity_time": "10:30"
+      "activity_time": "19:21"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 198000,
-    "dispatch": 102350,
-    "loaded": 80850,
-    "balance": 117150,
-    "progress": 0.372060992138791,
-    "stockpile": 21500
+    "dispatch": 110350,
+    "loaded": 82350,
+    "balance": 115650,
+    "progress": 0.37559040390349685,
+    "stockpile": 28000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "05:50"
+      "activity_time": "14:41"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "05:50"
+      "activity_time": "14:41"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "05:50"
+    "activity_time": "14:41"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "05:50"
+    "activity_time": "14:41"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 347010,
-      "daily": 34000
+      "September": 353010,
+      "daily": 6000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -241,14 +241,14 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 4000,
-      "daily": 2000
+      "September": 5000,
+      "daily": 1000
     },
     {
       "hauler": "PTMS",
       "August": 290955,
       "September": 125370,
-      "daily": 10000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 20000,
-      "daily": 2000
+      "September": 21000,
+      "daily": 1000
     },
     {
       "hauler": "FULACHE",
@@ -328,27 +328,27 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 480910
+      "y2026": 482410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16743120
+    "y2026": 16744620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 32000
+      "qty": 1500
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 23500
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 15500
+      "volume": 20000
     },
     {
       "client": "LAPU-LAPU",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": 1000
+      "volume": 2000
     },
     {
       "client": "PTMS",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "FULACHE",
