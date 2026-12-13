@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:33:34+08:00",
+  "updated_at": "2026-12-14T07:33:53+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -93,17 +93,17 @@
     },
     {
       "berth": "Berth 7",
-      "vessel": "STAR CEBU",
-      "voyage": 1,
-      "booking": 31000,
-      "dispatch": 31000,
-      "loaded": 31000,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
       "time": "07:00",
       "remarks": "VESSEL COMPLETE",
-      "equipment": "CRANE 4",
+      "equipment": "0",
       "activity_time": "00:33"
     },
     {
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 168000,
-    "dispatch": 103500,
-    "loaded": 103500,
+    "booking": 137000,
+    "dispatch": 72500,
+    "loaded": 72500,
     "balance": 64500,
-    "progress": 0.6173144257703082,
+    "progress": 0.4897525676937442,
     "stockpile": 0
   },
   "alpha": [
