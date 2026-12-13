@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:39:16+08:00",
+  "updated_at": "2026-12-13T09:55:18+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "0",
-      "activity_time": "02:38"
+      "activity_time": "02:55"
     },
     {
       "berth": "Berth 2",
@@ -58,8 +58,8 @@
       "stockpile": 0,
       "time": "23:18",
       "remarks": "LOADING COMPLETE",
-      "equipment": "CRANE 3",
-      "activity_time": "10:20"
+      "equipment": "0",
+      "activity_time": "10:37"
     },
     {
       "berth": "Berth 5",
@@ -101,10 +101,10 @@
       "balance": 5000,
       "progress": 0.8387096774193549,
       "stockpile": 5000,
-      "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "time": "20:00",
+      "remarks": "LOADING TONNERBAGS",
       "equipment": "CRANE 4",
-      "activity_time": "02:38"
+      "activity_time": "13:55"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 2",
-      "activity_time": "02:38"
+      "activity_time": "02:55"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:38"
+      "activity_time": "09:55"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "09:38"
+      "activity_time": "09:55"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:38"
+    "activity_time": "09:55"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "09:38"
+    "activity_time": "09:55"
   },
   "trucking": [
     {
