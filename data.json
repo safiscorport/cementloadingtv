@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:00:36+08:00",
+  "updated_at": "2026-12-13T09:39:16+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 38500,
       "progress": 0.5470588235294118,
       "stockpile": 0,
-      "time": "04:23",
-      "remarks": "WAITING MATERIAL",
+      "time": "07:00",
+      "remarks": "WAITING POZZOLAN",
       "equipment": "0",
-      "activity_time": "01:37"
+      "activity_time": "02:38"
     },
     {
       "berth": "Berth 2",
@@ -59,7 +59,7 @@
       "time": "23:18",
       "remarks": "LOADING COMPLETE",
       "equipment": "CRANE 3",
-      "activity_time": "06:42"
+      "activity_time": "10:20"
     },
     {
       "berth": "Berth 5",
@@ -101,10 +101,10 @@
       "balance": 5000,
       "progress": 0.8387096774193549,
       "stockpile": 5000,
-      "time": "05:04",
-      "remarks": "LOADING TONNER S60",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "CRANE 4",
-      "activity_time": "00:56"
+      "activity_time": "02:38"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 17000,
       "progress": 0.2916666666666667,
       "stockpile": 0,
-      "time": "04:01",
-      "remarks": "WAITING MATERIAL",
+      "time": "7;00",
+      "remarks": "WAITING POZZOLAN",
       "equipment": "FL 1",
-      "activity_time": "01:59"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 21000,
       "progress": 0.25,
       "stockpile": 0,
-      "time": "04:11",
-      "remarks": "WAITING MATERIAL",
+      "time": "07:00",
+      "remarks": "WAITING POZZOLAN",
       "equipment": "FL 2",
-      "activity_time": "01:49"
+      "activity_time": "02:38"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "06:00"
+      "activity_time": "09:38"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "06:00"
+      "activity_time": "09:38"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "06:00"
+    "activity_time": "09:38"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "06:00"
+    "activity_time": "09:38"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
       "September": 358160,
-      "daily": 11150
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -242,13 +242,13 @@
       "hauler": "BADIE",
       "August": 47130,
       "September": 7000,
-      "daily": 3000
+      "daily": "-"
     },
     {
       "hauler": "PTMS",
       "August": 290955,
       "September": 129370,
-      "daily": 4000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -260,7 +260,7 @@
       "hauler": "APLUS",
       "August": 90320,
       "September": 21000,
-      "daily": 1000
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,11 +338,11 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 14650
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 21000
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "0",
+    "supervisor": "BERNABE,A",
     "checker": "OBIAL / DALUSA",
-    "pmc": "EBOY / VICKY",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 4,
-    "forklifts": 8,
-    "stevedores": 33
+    "forklifts": 7,
+    "stevedores": 27
   }
 }
