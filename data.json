@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:56:50+08:00",
+  "updated_at": "2026-12-13T15:57:09+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -127,10 +127,10 @@
       "voyage": 8,
       "booking": 28000,
       "dispatch": 11000,
-      "loaded": 8000,
-      "balance": 20000,
-      "progress": 0.2857142857142857,
-      "stockpile": 3000,
+      "loaded": 9000,
+      "balance": 19000,
+      "progress": 0.32142857142857145,
+      "stockpile": 2000,
       "time": "15:10",
       "remarks": "RESUME LOADING POZZOLAN S24",
       "equipment": "FL 2",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 198000,
     "dispatch": 126500,
-    "loaded": 123500,
-    "balance": 74500,
-    "progress": 0.6332212885154062,
-    "stockpile": 3000
+    "loaded": 124500,
+    "balance": 73500,
+    "progress": 0.6403641456582634,
+    "stockpile": 2000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 523560
+      "y2026": 524560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16785770
+    "y2026": 16786770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 7000
+      "qty": 8000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "LAPU-LAPU",
