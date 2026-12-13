@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:32:54+08:00",
+  "updated_at": "2026-12-14T07:33:34+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAND",
       "equipment": "0",
-      "activity_time": "00:32"
+      "activity_time": "00:33"
     },
     {
       "berth": "Berth 2",
@@ -48,18 +48,18 @@
     },
     {
       "berth": "Berth 4",
-      "vessel": "LADY OF PROSPERITY",
-      "voyage": 4,
-      "booking": 30000,
-      "dispatch": 30000,
-      "loaded": 30000,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
       "time": "23:18",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "08:14"
+      "activity_time": "08:15"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "18:00",
       "remarks": "PULL OUT TRANSFER TO MABUHAY PORT",
       "equipment": "0",
-      "activity_time": "13:32"
+      "activity_time": "13:33"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "VESSEL COMPLETE",
       "equipment": "CRANE 4",
-      "activity_time": "00:32"
+      "activity_time": "00:33"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAND",
       "equipment": "FL 1",
-      "activity_time": "00:32"
+      "activity_time": "00:33"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 2",
-      "activity_time": "00:32"
+      "activity_time": "00:33"
     },
     {
       "berth": "Berth 10",
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 198000,
-    "dispatch": 133500,
-    "loaded": 133500,
+    "booking": 168000,
+    "dispatch": 103500,
+    "loaded": 103500,
     "balance": 64500,
-    "progress": 0.6938515406162465,
+    "progress": 0.6173144257703082,
     "stockpile": 0
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "07:32"
+      "activity_time": "07:33"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "07:32"
+      "activity_time": "07:33"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:32"
+    "activity_time": "07:33"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:32"
+    "activity_time": "07:33"
   },
   "trucking": [
     {
