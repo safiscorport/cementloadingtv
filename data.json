@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:08:23+08:00",
+  "updated_at": "2026-12-13T13:09:02+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -111,11 +111,11 @@
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 7000,
+      "dispatch": 8000,
       "loaded": 7000,
       "balance": 17000,
       "progress": 0.2916666666666667,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "7;00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 1",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 198000,
-    "dispatch": 124500,
+    "dispatch": 125500,
     "loaded": 122500,
     "balance": 75500,
     "progress": 0.6248879551820727,
-    "stockpile": 2000
+    "stockpile": 3000
   },
   "alpha": [
     {
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 7000,
-      "daily": "-"
+      "September": 8000,
+      "daily": 1000
     },
     {
       "hauler": "PTMS",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "PTMS",
