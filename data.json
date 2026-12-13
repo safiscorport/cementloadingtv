@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:09:55+08:00",
+  "updated_at": "2026-12-13T19:14:16+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "00:09"
+      "activity_time": "00:14"
     },
     {
       "berth": "Berth 2",
@@ -59,7 +59,7 @@
       "time": "23:18",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "19:51"
+      "activity_time": "19:56"
     },
     {
       "berth": "Berth 5",
@@ -104,37 +104,37 @@
       "time": "10:25",
       "remarks": "LOADING COMPLETE",
       "equipment": "CRANE 4",
-      "activity_time": "08:44"
+      "activity_time": "08:49"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 8000,
+      "dispatch": 9000,
       "loaded": 8000,
       "balance": 16000,
       "progress": 0.3333333333333333,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "19:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 1",
-      "activity_time": "00:09"
+      "activity_time": "00:14"
     },
     {
       "berth": "Berth 9",
       "vessel": "NIEVES",
       "voyage": 8,
       "booking": 28000,
-      "dispatch": 11000,
+      "dispatch": 12000,
       "loaded": 11000,
       "balance": 17000,
       "progress": 0.39285714285714285,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "19:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 2",
-      "activity_time": "00:09"
+      "activity_time": "00:14"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 198000,
-    "dispatch": 128500,
+    "dispatch": 130500,
     "loaded": 127500,
     "balance": 70500,
     "progress": 0.6570028011204482,
-    "stockpile": 1000
+    "stockpile": 3000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:09"
+      "activity_time": "19:14"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:09"
+      "activity_time": "19:14"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:09"
+    "activity_time": "19:14"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:09"
+    "activity_time": "19:14"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 362160,
-      "daily": 4000
+      "September": 363160,
+      "daily": 5000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 131370,
-      "daily": 2000
+      "September": 132370,
+      "daily": 3000
     },
     {
       "hauler": "UCES",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": 2000
     },
     {
       "client": "UCES",
