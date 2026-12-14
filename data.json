@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:45:33+08:00",
+  "updated_at": "2026-12-14T15:45:53+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,10 +7,10 @@
       "voyage": 3,
       "booking": 85000,
       "dispatch": 50500,
-      "loaded": 49500,
-      "balance": 35500,
-      "progress": 0.5823529411764706,
-      "stockpile": 1000,
+      "loaded": 50500,
+      "balance": 34500,
+      "progress": 0.5941176470588235,
+      "stockpile": 0,
       "time": "15:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 137000,
     "dispatch": 79500,
-    "loaded": 77500,
-    "balance": 59500,
-    "progress": 0.5572128851540618,
-    "stockpile": 2000
+    "loaded": 78500,
+    "balance": 58500,
+    "progress": 0.5611344537815127,
+    "stockpile": 1000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 538560
+      "y2026": 539560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16800770
+    "y2026": 16801770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 5000
+      "qty": 6000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "UCES",
