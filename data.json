@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:59:29+08:00",
+  "updated_at": "2026-12-14T23:08:47+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "01:59"
+      "activity_time": "04:08"
     },
     {
       "berth": "Berth 2",
@@ -119,22 +119,22 @@
       "time": "20:25",
       "remarks": "LOADING POZZOLAN A1",
       "equipment": "FL 1",
-      "activity_time": "00:34"
+      "activity_time": "02:43"
     },
     {
       "berth": "Berth 9",
       "vessel": "NIEVES",
       "voyage": 8,
       "booking": 28000,
-      "dispatch": 15000,
+      "dispatch": 16000,
       "loaded": 15000,
       "balance": 13000,
       "progress": 0.5357142857142857,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "20:30",
       "remarks": "LOADING POZZOLAN S21",
       "equipment": "FL 2",
-      "activity_time": "00:29"
+      "activity_time": "02:38"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 137000,
-    "dispatch": 85500,
+    "dispatch": 86500,
     "loaded": 84500,
     "balance": 52500,
     "progress": 0.6404995331465919,
-    "stockpile": 1000
+    "stockpile": 2000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "20:59"
+      "activity_time": "23:08"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "20:59"
+      "activity_time": "23:08"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:59"
+    "activity_time": "23:08"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:59"
+    "activity_time": "23:08"
   },
   "trucking": [
     {
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 8000,
-      "daily": "-"
+      "September": 9000,
+      "daily": 1000
     },
     {
       "hauler": "PTMS",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "PTMS",
