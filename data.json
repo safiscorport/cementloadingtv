@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:25:51+08:00",
+  "updated_at": "2026-12-14T13:10:44+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:25"
+      "activity_time": "02:10"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "06:10"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "06:10"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "06:10"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "02:25"
+      "activity_time": "04:10"
     },
     {
       "berth": "Berth 6",
@@ -89,7 +89,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "06:10"
     },
     {
       "berth": "Berth 7",
@@ -104,37 +104,37 @@
       "time": "08:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:25"
+      "activity_time": "05:10"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 13000,
+      "dispatch": 15000,
       "loaded": 12000,
       "balance": 12000,
       "progress": 0.5,
-      "stockpile": 1000,
+      "stockpile": 3000,
       "time": "11:20",
       "remarks": "WAITING APLUS TRUCKING",
       "equipment": "FL 1",
-      "activity_time": "00:05"
+      "activity_time": "01:50"
     },
     {
       "berth": "Berth 9",
       "vessel": "NIEVES",
       "voyage": 8,
       "booking": 28000,
-      "dispatch": 12000,
+      "dispatch": 13000,
       "loaded": 12000,
       "balance": 16000,
       "progress": 0.42857142857142855,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "11:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "00:25"
+      "activity_time": "02:10"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "06:10"
     },
     {
       "berth": "Jetty",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "06:10"
     }
   ],
   "total": {
     "booking": 137000,
-    "dispatch": 74500,
+    "dispatch": 77500,
     "loaded": 73500,
     "balance": 63500,
     "progress": 0.5036414565826332,
-    "stockpile": 1000
+    "stockpile": 4000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:25"
+      "activity_time": "13:10"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:25"
+      "activity_time": "13:10"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:25"
+    "activity_time": "13:10"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:25"
+    "activity_time": "13:10"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 366160,
-      "daily": 1000
+      "September": 369160,
+      "daily": 4000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": "-"
+      "volume": 3000
     },
     {
       "client": "LAPU-LAPU",
