@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:22:45+08:00",
+  "updated_at": "2026-12-15T07:30:35+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 32500,
       "progress": 0.6176470588235294,
       "stockpile": 0,
-      "time": "02:18",
-      "remarks": "WAITING POZZOLAN",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:04"
+      "activity_time": "00:30"
     },
     {
       "berth": "Berth 2",
@@ -116,10 +116,10 @@
       "balance": 5000,
       "progress": 0.7916666666666666,
       "stockpile": 0,
-      "time": "04:39",
-      "remarks": "LOADING POZZOLAN S10",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "01:43"
+      "activity_time": "00:30"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 12000,
       "progress": 0.5714285714285714,
       "stockpile": 0,
-      "time": "01:08",
-      "remarks": "LOADING POZZOLAN B2",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "05:14"
+      "activity_time": "00:30"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "06:22"
+      "activity_time": "07:30"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "06:22"
+      "activity_time": "07:30"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "06:22"
+    "activity_time": "07:30"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "06:22"
+    "activity_time": "07:30"
   },
   "trucking": [
     {
