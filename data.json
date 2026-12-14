@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:06:55+08:00",
+  "updated_at": "2026-12-15T06:08:53+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,14 +7,14 @@
       "voyage": 3,
       "booking": 85000,
       "dispatch": 52500,
-      "loaded": 51500,
-      "balance": 33500,
-      "progress": 0.6058823529411764,
-      "stockpile": 1000,
-      "time": "21:11",
+      "loaded": 52500,
+      "balance": 32500,
+      "progress": 0.6176470588235294,
+      "stockpile": 0,
+      "time": "02:18",
       "remarks": "WAITING POZZOLAN",
       "equipment": "0",
-      "activity_time": "06:55"
+      "activity_time": "03:50"
     },
     {
       "berth": "Berth 2",
@@ -116,10 +116,10 @@
       "balance": 5000,
       "progress": 0.7916666666666666,
       "stockpile": 0,
-      "time": "20:49",
-      "remarks": "WAITING POZZOLAN",
+      "time": "04:39",
+      "remarks": "LOADING POZZOLAN S10",
       "equipment": "FL 1",
-      "activity_time": "07:17"
+      "activity_time": "01:29"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "01:08",
       "remarks": "LOADING POZZOLAN B2",
       "equipment": "FL 2",
-      "activity_time": "02:58"
+      "activity_time": "05:00"
     },
     {
       "berth": "Berth 10",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 137000,
     "dispatch": 87500,
-    "loaded": 86500,
-    "balance": 50500,
-    "progress": 0.6563258636788049,
-    "stockpile": 1000
+    "loaded": 87500,
+    "balance": 49500,
+    "progress": 0.6602474323062558,
+    "stockpile": 0
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "04:06"
+      "activity_time": "06:08"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "04:06"
+      "activity_time": "06:08"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "04:06"
+    "activity_time": "06:08"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "04:06"
+    "activity_time": "06:08"
   },
   "trucking": [
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 547560
+      "y2026": 549560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16809770
+    "y2026": 16811770
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 5000
+      "qty": 7000
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "LAPU-LAPU",
