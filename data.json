@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:10:44+08:00",
+  "updated_at": "2026-12-14T14:22:55+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:10"
+      "activity_time": "03:22"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:10"
+      "activity_time": "07:22"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:10"
+      "activity_time": "07:22"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:10"
+      "activity_time": "07:22"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:10"
+      "activity_time": "05:22"
     },
     {
       "berth": "Berth 6",
@@ -89,7 +89,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:10"
+      "activity_time": "07:22"
     },
     {
       "berth": "Berth 7",
@@ -104,7 +104,7 @@
       "time": "08:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "05:10"
+      "activity_time": "06:22"
     },
     {
       "berth": "Berth 8",
@@ -112,14 +112,14 @@
       "voyage": 17,
       "booking": 24000,
       "dispatch": 15000,
-      "loaded": 12000,
-      "balance": 12000,
-      "progress": 0.5,
-      "stockpile": 3000,
+      "loaded": 13000,
+      "balance": 11000,
+      "progress": 0.5416666666666666,
+      "stockpile": 2000,
       "time": "11:20",
       "remarks": "WAITING APLUS TRUCKING",
       "equipment": "FL 1",
-      "activity_time": "01:50"
+      "activity_time": "03:02"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "11:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "02:10"
+      "activity_time": "03:22"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:10"
+      "activity_time": "07:22"
     },
     {
       "berth": "Jetty",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:10"
+      "activity_time": "07:22"
     }
   ],
   "total": {
     "booking": 137000,
     "dispatch": 77500,
-    "loaded": 73500,
-    "balance": 63500,
-    "progress": 0.5036414565826332,
-    "stockpile": 4000
+    "loaded": 74500,
+    "balance": 62500,
+    "progress": 0.517530345471522,
+    "stockpile": 3000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:10"
+      "activity_time": "14:22"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "13:10"
+      "activity_time": "14:22"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:10"
+    "activity_time": "14:22"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:10"
+    "activity_time": "14:22"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 534560
+      "y2026": 535560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16796770
+    "y2026": 16797770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 1000
+      "qty": 2000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 3000
+      "volume": 2000
     },
     {
       "client": "LAPU-LAPU",
