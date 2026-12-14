@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:34:42+08:00",
+  "updated_at": "2026-12-14T08:50:35+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAND",
       "equipment": "0",
-      "activity_time": "00:34"
+      "activity_time": "01:50"
     },
     {
       "berth": "Berth 2",
@@ -59,12 +59,12 @@
       "time": "23:18",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "08:16"
+      "activity_time": "09:32"
     },
     {
       "berth": "Berth 5",
-      "vessel": "EFG 8",
-      "voyage": 9,
+      "vessel": "VACANT",
+      "voyage": "-",
       "booking": 0,
       "dispatch": 0,
       "loaded": 0,
@@ -74,7 +74,7 @@
       "time": "18:00",
       "remarks": "PULL OUT TRANSFER TO MABUHAY PORT",
       "equipment": "0",
-      "activity_time": "13:34"
+      "activity_time": "14:50"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "VESSEL COMPLETE",
       "equipment": "0",
-      "activity_time": "00:34"
+      "activity_time": "01:50"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAND",
       "equipment": "FL 1",
-      "activity_time": "00:34"
+      "activity_time": "01:50"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 2",
-      "activity_time": "00:34"
+      "activity_time": "01:50"
     },
     {
       "berth": "Berth 10",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "07:34"
+      "activity_time": "08:50"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "07:34"
+      "activity_time": "08:50"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:34"
+    "activity_time": "08:50"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:34"
+    "activity_time": "08:50"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
       "September": 365160,
-      "daily": 7000
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -242,13 +242,13 @@
       "hauler": "BADIE",
       "August": 47130,
       "September": 8000,
-      "daily": 1000
+      "daily": "-"
     },
     {
       "hauler": "PTMS",
       "August": 290955,
       "September": 133370,
-      "daily": 4000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -338,11 +338,11 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 11000
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 6000
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
