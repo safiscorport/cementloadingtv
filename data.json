@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:12:59+08:00",
+  "updated_at": "2026-12-14T19:38:53+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "00:12"
+      "activity_time": "00:38"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "09:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "10:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 6",
@@ -86,10 +86,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 7",
@@ -101,10 +101,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "08:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "11:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 7000,
       "progress": 0.7083333333333334,
       "stockpile": 1000,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "19:40",
+      "remarks": "LOADING POZZOLAN S51",
       "equipment": "FL 1",
-      "activity_time": "00:12"
+      "activity_time": "23:58"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "00:12"
+      "activity_time": "00:38"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:12"
+      "activity_time": "00:00"
     },
     {
       "berth": "Jetty",
@@ -161,10 +161,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "07:00",
-      "remarks": "VACANT",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:12"
+      "activity_time": "00:00"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:12"
+      "activity_time": "19:38"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:12"
+      "activity_time": "19:38"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:12"
+    "activity_time": "19:38"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:12"
+    "activity_time": "19:38"
   },
   "trucking": [
     {
