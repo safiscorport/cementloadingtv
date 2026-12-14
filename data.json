@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:17:55+08:00",
+  "updated_at": "2026-12-14T20:18:54+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "01:17"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 2",
@@ -112,14 +112,14 @@
       "voyage": 17,
       "booking": 24000,
       "dispatch": 19000,
-      "loaded": 17000,
-      "balance": 7000,
-      "progress": 0.7083333333333334,
-      "stockpile": 2000,
-      "time": "19:40",
+      "loaded": 18000,
+      "balance": 6000,
+      "progress": 0.75,
+      "stockpile": 1000,
+      "time": "19:38",
       "remarks": "LOADING POZZOLAN S51",
       "equipment": "FL 1",
-      "activity_time": "00:37"
+      "activity_time": "00:40"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "01:17"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 10",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 137000,
     "dispatch": 85500,
-    "loaded": 81500,
-    "balance": 55500,
-    "progress": 0.6008169934640523,
-    "stockpile": 4000
+    "loaded": 82500,
+    "balance": 54500,
+    "progress": 0.6147058823529412,
+    "stockpile": 3000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "20:17"
+      "activity_time": "20:18"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "20:17"
+      "activity_time": "20:18"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:17"
+    "activity_time": "20:18"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:17"
+    "activity_time": "20:18"
   },
   "trucking": [
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 542560
+      "y2026": 543560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16804770
+    "y2026": 16805770
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 0
+      "qty": 1000
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "LAPU-LAPU",
