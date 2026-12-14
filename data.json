@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:19:42+08:00",
+  "updated_at": "2026-12-14T15:24:39+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "15:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:18"
+      "activity_time": "00:24"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:24"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:24"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:24"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "06:18"
+      "activity_time": "06:24"
     },
     {
       "berth": "Berth 6",
@@ -89,7 +89,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:24"
     },
     {
       "berth": "Berth 7",
@@ -104,22 +104,22 @@
       "time": "08:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "07:18"
+      "activity_time": "07:24"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 15000,
+      "dispatch": 16000,
       "loaded": 13000,
       "balance": 11000,
       "progress": 0.5416666666666666,
-      "stockpile": 2000,
+      "stockpile": 3000,
       "time": "13:38",
       "remarks": "LOADING SLING S5",
       "equipment": "FL 1",
-      "activity_time": "01:40"
+      "activity_time": "01:46"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "02:18"
+      "activity_time": "02:24"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:24"
     },
     {
       "berth": "Jetty",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "08:18"
+      "activity_time": "08:24"
     }
   ],
   "total": {
     "booking": 137000,
-    "dispatch": 77500,
+    "dispatch": 78500,
     "loaded": 74500,
     "balance": 62500,
     "progress": 0.517530345471522,
-    "stockpile": 3000
+    "stockpile": 4000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "15:18"
+      "activity_time": "15:24"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "15:18"
+      "activity_time": "15:24"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:18"
+    "activity_time": "15:24"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "15:18"
+    "activity_time": "15:24"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 133370,
-      "daily": "-"
+      "September": 134370,
+      "daily": 1000
     },
     {
       "hauler": "UCES",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "UCES",
