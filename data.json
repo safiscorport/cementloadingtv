@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:22:42+08:00",
+  "updated_at": "2026-12-14T11:25:51+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 35500,
       "progress": 0.5823529411764706,
       "stockpile": 0,
-      "time": "09:00",
-      "remarks": "WAITING POZZOLAN",
+      "time": "11:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:22"
+      "activity_time": "00:25"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:22"
+      "activity_time": "04:25"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:22"
+      "activity_time": "04:25"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:22"
+      "activity_time": "04:25"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "02:22"
+      "activity_time": "02:25"
     },
     {
       "berth": "Berth 6",
@@ -89,7 +89,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:22"
+      "activity_time": "04:25"
     },
     {
       "berth": "Berth 7",
@@ -104,7 +104,7 @@
       "time": "08:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:22"
+      "activity_time": "03:25"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 12000,
       "progress": 0.5,
       "stockpile": 1000,
-      "time": "09:00",
-      "remarks": "WAITING POZZOLAN",
+      "time": "11:20",
+      "remarks": "WAITING APLUS TRUCKING",
       "equipment": "FL 1",
-      "activity_time": "02:22"
+      "activity_time": "00:05"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 16000,
       "progress": 0.42857142857142855,
       "stockpile": 0,
-      "time": "09:00",
-      "remarks": "WAITING POZZOLAN",
+      "time": "11:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "FL 2",
-      "activity_time": "02:22"
+      "activity_time": "00:25"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "7;00",
+      "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "00:00"
+      "activity_time": "04:25"
     },
     {
       "berth": "Jetty",
@@ -164,7 +164,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "04:22"
+      "activity_time": "04:25"
     }
   ],
   "total": {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:22"
+      "activity_time": "11:25"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:22"
+      "activity_time": "11:25"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:22"
+    "activity_time": "11:25"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:22"
+    "activity_time": "11:25"
   },
   "trucking": [
     {
