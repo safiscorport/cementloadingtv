@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:14:05+08:00",
+  "updated_at": "2026-12-14T10:28:14+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "09:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "0",
-      "activity_time": "01:12"
+      "activity_time": "01:27"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:12"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:12"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:12"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "09:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "01:12"
+      "activity_time": "01:27"
     },
     {
       "berth": "Berth 6",
@@ -89,7 +89,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:12"
+      "activity_time": "03:27"
     },
     {
       "berth": "Berth 7",
@@ -104,22 +104,22 @@
       "time": "08:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "02:12"
+      "activity_time": "02:27"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 12000,
+      "dispatch": 13000,
       "loaded": 11000,
       "balance": 13000,
       "progress": 0.4583333333333333,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "09:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 1",
-      "activity_time": "01:12"
+      "activity_time": "01:27"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "09:00",
       "remarks": "WAITING POZZOLAN",
       "equipment": "FL 2",
-      "activity_time": "01:12"
+      "activity_time": "01:27"
     },
     {
       "berth": "Berth 10",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:12"
+      "activity_time": "03:27"
     }
   ],
   "total": {
     "booking": 137000,
-    "dispatch": 73500,
+    "dispatch": 74500,
     "loaded": 72500,
     "balance": 64500,
     "progress": 0.4897525676937442,
-    "stockpile": 1000
+    "stockpile": 2000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:12"
+      "activity_time": "10:27"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:12"
+      "activity_time": "10:27"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:12"
+    "activity_time": "10:27"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:12"
+    "activity_time": "10:27"
   },
   "trucking": [
     {
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 21000,
-      "daily": "-"
+      "September": 22000,
+      "daily": 1000
     },
     {
       "hauler": "FULACHE",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "FULACHE",
