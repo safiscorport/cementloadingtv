@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:08:22+08:00",
+  "updated_at": "2026-12-16T05:08:44+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -127,10 +127,10 @@
       "voyage": 8,
       "booking": 28000,
       "dispatch": 26000,
-      "loaded": 20000,
-      "balance": 8000,
-      "progress": 0.7142857142857143,
-      "stockpile": 6000,
+      "loaded": 21000,
+      "balance": 7000,
+      "progress": 0.75,
+      "stockpile": 5000,
       "time": "01:50",
       "remarks": "VESSEL CLOSED/ RAIN",
       "equipment": "0",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 162000,
     "dispatch": 107500,
-    "loaded": 99500,
-    "balance": 62500,
-    "progress": 0.6042577030812325,
-    "stockpile": 8000
+    "loaded": 100500,
+    "balance": 61500,
+    "progress": 0.6131862745098039,
+    "stockpile": 7000
   },
   "alpha": [
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 561560
+      "y2026": 562560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16823770
+    "y2026": 16824770
   },
   "daily_production": [
     {
@@ -342,7 +342,7 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 7000
+      "qty": 8000
     }
   ],
   "trucking_stockpile": [
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "PTMS",
