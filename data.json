@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:35:45+08:00",
+  "updated_at": "2026-12-15T17:03:55+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 31500,
       "progress": 0.6294117647058823,
       "stockpile": 0,
-      "time": "14:11",
-      "remarks": "LOADING POZZOLAN S40",
+      "time": "14:33",
+      "remarks": "WAITING POZZOLAN",
       "equipment": "CRANE 3",
-      "activity_time": "02:24"
+      "activity_time": "02:29"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 6",
@@ -89,7 +89,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 7",
@@ -104,22 +104,22 @@
       "time": "16:00",
       "remarks": "UNABLE TO COMMENCE LOADING / HATCH REPAIR",
       "equipment": "FL 1",
-      "activity_time": "00:35"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 19000,
+      "dispatch": 20000,
       "loaded": 19000,
       "balance": 5000,
       "progress": 0.7916666666666666,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:35"
+      "activity_time": "04:02"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 9000,
       "progress": 0.6785714285714286,
       "stockpile": 4000,
-      "time": "15:09",
-      "remarks": "LOADING POZZOLAN P17",
+      "time": "15:30",
+      "remarks": "WAITING POZZOLAN / MASONRY",
       "equipment": "0",
-      "activity_time": "01:26"
+      "activity_time": "01:32"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     },
     {
       "berth": "Jetty",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "10:02"
     }
   ],
   "total": {
     "booking": 162000,
-    "dispatch": 101500,
+    "dispatch": 102500,
     "loaded": 91500,
     "balance": 70500,
     "progress": 0.5249124649859944,
-    "stockpile": 10000
+    "stockpile": 11000
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "16:35"
+      "activity_time": "17:02"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:35"
+    "activity_time": "17:02"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:35"
+    "activity_time": "17:02"
   },
   "trucking": [
     {
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": 1000
+      "volume": 2000
     },
     {
       "client": "FULACHE",
