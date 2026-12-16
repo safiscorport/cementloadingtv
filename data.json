@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:45:57+08:00",
+  "updated_at": "2026-12-16T20:15:42+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 28500,
       "progress": 0.6647058823529411,
       "stockpile": 1000,
-      "time": "14:37",
-      "remarks": "LOADING SLING P3",
+      "time": "19:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 3",
-      "activity_time": "05:08"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 2",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "12:45"
+      "activity_time": "13:15"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 17000,
       "progress": 0.32,
       "stockpile": 0,
-      "time": "16:25",
-      "remarks": "LOADING SLING S5",
+      "time": "19:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "03:20"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 1000,
       "progress": 0.9583333333333334,
       "stockpile": 0,
-      "time": "15:05",
-      "remarks": "LOADING SLING P10",
+      "time": "19:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:40"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "16:56",
       "remarks": "COMPLETE LOADING",
       "equipment": "0",
-      "activity_time": "02:49"
+      "activity_time": "03:19"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 1000,
-      "time": "00:00",
-      "remarks": "VACANT",
+      "time": "19:00",
+      "remarks": "WAITING ADVISE",
       "equipment": "0",
-      "activity_time": "00:00"
+      "activity_time": "01:15"
     },
     {
       "berth": "Jetty",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:45"
+      "activity_time": "20:15"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:45"
+    "activity_time": "20:15"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:45"
+    "activity_time": "20:15"
   },
   "trucking": [
     {
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "NO VISOR",
-    "checker": "OBIAL, R/TORRES, J/ CANOY, E",
-    "pmc": "VICKY/EBOY",
+    "supervisor": "BERNABE,A",
+    "checker": "DALUSA / TORREGOSA",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 4,
     "forklifts": 7,
-    "stevedores": 0
+    "stevedores": 39
   }
 }
