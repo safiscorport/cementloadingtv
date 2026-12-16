@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:42:52+08:00",
+  "updated_at": "2026-12-17T05:07:10+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "23:02",
       "remarks": "WAITING POZZOLAN",
       "equipment": "CRANE 3",
-      "activity_time": "03:40"
+      "activity_time": "06:04"
     },
     {
       "berth": "Berth 2",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "19:42"
+      "activity_time": "22:06"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "07:42"
+      "activity_time": "10:06"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:42"
+      "activity_time": "10:06"
     },
     {
       "berth": "Berth 9",
@@ -134,21 +134,21 @@
       "time": "16:56",
       "remarks": "COMPLETE LOADING",
       "equipment": "0",
-      "activity_time": "09:46"
+      "activity_time": "12:10"
     },
     {
       "berth": "Berth 10",
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 0,
-      "dispatch": 7000,
+      "dispatch": 8000,
       "loaded": 4000,
       "balance": -4000,
       "progress": 0,
-      "stockpile": 3000,
+      "stockpile": 4000,
       "time": "00;08",
       "remarks": "LOADING TONNER S40",
-      "equipment": "0",
+      "equipment": "CRANE 4",
       "activity_time": "00:00"
     },
     {
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 162000,
-    "dispatch": 126500,
+    "dispatch": 127500,
     "loaded": 121500,
     "balance": 40500,
     "progress": 0.7416421568627451,
-    "stockpile": 5000
+    "stockpile": 6000
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "02:42"
+      "activity_time": "05:06"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "02:42"
+    "activity_time": "05:06"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "02:42"
+    "activity_time": "05:06"
   },
   "trucking": [
     {
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 13000,
-      "daily": 2000
+      "September": 14000,
+      "daily": 3000
     },
     {
       "hauler": "PTMS",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "PTMS",
