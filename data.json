@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:11:03+08:00",
+  "updated_at": "2026-12-16T10:35:21+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "LOADING POZZOLAN",
       "equipment": "CRANE 3",
-      "activity_time": "03:10"
+      "activity_time": "03:35"
     },
     {
       "berth": "Berth 2",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "03:10"
+      "activity_time": "03:35"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 1",
-      "activity_time": "03:10"
+      "activity_time": "03:35"
     },
     {
       "berth": "Berth 8",
       "vessel": "EMERALD STAR",
       "voyage": 17,
       "booking": 24000,
-      "dispatch": 21000,
+      "dispatch": 22000,
       "loaded": 21000,
       "balance": 3000,
       "progress": 0.875,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:10"
+      "activity_time": "03:35"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "08:35",
       "remarks": "LOADING SLING P2",
       "equipment": "0",
-      "activity_time": "01:35"
+      "activity_time": "02:00"
     },
     {
       "berth": "Berth 10",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 162000,
-    "dispatch": 110500,
+    "dispatch": 111500,
     "loaded": 103500,
     "balance": 58500,
     "progress": 0.6414600840336134,
-    "stockpile": 7000
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:10"
+      "activity_time": "10:35"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:10"
+    "activity_time": "10:35"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:10"
+    "activity_time": "10:35"
   },
   "trucking": [
     {
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 11000,
-      "daily": "-"
+      "September": 12000,
+      "daily": 1000
     },
     {
       "hauler": "PTMS",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": 1000
+      "volume": 2000
     },
     {
       "client": "PTMS",
