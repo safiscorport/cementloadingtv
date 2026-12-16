@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:45:34+08:00",
+  "updated_at": "2026-12-16T19:45:57+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -141,11 +141,11 @@
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 0,
-      "dispatch": 0,
+      "dispatch": 1000,
       "loaded": 0,
       "balance": 0,
       "progress": 0,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "00:00",
       "remarks": "VACANT",
       "equipment": "0",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 162000,
-    "dispatch": 116500,
+    "dispatch": 117500,
     "loaded": 115500,
     "balance": 46500,
     "progress": 0.7357598039215686,
-    "stockpile": 1000
+    "stockpile": 2000
   },
   "alpha": [
     {
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "LAPU-LAPU",
