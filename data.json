@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:44:24+08:00",
+  "updated_at": "2026-12-17T08:48:50+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "02:05",
       "remarks": "BARGE JB 5",
       "equipment": "CRANE 3",
-      "activity_time": "06:39"
+      "activity_time": "06:43"
     },
     {
       "berth": "Berth 2",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "01:44"
+      "activity_time": "01:48"
     },
     {
       "berth": "Berth 6",
@@ -104,37 +104,37 @@
       "time": "05:26",
       "remarks": "STAR FREEDOM",
       "equipment": "FL 1",
-      "activity_time": "03:18"
+      "activity_time": "03:22"
     },
     {
       "berth": "Berth 8",
-      "vessel": "EMERALD STAR",
-      "voyage": 17,
-      "booking": 24000,
-      "dispatch": 23000,
-      "loaded": 23000,
-      "balance": 1000,
-      "progress": 0.9583333333333334,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
       "stockpile": 0,
       "time": "19:00",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "13:44"
+      "activity_time": "13:48"
     },
     {
       "berth": "Berth 9",
-      "vessel": "NIEVES",
-      "voyage": 8,
-      "booking": 28000,
-      "dispatch": 28000,
-      "loaded": 28000,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
       "time": "16:56",
       "remarks": "VACANT",
       "equipment": "0",
-      "activity_time": "15:48"
+      "activity_time": "15:52"
     },
     {
       "berth": "Berth 10",
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 162000,
-    "dispatch": 128500,
-    "loaded": 125500,
-    "balance": 36500,
-    "progress": 0.7616421568627452,
+    "booking": 110000,
+    "dispatch": 77500,
+    "loaded": 74500,
+    "balance": 35500,
+    "progress": 0.5441176470588236,
     "stockpile": 3000
   },
   "alpha": [
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "08:44"
+      "activity_time": "08:48"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:44"
+    "activity_time": "08:48"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:44"
+    "activity_time": "08:48"
   },
   "trucking": [
     {
@@ -376,9 +376,9 @@
     }
   ],
   "status": {
-    "supervisor": "BERNABE,A",
-    "checker": "DALUSA / TORREGOSA",
-    "pmc": "JOAN / WILLIAM",
+    "supervisor": "PELIMER, JOVIC",
+    "checker": "OBIAL, R/ TORRES, J/ CANOY, E",
+    "pmc": "VICKY/EBOY",
     "cranes": 4,
     "forklifts": 7,
     "stevedores": 39
