@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:03:33+08:00",
+  "updated_at": "2026-12-18T20:04:03+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -51,11 +51,11 @@
       "vessel": "LADY OF REMEDY",
       "voyage": 15,
       "booking": 0,
-      "dispatch": 0,
+      "dispatch": 850,
       "loaded": 0,
       "balance": 0,
       "progress": 0,
-      "stockpile": 0,
+      "stockpile": 850,
       "time": "19:00",
       "remarks": "FOR CRANE INSPECTION",
       "equipment": "0",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 264500,
-    "dispatch": 132500,
+    "dispatch": 133350,
     "loaded": 120500,
     "balance": 144000,
     "progress": 0.38563784488154235,
-    "stockpile": 12000
+    "stockpile": 12850
   },
   "alpha": [
     {
@@ -229,8 +229,8 @@
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 415160,
-      "daily": 11000
+      "September": 416010,
+      "daily": 11850
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 5000
+      "volume": 5850
     },
     {
       "client": "LAPU-LAPU",
