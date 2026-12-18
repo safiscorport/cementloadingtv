@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:33:38+08:00",
+  "updated_at": "2026-12-18T09:51:06+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "02:50"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "CRANE 3",
-      "activity_time": "01:13"
+      "activity_time": "02:50"
     },
     {
       "berth": "Berth 3",
@@ -96,60 +96,60 @@
       "vessel": "STAR FREEDOM",
       "voyage": 18,
       "booking": 25000,
-      "dispatch": 12000,
+      "dispatch": 13000,
       "loaded": 11000,
       "balance": 14000,
       "progress": 0.44,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "02:50"
     },
     {
       "berth": "Berth 8",
       "vessel": "LADY OF DIVINE GRACE",
       "voyage": 13,
       "booking": 17500,
-      "dispatch": 4000,
+      "dispatch": 5000,
       "loaded": 3000,
       "balance": 14500,
       "progress": 0.17142857142857143,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "02:50"
     },
     {
       "berth": "Berth 9",
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 26000,
-      "dispatch": 13000,
-      "loaded": 12000,
-      "balance": 14000,
-      "progress": 0.46153846153846156,
-      "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "dispatch": 15000,
+      "loaded": 13000,
+      "balance": 13000,
+      "progress": 0.5,
+      "stockpile": 2000,
+      "time": "09:15",
+      "remarks": "LOADING TONNER B8",
       "equipment": "FL 1",
-      "activity_time": "01:13"
+      "activity_time": "00:35"
     },
     {
       "berth": "Berth 10",
       "vessel": "QUEEN CAROLYN",
       "voyage": 14,
       "booking": 40000,
-      "dispatch": 2000,
+      "dispatch": 3000,
       "loaded": 0,
       "balance": 40000,
       "progress": 0,
-      "stockpile": 2000,
+      "stockpile": 3000,
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "02:50"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 238500,
-    "dispatch": 105500,
-    "loaded": 96500,
-    "balance": 142000,
-    "progress": 0.3275206492853551,
-    "stockpile": 9000
+    "dispatch": 110500,
+    "loaded": 97500,
+    "balance": 141000,
+    "progress": 0.3339309056956116,
+    "stockpile": 13000
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "08:13"
+      "activity_time": "09:50"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:13"
+    "activity_time": "09:50"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:13"
+    "activity_time": "09:50"
   },
   "trucking": [
     {
@@ -241,14 +241,14 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 19000,
-      "daily": "-"
+      "September": 20000,
+      "daily": 1000
     },
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 159370,
-      "daily": "-"
+      "September": 162370,
+      "daily": 3000
     },
     {
       "hauler": "UCES",
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 30000,
-      "daily": "-"
+      "September": 31000,
+      "daily": 1000
     },
     {
       "hauler": "FULACHE",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 609560
+      "y2026": 610560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16871770
+    "y2026": 16872770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 0
+      "qty": 1000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": 4000
     },
     {
       "client": "UCES",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": 2000
+      "volume": 3000
     },
     {
       "client": "FULACHE",
