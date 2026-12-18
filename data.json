@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:23:05+08:00",
+  "updated_at": "2026-12-18T11:16:53+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,22 +14,22 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "03:22"
+      "activity_time": "04:16"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 10,
       "booking": 45000,
-      "dispatch": 9000,
-      "loaded": 8000,
-      "balance": 37000,
-      "progress": 0.17777777777777778,
+      "dispatch": 10000,
+      "loaded": 9000,
+      "balance": 36000,
+      "progress": 0.2,
       "stockpile": 1000,
-      "time": "10:00",
-      "remarks": "LOADING SLING S59",
+      "time": "11:30",
+      "remarks": "LOADING SLING P16",
       "equipment": "CRANE 3",
-      "activity_time": "00:22"
+      "activity_time": "23:46"
     },
     {
       "berth": "Berth 3",
@@ -97,14 +97,14 @@
       "voyage": 18,
       "booking": 25000,
       "dispatch": 13000,
-      "loaded": 11000,
-      "balance": 14000,
-      "progress": 0.44,
-      "stockpile": 2000,
-      "time": "07:00",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "loaded": 13000,
+      "balance": 12000,
+      "progress": 0.52,
+      "stockpile": 0,
+      "time": "09:05",
+      "remarks": "LOADING SLING P10",
       "equipment": "0",
-      "activity_time": "03:22"
+      "activity_time": "02:11"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "03:22"
+      "activity_time": "04:16"
     },
     {
       "berth": "Berth 9",
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 26000,
-      "dispatch": 15000,
-      "loaded": 13000,
-      "balance": 13000,
-      "progress": 0.5,
-      "stockpile": 2000,
-      "time": "09:15",
-      "remarks": "LOADING TONNER B8",
+      "dispatch": 16000,
+      "loaded": 15000,
+      "balance": 11000,
+      "progress": 0.5769230769230769,
+      "stockpile": 1000,
+      "time": "11:00",
+      "remarks": "LOADING TONNER P12",
       "equipment": "FL 1",
-      "activity_time": "01:07"
+      "activity_time": "00:16"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "VESSEL CLOSE / RAIN",
       "equipment": "0",
-      "activity_time": "03:22"
+      "activity_time": "04:16"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 238500,
-    "dispatch": 110500,
-    "loaded": 99500,
-    "balance": 139000,
-    "progress": 0.341338313103019,
-    "stockpile": 11000
+    "dispatch": 112500,
+    "loaded": 104500,
+    "balance": 134000,
+    "progress": 0.3711958629605688,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:22"
+      "activity_time": "11:16"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:22"
+    "activity_time": "11:16"
   },
   "anchorage": {
     "berth": " ",
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:22"
+    "activity_time": "11:16"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 404160,
-      "daily": "-"
+      "September": 405160,
+      "daily": 1000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 162370,
-      "daily": 3000
+      "September": 163370,
+      "daily": 4000
     },
     {
       "hauler": "UCES",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 612560
+      "y2026": 617560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16874770
+    "y2026": 16879770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 3000
+      "qty": 8000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 4000
+      "volume": 1000
     },
     {
       "client": "UCES",
