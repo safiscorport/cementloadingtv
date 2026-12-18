@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:34:25+08:00",
+  "updated_at": "2026-12-19T05:39:58+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 19500,
       "progress": 0.7705882352941177,
       "stockpile": 4000,
-      "time": "19:00",
-      "remarks": "WAITING BADIE REPOSITION",
+      "time": "01:12",
+      "remarks": "RESUME LOADING B5",
       "equipment": "CRANE 3",
-      "activity_time": "06:34"
+      "activity_time": "04:27"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "20:48",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:46"
+      "activity_time": "08:51"
     },
     {
       "berth": "Berth 3",
@@ -56,10 +56,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 11850,
-      "time": "23:00",
-      "remarks": "WAITING SHORECRANE ASSIST",
+      "time": "00:00",
+      "remarks": "COMMENCE LOADING S9",
       "equipment": "0",
-      "activity_time": "02:34"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "06:34"
+      "activity_time": "10:39"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED",
       "equipment": "0",
-      "activity_time": "06:34"
+      "activity_time": "10:39"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 8500,
       "progress": 0.5142857142857142,
       "stockpile": 6000,
-      "time": "22:08",
-      "remarks": "LOADING TONNER S51",
+      "time": "02:36",
+      "remarks": "LOADING TONNER S61",
       "equipment": "CRANE 4",
-      "activity_time": "03:26"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 9000,
       "progress": 0.6538461538461539,
       "stockpile": 1000,
-      "time": "23:19",
-      "remarks": "WAITING MATERIAL",
+      "time": "02:17",
+      "remarks": "LOADING TONNER P4",
       "equipment": "0",
-      "activity_time": "02:15"
+      "activity_time": "03:22"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "20:48",
       "remarks": "LOADING POUCH B8",
       "equipment": "0",
-      "activity_time": "04:46"
+      "activity_time": "08:51"
     },
     {
       "berth": "Jetty",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "01:34"
+      "activity_time": "05:39"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "01:34"
+    "activity_time": "05:39"
   },
   "trucking": [
     {
