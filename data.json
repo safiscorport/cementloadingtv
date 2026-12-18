@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:33:09+08:00",
+  "updated_at": "2026-12-18T19:34:59+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 19500,
       "progress": 0.7705882352941177,
       "stockpile": 3000,
-      "time": "16:51",
-      "remarks": "LOADING SLING P19",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "02:41"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 28000,
       "progress": 0.37777777777777777,
       "stockpile": 1000,
-      "time": "16:50",
-      "remarks": "LOADING SLING P9",
-      "equipment": "CRANE 3",
-      "activity_time": "02:42"
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
+      "equipment": "0",
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 3",
@@ -101,10 +101,10 @@
       "balance": 10000,
       "progress": 0.6,
       "stockpile": 0,
-      "time": "16:40",
-      "remarks": "LOADING SLING B7",
+      "time": "19:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:52"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 12500,
       "progress": 0.2857142857142857,
       "stockpile": 6000,
-      "time": "16:55",
-      "remarks": "WAITING SORE CRANE",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "02:37"
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 10000,
       "progress": 0.6153846153846154,
       "stockpile": 0,
-      "time": "15:12",
-      "remarks": "LOADING TONNER S57",
-      "equipment": "FL 1",
-      "activity_time": "04:20"
+      "time": "19:00",
+      "remarks": "WAITING MATERIAL",
+      "equipment": "0",
+      "activity_time": "00:34"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 38000,
       "progress": 0.05,
       "stockpile": 2000,
-      "time": "15:47",
-      "remarks": "LOADING SLING S47",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "03:45"
+      "activity_time": "00:34"
     },
     {
       "berth": "Jetty",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "19:32"
+      "activity_time": "19:34"
     }
   ],
   "foreign": {
@@ -211,7 +211,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:32"
+    "activity_time": "19:34"
   },
   "anchorage": {
     "berth": " ",
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "19:32"
+    "activity_time": "19:34"
   },
   "trucking": [
     {
@@ -376,10 +376,10 @@
     }
   ],
   "status": {
-    "supervisor": "PELIMER, JOVIC",
-    "checker": "OBIAL, R/ TORRES, J",
-    "pmc": "VICKY/EBOY",
-    "cranes": 3,
+    "supervisor": "-",
+    "checker": "DALUSA, ERWIN",
+    "pmc": "JOAN / WILLIAM",
+    "cranes": 4,
     "forklifts": 7,
     "stevedores": 0
   }
