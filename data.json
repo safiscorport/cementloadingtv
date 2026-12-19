@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:23:43+08:00",
+  "updated_at": "2026-12-19T10:16:43+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 18500,
       "progress": 0.7823529411764706,
       "stockpile": 4000,
-      "time": "03:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "00:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "CRANE 3",
-      "activity_time": "03:23"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 26000,
       "progress": 0.4222222222222222,
       "stockpile": 0,
-      "time": "20:48",
-      "remarks": "WAITING MATERIAL",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "09:35"
+      "activity_time": "03:16"
     },
     {
       "berth": "Berth 3",
@@ -56,10 +56,10 @@
       "balance": -1000,
       "progress": 0,
       "stockpile": 10850,
-      "time": "03:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "03:23"
+      "activity_time": "03:16"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 26000,
       "progress": 0,
       "stockpile": 1000,
-      "time": "19:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "11:23"
+      "activity_time": "03:16"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 10000,
       "progress": 0.6,
       "stockpile": 1000,
-      "time": "19:00",
-      "remarks": "VESSEL CLOSED",
+      "time": "09:24",
+      "remarks": "LOADING POZZOLAN S33",
       "equipment": "0",
-      "activity_time": "11:23"
+      "activity_time": "00:52"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 4500,
       "progress": 0.7428571428571429,
       "stockpile": 2000,
-      "time": "03:00",
-      "remarks": "VESSEL CLOSED / RAIN",
+      "time": "09:01",
+      "remarks": "LOADING TONNER S51",
       "equipment": "CRANE 4",
-      "activity_time": "03:23"
+      "activity_time": "01:15"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 8000,
       "progress": 0.6923076923076923,
       "stockpile": 0,
-      "time": "02:38",
-      "remarks": "WAITING MATERIAL",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "03:45"
+      "activity_time": "03:16"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 36000,
       "progress": 0.1,
       "stockpile": 1000,
-      "time": "21:00",
-      "remarks": "STOP LOADING / REPILE BAGS",
+      "time": "07:00",
+      "remarks": "WAITING BADIE TRUCKING",
       "equipment": "0",
-      "activity_time": "09:23"
+      "activity_time": "03:16"
     },
     {
       "berth": "Jetty",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "06:23"
+      "activity_time": "10:16"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "06:23"
+    "activity_time": "10:16"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
       "September": 431010,
-      "daily": 26850
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -242,13 +242,13 @@
       "hauler": "BADIE",
       "August": 47130,
       "September": 24000,
-      "daily": 5000
+      "daily": "-"
     },
     {
       "hauler": "PTMS",
       "August": 290955,
       "September": 175370,
-      "daily": 16000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -260,7 +260,7 @@
       "hauler": "APLUS",
       "August": 90320,
       "September": 33000,
-      "daily": 3000
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,11 +338,11 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 24000
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 16000
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
