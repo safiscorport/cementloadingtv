@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:43:29+08:00",
+  "updated_at": "2026-12-19T14:44:06+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -52,10 +52,10 @@
       "voyage": 15,
       "booking": 25000,
       "dispatch": 11850,
-      "loaded": 4850,
-      "balance": 20150,
-      "progress": 0.194,
-      "stockpile": 7000,
+      "loaded": 5850,
+      "balance": 19150,
+      "progress": 0.234,
+      "stockpile": 6000,
       "time": "13:38",
       "remarks": "LOADING SLING P16",
       "equipment": "CRANE 3",
@@ -67,10 +67,10 @@
       "voyage": 18,
       "booking": 26000,
       "dispatch": 6500,
-      "loaded": 1000,
-      "balance": 25000,
-      "progress": 0.038461538461538464,
-      "stockpile": 5500,
+      "loaded": 1500,
+      "balance": 24500,
+      "progress": 0.057692307692307696,
+      "stockpile": 5000,
       "time": "13:30",
       "remarks": "LOADING TONNER S61",
       "equipment": "0",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 309500,
     "dispatch": 167350,
-    "loaded": 147850,
-    "balance": 161650,
-    "progress": 0.4312343444500307,
-    "stockpile": 19500
+    "loaded": 149350,
+    "balance": 160150,
+    "progress": 0.4378155410312273,
+    "stockpile": 18000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 660910
+      "y2026": 662410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16923120
+    "y2026": 16924620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 11350
+      "qty": 12850
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 11500
+      "volume": 11000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 5000
+      "volume": 4000
     },
     {
       "client": "UCES",
