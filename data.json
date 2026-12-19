@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:52:17+08:00",
+  "updated_at": "2026-12-19T14:03:21+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "13:00",
       "remarks": "LOADING POZZOLAN",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "13:00",
       "remarks": "WAITING PTMS / BADIE PLASTADA",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "12:10",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "01:41"
+      "activity_time": "01:53"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "13:00",
       "remarks": "LOADING SLING",
       "equipment": "CRANE 3",
-      "activity_time": "00:51"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "13:00",
       "remarks": "FORKLIFT ONBOARD",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "00:51"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 8",
       "vessel": "LADY OF DIVINE GRACE",
       "voyage": 13,
       "booking": 17500,
-      "dispatch": 16500,
-      "loaded": 16500,
-      "balance": 1000,
-      "progress": 0.9428571428571428,
+      "dispatch": 17500,
+      "loaded": 17500,
+      "balance": 0,
+      "progress": 1,
       "stockpile": 0,
-      "time": "13:00",
-      "remarks": "LOADING LAST TRUCK",
+      "time": "13:58",
+      "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "00:05"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "06:51"
+      "activity_time": "07:03"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "13:00",
       "remarks": "LOADING POUCH B2",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "01:03"
     },
     {
       "berth": "Jetty",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 309500,
-    "dispatch": 164350,
-    "loaded": 146850,
-    "balance": 162650,
-    "progress": 0.4248851381008244,
+    "dispatch": 165350,
+    "loaded": 147850,
+    "balance": 161650,
+    "progress": 0.4312343444500307,
     "stockpile": 17500
   },
   "alpha": [
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "CONTINUE DISCHARGING",
       "equip": "1 PL FEED TO GEO DT",
-      "activity_time": "13:51"
+      "activity_time": "14:03"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:51"
+    "activity_time": "14:03"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 436010,
-      "daily": 5000
+      "September": 437010,
+      "daily": 6000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 659910
+      "y2026": 660910
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16922120
+    "y2026": 16923120
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 10350
+      "qty": 11350
     },
     {
       "shift": "2ND SHIFT",
