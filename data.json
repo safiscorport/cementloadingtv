@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:19:28+08:00",
+  "updated_at": "2026-12-19T17:19:54+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,10 +7,10 @@
       "voyage": 3,
       "booking": 85000,
       "dispatch": 72500,
-      "loaded": 68500,
-      "balance": 16500,
-      "progress": 0.8058823529411765,
-      "stockpile": 4000,
+      "loaded": 69500,
+      "balance": 15500,
+      "progress": 0.8176470588235294,
+      "stockpile": 3000,
       "time": "16:50",
       "remarks": "RESUME LOADING POZZO B2",
       "equipment": "0",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 309500,
     "dispatch": 174850,
-    "loaded": 156350,
-    "balance": 153150,
-    "progress": 0.4618055415898554,
-    "stockpile": 18500
+    "loaded": 157350,
+    "balance": 152150,
+    "progress": 0.46311273113233903,
+    "stockpile": 17500
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 669410
+      "y2026": 670410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16931620
+    "y2026": 16932620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 19850
+      "qty": 20850
     },
     {
       "shift": "2ND SHIFT",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "PTMS",
