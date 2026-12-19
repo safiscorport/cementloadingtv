@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T21:57:36+08:00",
+  "updated_at": "2026-12-19T22:21:00+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "BARGE JB 5",
       "voyage": 3,
       "booking": 85000,
-      "dispatch": 72500,
+      "dispatch": 73500,
       "loaded": 72500,
       "balance": 12500,
       "progress": 0.8529411764705882,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "20:59",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 3",
-      "activity_time": "00:58"
+      "activity_time": "01:21"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "20:51",
       "remarks": "LOADING POUCH P3",
       "equipment": "0",
-      "activity_time": "01:06"
+      "activity_time": "01:29"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "12:10",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "09:47"
+      "activity_time": "10:10"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "20:11",
       "remarks": "LOADING SLING P11",
       "equipment": "0",
-      "activity_time": "01:46"
+      "activity_time": "02:09"
     },
     {
       "berth": "Berth 5",
       "vessel": "NAPOLI",
       "voyage": 18,
       "booking": 26000,
-      "dispatch": 10000,
+      "dispatch": 11000,
       "loaded": 5500,
       "balance": 20500,
       "progress": 0.21153846153846154,
-      "stockpile": 4500,
+      "stockpile": 5500,
       "time": "21:07",
       "remarks": "LOADING TONNER S17",
       "equipment": "0",
-      "activity_time": "00:50"
+      "activity_time": "01:13"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "08:57"
+      "activity_time": "09:20"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "13:58",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "07:59"
+      "activity_time": "08:22"
     },
     {
       "berth": "Berth 9",
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 26000,
-      "dispatch": 21000,
+      "dispatch": 22000,
       "loaded": 18000,
       "balance": 8000,
       "progress": 0.6923076923076923,
-      "stockpile": 3000,
+      "stockpile": 4000,
       "time": "19:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "02:57"
+      "activity_time": "03:20"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "21:06",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:51"
+      "activity_time": "01:14"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 309500,
-    "dispatch": 180850,
+    "dispatch": 183850,
     "loaded": 168350,
     "balance": 141150,
     "progress": 0.4929887157142059,
-    "stockpile": 12500
+    "stockpile": 15500
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "CONTINUE DISCHARGING",
       "equip": "1 PL FEED TO GEO DT",
-      "activity_time": "21:57"
+      "activity_time": "22:20"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "21:57"
+    "activity_time": "22:20"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 448510,
-      "daily": 17500
+      "September": 450510,
+      "daily": 19500
     },
     {
       "hauler": "LAPU-LAPU",
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 180370,
-      "daily": 5000
+      "September": 181370,
+      "daily": 6000
     },
     {
       "hauler": "UCES",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 12500
+      "volume": 14500
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "UCES",
