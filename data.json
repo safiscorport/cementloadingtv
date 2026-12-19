@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:17:06+08:00",
+  "updated_at": "2026-12-19T10:17:59+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:17"
     },
     {
       "berth": "Berth 3",
@@ -52,14 +52,14 @@
       "voyage": 15,
       "booking": 0,
       "dispatch": 11850,
-      "loaded": 1000,
-      "balance": -1000,
+      "loaded": 2000,
+      "balance": -2000,
       "progress": 0,
-      "stockpile": 10850,
+      "stockpile": 9850,
       "time": "09:17",
       "remarks": "LOADING SLING S39",
       "equipment": "0",
-      "activity_time": "00:59"
+      "activity_time": "01:00"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:17"
     },
     {
       "berth": "Berth 6",
@@ -97,14 +97,14 @@
       "voyage": 18,
       "booking": 25000,
       "dispatch": 16000,
-      "loaded": 15000,
-      "balance": 10000,
-      "progress": 0.6,
-      "stockpile": 1000,
+      "loaded": 16000,
+      "balance": 9000,
+      "progress": 0.64,
+      "stockpile": 0,
       "time": "09:24",
       "remarks": "LOADING POZZOLAN S33",
       "equipment": "0",
-      "activity_time": "00:52"
+      "activity_time": "00:53"
     },
     {
       "berth": "Berth 8",
@@ -112,14 +112,14 @@
       "voyage": 13,
       "booking": 17500,
       "dispatch": 15000,
-      "loaded": 13000,
-      "balance": 4500,
-      "progress": 0.7428571428571429,
-      "stockpile": 2000,
+      "loaded": 15000,
+      "balance": 2500,
+      "progress": 0.8571428571428571,
+      "stockpile": 0,
       "time": "09:01",
       "remarks": "LOADING TONNER S51",
       "equipment": "CRANE 4",
-      "activity_time": "01:15"
+      "activity_time": "01:16"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:17"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING BADIE TRUCKING",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:17"
     },
     {
       "berth": "Jetty",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 264500,
     "dispatch": 156350,
-    "loaded": 136500,
-    "balance": 128000,
-    "progress": 0.477105714080504,
-    "stockpile": 19850
+    "loaded": 140500,
+    "balance": 124000,
+    "progress": 0.49914653040703455,
+    "stockpile": 15850
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:16"
+      "activity_time": "10:17"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:16"
+    "activity_time": "10:17"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 649560
+      "y2026": 653560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16911770
+    "y2026": 16915770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 0
+      "qty": 4000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 11850
+      "volume": 8850
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 6000
+      "volume": 5000
     },
     {
       "client": "UCES",
