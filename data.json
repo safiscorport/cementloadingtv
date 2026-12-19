@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:47:23+08:00",
+  "updated_at": "2026-12-19T13:52:17+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "13:00",
       "remarks": "LOADING POZZOLAN",
       "equipment": "0",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "13:00",
       "remarks": "WAITING PTMS / BADIE PLASTADA",
       "equipment": "0",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "12:10",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "01:36"
+      "activity_time": "01:41"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "13:00",
       "remarks": "LOADING SLING",
       "equipment": "CRANE 3",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "13:00",
       "remarks": "FORKLIFT ONBOARD",
       "equipment": "0",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "13:00",
       "remarks": "LOADING LAST TRUCK",
       "equipment": "0",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "06:46"
+      "activity_time": "06:51"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "13:00",
       "remarks": "LOADING POUCH B2",
       "equipment": "0",
-      "activity_time": "00:46"
+      "activity_time": "00:51"
     },
     {
       "berth": "Jetty",
@@ -178,37 +178,37 @@
   "alpha": [
     {
       "berth": "R1",
-      "vessel": "POSEIDON 27",
-      "materials": "SILICA",
-      "discharge": "0%",
-      "balance": "100%",
-      "progress": "0%",
-      "time": "1455H",
-      "remarks": "COMMENCE DISCHARGING",
-      "equip": "1 PL FEED TO 2 GEO DT",
-      "activity_time": "00:00"
-    },
-    {
-      "berth": "R2",
-      "vessel": "0",
-      "materials": "0",
+      "vessel": "LCT 288",
+      "materials": "-",
       "discharge": "0%",
       "balance": "0%",
       "progress": "0%",
       "time": "00:00",
-      "remarks": "-",
+      "remarks": "COMPLETE",
       "equip": "0",
-      "activity_time": "13:46"
+      "activity_time": "00:00"
+    },
+    {
+      "berth": "R2",
+      "vessel": "LCT 28",
+      "materials": "0",
+      "discharge": "60%",
+      "balance": "40%",
+      "progress": "60%",
+      "time": "00:00",
+      "remarks": "CONTINUE DISCHARGING",
+      "equip": "1 PL FEED TO GEO DT",
+      "activity_time": "13:51"
     }
   ],
   "foreign": {
     "berth": "Jetty",
     "vessel": "LFG ACE",
     "materials": "COAL",
-    "discharge": "10%",
-    "balance": "90%",
-    "progress": "10%",
-    "time": "1900H",
+    "discharge": "20%",
+    "balance": "80%",
+    "progress": "20%",
+    "time": "1300H",
     "remarks": "0",
     "equip": "0",
     "activity_time": "00:00"
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:46"
+    "activity_time": "13:51"
   },
   "trucking": [
     {
