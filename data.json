@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:28:39+08:00",
+  "updated_at": "2026-12-19T10:31:21+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,8 +13,8 @@
       "stockpile": 4000,
       "time": "08:00",
       "remarks": "LOADING POZZOLAN",
-      "equipment": "CRANE 3",
-      "activity_time": "02:28"
+      "equipment": "0",
+      "activity_time": "02:31"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:28"
+      "activity_time": "03:31"
     },
     {
       "berth": "Berth 3",
@@ -50,16 +50,16 @@
       "berth": "Berth 4",
       "vessel": "LADY OF REMEDY",
       "voyage": 15,
-      "booking": 0,
+      "booking": 25000,
       "dispatch": 11850,
       "loaded": 2000,
-      "balance": -2000,
-      "progress": 0,
+      "balance": 23000,
+      "progress": 0.08,
       "stockpile": 9850,
       "time": "09:17",
       "remarks": "LOADING SLING S39",
-      "equipment": "0",
-      "activity_time": "01:11"
+      "equipment": "CRANE 3",
+      "activity_time": "01:14"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "08:00",
       "remarks": "LOADING POUCH",
       "equipment": "0",
-      "activity_time": "02:28"
+      "activity_time": "02:31"
     },
     {
       "berth": "Berth 6",
@@ -103,8 +103,8 @@
       "stockpile": 0,
       "time": "09:24",
       "remarks": "LOADING POZZOLAN S33",
-      "equipment": "0",
-      "activity_time": "01:04"
+      "equipment": "CRANE 4",
+      "activity_time": "01:07"
     },
     {
       "berth": "Berth 8",
@@ -118,8 +118,8 @@
       "stockpile": 0,
       "time": "09:01",
       "remarks": "LOADING TONNER S51",
-      "equipment": "CRANE 4",
-      "activity_time": "01:27"
+      "equipment": "0",
+      "activity_time": "01:30"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "03:28"
+      "activity_time": "03:31"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING BADIE TRUCKING",
       "equipment": "0",
-      "activity_time": "03:28"
+      "activity_time": "03:31"
     },
     {
       "berth": "Jetty",
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 264500,
+    "booking": 289500,
     "dispatch": 156350,
     "loaded": 140500,
-    "balance": 124000,
-    "progress": 0.49914653040703455,
+    "balance": 149000,
+    "progress": 0.44675321410615526,
     "stockpile": 15850
   },
   "alpha": [
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "10:28"
+      "activity_time": "10:31"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:28"
+    "activity_time": "10:31"
   },
   "trucking": [
     {
