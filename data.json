@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:03:52+08:00",
+  "updated_at": "2026-12-19T11:05:26+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "08:00",
       "remarks": "LOADING POZZOLAN",
       "equipment": "0",
-      "activity_time": "03:03"
+      "activity_time": "03:05"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:03"
+      "activity_time": "04:05"
     },
     {
       "berth": "Berth 3",
@@ -52,14 +52,14 @@
       "voyage": 15,
       "booking": 25000,
       "dispatch": 11850,
-      "loaded": 2000,
-      "balance": 23000,
-      "progress": 0.08,
-      "stockpile": 9850,
+      "loaded": 4000,
+      "balance": 21000,
+      "progress": 0.16,
+      "stockpile": 7850,
       "time": "09:54",
       "remarks": "LOADING SLING P2",
       "equipment": "CRANE 3",
-      "activity_time": "01:09"
+      "activity_time": "01:11"
     },
     {
       "berth": "Berth 5",
@@ -67,14 +67,14 @@
       "voyage": 18,
       "booking": 26000,
       "dispatch": 1500,
-      "loaded": 0,
-      "balance": 26000,
-      "progress": 0,
-      "stockpile": 1500,
+      "loaded": 1000,
+      "balance": 25000,
+      "progress": 0.038461538461538464,
+      "stockpile": 500,
       "time": "10:05",
       "remarks": "LOADING POUCH P12",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:00"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "09:24",
       "remarks": "LOADING POZZOLAN S33",
       "equipment": "CRANE 4",
-      "activity_time": "01:39"
+      "activity_time": "01:41"
     },
     {
       "berth": "Berth 8",
       "vessel": "LADY OF DIVINE GRACE",
       "voyage": 13,
       "booking": 17500,
-      "dispatch": 15000,
-      "loaded": 15000,
-      "balance": 2500,
-      "progress": 0.8571428571428571,
+      "dispatch": 16000,
+      "loaded": 16000,
+      "balance": 1500,
+      "progress": 0.9142857142857143,
       "stockpile": 0,
       "time": "10:19",
       "remarks": "LOADING TONNER S60",
       "equipment": "0",
-      "activity_time": "00:44"
+      "activity_time": "00:46"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "04:03"
+      "activity_time": "04:05"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING BADIE TRUCKING",
       "equipment": "0",
-      "activity_time": "04:03"
+      "activity_time": "04:05"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 289500,
-    "dispatch": 156850,
-    "loaded": 140500,
-    "balance": 149000,
-    "progress": 0.44675321410615526,
-    "stockpile": 16350
+    "dispatch": 157850,
+    "loaded": 144500,
+    "balance": 145000,
+    "progress": 0.4687037635567047,
+    "stockpile": 13350
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "11:03"
+      "activity_time": "11:05"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:03"
+    "activity_time": "11:05"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 431510,
-      "daily": 500
+      "September": 432510,
+      "daily": 1500
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 653560
+      "y2026": 657560
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16915770
+    "y2026": 16919770
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 4000
+      "qty": 8000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 9350
+      "volume": 8350
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 5000
+      "volume": 3000
     },
     {
       "client": "UCES",
