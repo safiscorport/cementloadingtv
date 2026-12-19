@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:06:11+08:00",
+  "updated_at": "2026-12-19T20:19:05+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "KY TOOLBOX",
       "equipment": "CRANE 3",
-      "activity_time": "01:05"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "19:00",
       "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "01:05"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "12:10",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "07:55"
+      "activity_time": "08:08"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED",
       "equipment": "0",
-      "activity_time": "01:05"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED",
       "equipment": "0",
-      "activity_time": "01:05"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "07:05"
+      "activity_time": "07:18"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "13:58",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "06:07"
+      "activity_time": "06:20"
     },
     {
       "berth": "Berth 9",
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 26000,
-      "dispatch": 20000,
+      "dispatch": 21000,
       "loaded": 18000,
       "balance": 8000,
       "progress": 0.6923076923076923,
-      "stockpile": 2000,
+      "stockpile": 3000,
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "13:05"
+      "activity_time": "13:18"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "19:00",
       "remarks": "VESSEL CLOSED",
       "equipment": "0",
-      "activity_time": "01:05"
+      "activity_time": "01:18"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 309500,
-    "dispatch": 177850,
+    "dispatch": 178850,
     "loaded": 157350,
     "balance": 152150,
     "progress": 0.46311273113233903,
-    "stockpile": 20500
+    "stockpile": 21500
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "CONTINUE DISCHARGING",
       "equip": "1 PL FEED TO GEO DT",
-      "activity_time": "20:05"
+      "activity_time": "20:18"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "20:05"
+    "activity_time": "20:18"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 445510,
-      "daily": 14500
+      "September": 446510,
+      "daily": 15500
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 13500
+      "volume": 14500
     },
     {
       "client": "LAPU-LAPU",
