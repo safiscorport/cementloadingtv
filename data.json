@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:23:02+08:00",
+  "updated_at": "2026-12-19T19:37:03+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,22 +14,22 @@
       "time": "16:50",
       "remarks": "RESUME LOADING POZZO B2",
       "equipment": "0",
-      "activity_time": "00:32"
+      "activity_time": "02:46"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 10,
       "booking": 45000,
-      "dispatch": 22000,
+      "dispatch": 23000,
       "loaded": 20000,
       "balance": 25000,
       "progress": 0.4444444444444444,
-      "stockpile": 2000,
+      "stockpile": 3000,
       "time": "15:30",
       "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "01:52"
+      "activity_time": "04:06"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "12:10",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "05:12"
+      "activity_time": "07:26"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 3",
-      "activity_time": "01:22"
+      "activity_time": "03:36"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "01:22"
+      "activity_time": "03:36"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "13:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "04:22"
+      "activity_time": "06:36"
     },
     {
       "berth": "Berth 8",
@@ -119,37 +119,37 @@
       "time": "13:58",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "03:24"
+      "activity_time": "05:38"
     },
     {
       "berth": "Berth 9",
       "vessel": "EASTERN CEBU",
       "voyage": 19,
       "booking": 26000,
-      "dispatch": 19000,
+      "dispatch": 20000,
       "loaded": 18000,
       "balance": 8000,
       "progress": 0.6923076923076923,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "10:22"
+      "activity_time": "12:36"
     },
     {
       "berth": "Berth 10",
       "vessel": "QUEEN CAROLYN",
       "voyage": 14,
       "booking": 40000,
-      "dispatch": 6000,
+      "dispatch": 7000,
       "loaded": 5000,
       "balance": 35000,
       "progress": 0.125,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "01:22"
+      "activity_time": "03:36"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 309500,
-    "dispatch": 174850,
+    "dispatch": 177850,
     "loaded": 157350,
     "balance": 152150,
     "progress": 0.46311273113233903,
-    "stockpile": 17500
+    "stockpile": 20500
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "CONTINUE DISCHARGING",
       "equip": "1 PL FEED TO GEO DT",
-      "activity_time": "17:22"
+      "activity_time": "19:36"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:22"
+    "activity_time": "19:36"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 443510,
-      "daily": 12500
+      "September": 445510,
+      "daily": 14500
     },
     {
       "hauler": "LAPU-LAPU",
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 25000,
-      "daily": 1000
+      "September": 26000,
+      "daily": 2000
     },
     {
       "hauler": "PTMS",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 11500
+      "volume": 13500
     },
     {
       "client": "LAPU-LAPU",
@@ -356,7 +356,7 @@
     },
     {
       "client": "BADIE",
-      "volume": "-"
+      "volume": 1000
     },
     {
       "client": "PTMS",
