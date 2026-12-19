@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:14:03+08:00",
+  "updated_at": "2026-12-19T13:19:37+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 18500,
       "progress": 0.7823529411764706,
       "stockpile": 5000,
-      "time": "08:00",
+      "time": "13:00",
       "remarks": "LOADING POZZOLAN",
       "equipment": "0",
-      "activity_time": "05:13"
+      "activity_time": "00:19"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "13:00",
       "remarks": "WAITING PTMS / BADIE PLASTADA",
       "equipment": "0",
-      "activity_time": "00:13"
+      "activity_time": "00:19"
     },
     {
       "berth": "Berth 3",
@@ -56,10 +56,10 @@
       "balance": 20150,
       "progress": 0.194,
       "stockpile": 7000,
-      "time": "10:33",
-      "remarks": "LOADING SLING S43",
+      "time": "13:00",
+      "remarks": "LOADING SLING",
       "equipment": "CRANE 3",
-      "activity_time": "02:40"
+      "activity_time": "00:19"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "10:05",
       "remarks": "LOADING POUCH P12",
       "equipment": "0",
-      "activity_time": "03:08"
+      "activity_time": "03:14"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 9000,
       "progress": 0.64,
       "stockpile": 0,
-      "time": "09:24",
-      "remarks": "LOADING POZZOLAN S33",
+      "time": "13:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "03:49"
+      "activity_time": "00:19"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 1000,
       "progress": 0.9428571428571428,
       "stockpile": 0,
-      "time": "11:01",
-      "remarks": "LOADING TONNER S61",
+      "time": "13:00",
+      "remarks": "LOADING LAST TRUCK",
       "equipment": "0",
-      "activity_time": "02:12"
+      "activity_time": "00:19"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "07:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "06:13"
+      "activity_time": "06:19"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 36000,
       "progress": 0.1,
       "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "WAITING BADIE TRUCKING",
+      "time": "13:00",
+      "remarks": "LOADING POUCH B2",
       "equipment": "0",
-      "activity_time": "06:13"
+      "activity_time": "00:19"
     },
     {
       "berth": "Jetty",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "-",
       "equip": "0",
-      "activity_time": "13:13"
+      "activity_time": "13:19"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:13"
+    "activity_time": "13:19"
   },
   "trucking": [
     {
