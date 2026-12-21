@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:00:45+08:00",
+  "updated_at": "2026-12-21T11:01:07+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,7 +13,7 @@
       "stockpile": 1000,
       "time": "10:30",
       "remarks": "LOADING POZZOLAN S2",
-      "equipment": "CRANE 3",
+      "equipment": "0",
       "activity_time": "00:30"
     },
     {
@@ -103,7 +103,7 @@
       "stockpile": 0,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
-      "equipment": "CRANE 4",
+      "equipment": "0",
       "activity_time": "04:00"
     },
     {
@@ -377,10 +377,10 @@
   ],
   "status": {
     "supervisor": "BERNABE,A",
-    "checker": "DALUSA",
+    "checker": "DALUSA / OBIAL",
     "pmc": "JOAN / WILLIAM",
-    "cranes": 4,
-    "forklifts": 5,
-    "stevedores": 27
+    "cranes": 3,
+    "forklifts": 0,
+    "stevedores": 0
   }
 }
