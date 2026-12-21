@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:57:15+08:00",
+  "updated_at": "2026-12-21T13:01:22+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:46",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "02:10"
+      "activity_time": "02:15"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:56"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:56"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:56"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 5",
@@ -72,9 +72,9 @@
       "progress": 0.02,
       "stockpile": 0,
       "time": "07:00",
-      "remarks": "WAITING FOR ADVISE / STANDBY",
+      "remarks": "WAITING SLING",
       "equipment": "0",
-      "activity_time": "05:56"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:56"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 8",
-      "vessel": "LADY OF DIVINE GRACE",
-      "voyage": 13,
-      "booking": 17500,
-      "dispatch": 17500,
-      "loaded": 17500,
-      "balance": 0,
-      "progress": 1,
-      "stockpile": 0,
-      "time": "16:25",
-      "remarks": "LOADING TONNER S17",
+      "vessel": "NAPOLI",
+      "voyage": 18,
+      "booking": 0,
+      "dispatch": 16000,
+      "loaded": 13000,
+      "balance": -13000,
+      "progress": 0,
+      "stockpile": 3000,
+      "time": "07:00",
+      "remarks": "WAITING SLING",
       "equipment": "0",
-      "activity_time": "20:31"
+      "activity_time": "06:01"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "10:26",
       "remarks": "COMPLETE LOADING",
       "equipment": "0",
-      "activity_time": "02:30"
+      "activity_time": "02:35"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "11:31",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:25"
+      "activity_time": "01:30"
     },
     {
       "berth": "Jetty",
@@ -168,12 +168,12 @@
     }
   ],
   "total": {
-    "booking": 333500,
-    "dispatch": 184850,
-    "loaded": 183850,
-    "balance": 149650,
-    "progress": 0.5464829339143065,
-    "stockpile": 1000
+    "booking": 316000,
+    "dispatch": 183350,
+    "loaded": 179350,
+    "balance": 136650,
+    "progress": 0.4897933006535948,
+    "stockpile": 4000
   },
   "alpha": [
     {
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "CONTINUE DISCHARGING",
       "equip": "1 PL FEED TO GEO DT",
-      "activity_time": "12:56"
+      "activity_time": "13:01"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "12:56"
+    "activity_time": "13:01"
   },
   "trucking": [
     {
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": "-"
+      "volume": 3000
     },
     {
       "client": "LAPU-LAPU",
