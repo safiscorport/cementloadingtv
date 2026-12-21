@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T11:19:33+08:00",
+  "updated_at": "2026-12-21T11:20:09+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "BARGE JB 5",
       "voyage": 3,
       "booking": 85000,
-      "dispatch": 75500,
-      "loaded": 74500,
-      "balance": 10500,
-      "progress": 0.8764705882352941,
+      "dispatch": 76500,
+      "loaded": 75500,
+      "balance": 9500,
+      "progress": 0.888235294117647,
       "stockpile": 1000,
       "time": "10:46",
       "remarks": "WAITING MATERIAL",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 333500,
-    "dispatch": 182850,
-    "loaded": 181850,
-    "balance": 151650,
-    "progress": 0.542397966594045,
+    "dispatch": 183850,
+    "loaded": 182850,
+    "balance": 150650,
+    "progress": 0.5437051561365287,
     "stockpile": 1000
   },
   "alpha": [
@@ -229,8 +229,8 @@
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 459510,
-      "daily": "-"
+      "September": 460510,
+      "daily": 1000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 707910
+      "y2026": 708910
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16970120
+    "y2026": 16971120
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 0
+      "qty": 1000
     },
     {
       "shift": "2ND SHIFT",
