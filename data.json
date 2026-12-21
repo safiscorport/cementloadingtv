@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:37:25+08:00",
+  "updated_at": "2026-12-22T01:40:59+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "17:15",
       "remarks": "LOADING POZZOLAN B2",
       "equipment": "CRANE 3",
-      "activity_time": "08:22"
+      "activity_time": "08:25"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "18:37"
+      "activity_time": "18:40"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "18:37"
+      "activity_time": "18:40"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "18:37"
+      "activity_time": "18:40"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 40500,
       "progress": 0.19,
       "stockpile": 2000,
-      "time": "22:23",
-      "remarks": "LOADING TONNER P10",
+      "time": "00:16",
+      "remarks": "LOADING TONNER S40",
       "equipment": "0",
-      "activity_time": "03:14"
+      "activity_time": "01:24"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "14:01",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "11:36"
+      "activity_time": "11:39"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 10500,
       "progress": 0.5961538461538461,
       "stockpile": 3000,
-      "time": "21:18",
-      "remarks": "LOADING SLING P3",
+      "time": "23:21",
+      "remarks": "LOADING TONNER S58",
       "equipment": "0",
-      "activity_time": "04:19"
+      "activity_time": "02:19"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": -5500,
       "progress": 0,
       "stockpile": 0,
-      "time": "22:02",
-      "remarks": "LOADING SLING S36",
+      "time": "00:22",
+      "remarks": "LOADING SLING S10",
       "equipment": "0",
-      "activity_time": "03:35"
+      "activity_time": "01:18"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "11:31",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "14:06"
+      "activity_time": "14:09"
     },
     {
       "berth": "Jetty",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "CONTINUE DISCHARGING",
       "equip": "1 PL FEED TO GEO DT",
-      "activity_time": "01:37"
+      "activity_time": "01:40"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "01:37"
+    "activity_time": "01:40"
   },
   "trucking": [
     {
