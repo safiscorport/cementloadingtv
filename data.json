@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:16:35+08:00",
+  "updated_at": "2026-12-21T16:17:08+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,10 +7,10 @@
       "voyage": 3,
       "booking": 85000,
       "dispatch": 77500,
-      "loaded": 75500,
-      "balance": 9500,
-      "progress": 0.888235294117647,
-      "stockpile": 2000,
+      "loaded": 76500,
+      "balance": 8500,
+      "progress": 0.9,
+      "stockpile": 1000,
       "time": "15:08",
       "remarks": "LOADIN POZZOLAN S38",
       "equipment": "CRANE 3",
@@ -67,10 +67,10 @@
       "voyage": 1,
       "booking": 50000,
       "dispatch": 7000,
-      "loaded": 2000,
-      "balance": 48000,
-      "progress": 0.04,
-      "stockpile": 5000,
+      "loaded": 3000,
+      "balance": 47000,
+      "progress": 0.06,
+      "stockpile": 4000,
       "time": "14:57",
       "remarks": "LOADING TONNER S1",
       "equipment": "0",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 342000,
     "dispatch": 191350,
-    "loaded": 181350,
-    "balance": 160650,
-    "progress": 0.4975940450254175,
-    "stockpile": 10000
+    "loaded": 183350,
+    "balance": 158650,
+    "progress": 0.5011234567901234,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 711910
+      "y2026": 713910
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 16974120
+    "y2026": 16976120
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 4000
+      "qty": 6000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 8000
+      "volume": 6000
     },
     {
       "client": "LAPU-LAPU",
