@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:52:26+08:00",
+  "updated_at": "2026-12-22T08:52:57+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -126,10 +126,10 @@
       "vessel": "EFG 5",
       "voyage": 8,
       "booking": 30000,
-      "dispatch": 14500,
-      "loaded": 11500,
-      "balance": 18500,
-      "progress": 0.38333333333333336,
+      "dispatch": 15500,
+      "loaded": 12500,
+      "balance": 17500,
+      "progress": 0.4166666666666667,
       "stockpile": 3000,
       "time": "08:20",
       "remarks": "LOADING SLING S42",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 346000,
-    "dispatch": 191850,
-    "loaded": 185850,
-    "balance": 160150,
-    "progress": 0.48074973465169546,
+    "dispatch": 192850,
+    "loaded": 186850,
+    "balance": 159150,
+    "progress": 0.4844534383553991,
     "stockpile": 6000
   },
   "alpha": [
@@ -229,8 +229,8 @@
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 482010,
-      "daily": 1000
+      "September": 483010,
+      "daily": 2000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 742410
+      "y2026": 743410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17004620
+    "y2026": 17005620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 0
+      "qty": 1000
     },
     {
       "shift": "2ND SHIFT",
