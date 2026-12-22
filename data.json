@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:02:18+08:00",
+  "updated_at": "2026-12-22T11:03:41+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:01"
+      "activity_time": "04:03"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:01"
+      "activity_time": "04:03"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:01"
+      "activity_time": "04:03"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:01"
+      "activity_time": "04:03"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "08:00",
       "remarks": "WAITING APLUS / PTMS PLASTADA",
       "equipment": "FL 1",
-      "activity_time": "03:01"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:01"
+      "activity_time": "04:03"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "08:00",
       "remarks": "WAITING SLING 500 BALANCE",
       "equipment": "0",
-      "activity_time": "03:01"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 9",
       "vessel": "EFG 5",
       "voyage": 8,
       "booking": 30000,
-      "dispatch": 19500,
-      "loaded": 13500,
-      "balance": 16500,
-      "progress": 0.45,
-      "stockpile": 6000,
+      "dispatch": 21500,
+      "loaded": 16500,
+      "balance": 13500,
+      "progress": 0.55,
+      "stockpile": 5000,
       "time": "10:38",
       "remarks": "LOADING SLINGS29",
       "equipment": "FL 2",
-      "activity_time": "00:23"
+      "activity_time": "00:25"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:01"
+      "activity_time": "04:03"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 346000,
-    "dispatch": 196850,
-    "loaded": 187850,
-    "balance": 158150,
-    "progress": 0.4881571420591028,
-    "stockpile": 9000
+    "dispatch": 198850,
+    "loaded": 190850,
+    "balance": 155150,
+    "progress": 0.4992682531702139,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:01"
+      "activity_time": "11:03"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:01"
+      "activity_time": "11:03"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:01"
+    "activity_time": "11:03"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 487010,
-      "daily": 6000
+      "September": 488010,
+      "daily": 7000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 34000,
-      "daily": "-"
+      "September": 35000,
+      "daily": 1000
     },
     {
       "hauler": "FULACHE",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 744410
+      "y2026": 747410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17006620
+    "y2026": 17009620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 2000
+      "qty": 5000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 3000
+      "volume": 2000
     },
     {
       "client": "UCES",
