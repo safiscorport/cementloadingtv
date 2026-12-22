@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:13:45+08:00",
+  "updated_at": "2026-12-22T08:23:44+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -13,8 +13,8 @@
       "stockpile": 1000,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
-      "equipment": "CRANE 3",
-      "activity_time": "01:13"
+      "equipment": "0",
+      "activity_time": "01:23"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "01:23"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "01:23"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "01:23"
     },
     {
       "berth": "Berth 5",
@@ -73,8 +73,8 @@
       "stockpile": 0,
       "time": "08:00",
       "remarks": "WAITING APLUS / PTMS PLASTADA",
-      "equipment": "0",
-      "activity_time": "00:13"
+      "equipment": "FL 1",
+      "activity_time": "00:23"
     },
     {
       "berth": "Berth 6",
@@ -103,8 +103,8 @@
       "stockpile": 0,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
-      "equipment": "CRANE 4",
-      "activity_time": "01:13"
+      "equipment": "0",
+      "activity_time": "01:23"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "08:00",
       "remarks": "WAITING SLING 500 BAL",
       "equipment": "0",
-      "activity_time": "00:13"
+      "activity_time": "00:23"
     },
     {
       "berth": "Berth 9",
       "vessel": "EFG 5",
       "voyage": 8,
-      "booking": 0,
+      "booking": 30000,
       "dispatch": 14500,
       "loaded": 11500,
-      "balance": -11500,
-      "progress": 0,
+      "balance": 18500,
+      "progress": 0.38333333333333336,
       "stockpile": 3000,
       "time": "08:00",
       "remarks": "LOADING SLING",
-      "equipment": "0",
-      "activity_time": "00:13"
+      "equipment": "FL 2",
+      "activity_time": "00:23"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:13"
+      "activity_time": "01:23"
     },
     {
       "berth": "Jetty",
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 316000,
+    "booking": 346000,
     "dispatch": 190850,
     "loaded": 185850,
-    "balance": 130150,
-    "progress": 0.4929267848164907,
+    "balance": 160150,
+    "progress": 0.48074973465169546,
     "stockpile": 5000
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "08:13"
+      "activity_time": "08:23"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "08:13"
+      "activity_time": "08:23"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "08:13"
+    "activity_time": "08:23"
   },
   "trucking": [
     {
