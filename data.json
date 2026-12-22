@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:31:15+08:00",
+  "updated_at": "2026-12-22T17:02:22+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "15:00",
       "remarks": "LOADING POZZOLAN S5",
       "equipment": "0",
-      "activity_time": "01:31"
+      "activity_time": "02:02"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "09:31"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "09:31"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "09:31"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "15:18",
       "remarks": "LOADING SLING S59",
       "equipment": "FL 1",
-      "activity_time": "01:13"
+      "activity_time": "01:44"
     },
     {
       "berth": "Berth 6",
@@ -104,22 +104,22 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "09:31"
+      "activity_time": "10:02"
     },
     {
       "berth": "Berth 8",
       "vessel": "NAPOLI",
       "voyage": 18,
       "booking": 26000,
-      "dispatch": 21000,
+      "dispatch": 20000,
       "loaded": 20000,
       "balance": 6000,
       "progress": 0.7692307692307693,
-      "stockpile": 1000,
+      "stockpile": 0,
       "time": "15:33",
       "remarks": "LOADING TONNER S47",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:29"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 6500,
       "progress": 0.7833333333333333,
       "stockpile": 5000,
-      "time": "16:08",
-      "remarks": "LOADING SLING P3",
+      "time": "16:23",
+      "remarks": "LOADING SLING P6",
       "equipment": "FL 2",
-      "activity_time": "00:23"
+      "activity_time": "00:39"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "14:39",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "01:52"
+      "activity_time": "02:23"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 346000,
-    "dispatch": 212850,
+    "dispatch": 211850,
     "loaded": 204850,
     "balance": 141150,
     "progress": 0.5434671806044356,
-    "stockpile": 8000
+    "stockpile": 7000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:31"
+      "activity_time": "17:02"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:31"
+      "activity_time": "17:02"
     }
   ],
   "foreign": {
@@ -223,13 +223,13 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "16:31"
+    "activity_time": "17:02"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 495010,
+      "September": 490010,
       "daily": 14000
     },
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 761410
+      "y2026": 757410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17023620
+    "y2026": 17019620
   },
   "daily_production": [
     {
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 6000
+      "volume": 5000
     },
     {
       "client": "LAPU-LAPU",
