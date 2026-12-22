@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:50:19+08:00",
+  "updated_at": "2026-12-22T21:37:40+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "15:00",
       "remarks": "LOADING POZZOLAN S5",
       "equipment": "0",
-      "activity_time": "02:49"
+      "activity_time": "06:37"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "10:49"
+      "activity_time": "14:37"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "10:49"
+      "activity_time": "14:37"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "10:49"
+      "activity_time": "14:37"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "16:25",
       "remarks": "LOADING SLING A17",
       "equipment": "FL 1",
-      "activity_time": "01:24"
+      "activity_time": "05:12"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "10:49"
+      "activity_time": "14:37"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "17:22",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "00:27"
+      "activity_time": "04:15"
     },
     {
       "berth": "Berth 9",
       "vessel": "EFG 5",
       "voyage": 8,
       "booking": 30000,
-      "dispatch": 29500,
-      "loaded": 25500,
-      "balance": 4500,
-      "progress": 0.85,
-      "stockpile": 4000,
+      "dispatch": 30000,
+      "loaded": 30000,
+      "balance": 0,
+      "progress": 1,
+      "stockpile": 0,
       "time": "16:54",
       "remarks": "LOADING SLING S38",
       "equipment": "FL 2",
-      "activity_time": "00:55"
+      "activity_time": "04:43"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "14:39",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:10"
+      "activity_time": "06:58"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 346000,
-    "dispatch": 219850,
-    "loaded": 213850,
-    "balance": 132150,
-    "progress": 0.5787378358750908,
-    "stockpile": 6000
+    "dispatch": 220350,
+    "loaded": 218350,
+    "balance": 127650,
+    "progress": 0.5954045025417574,
+    "stockpile": 2000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:49"
+      "activity_time": "21:37"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:49"
+      "activity_time": "21:37"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "17:49"
+    "activity_time": "21:37"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 492010,
-      "daily": 16000
+      "September": 492510,
+      "daily": 16500
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 766410
+      "y2026": 770910
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17028620
+    "y2026": 17033120
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 0
+      "qty": 4500
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 4000
+      "volume": 1000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "UCES",
@@ -376,9 +376,9 @@
     }
   ],
   "status": {
-    "supervisor": "BERNABE,A",
-    "checker": "DALUSA / OBIAL",
-    "pmc": "JOAN / WILLIAM",
+    "supervisor": "PELIMER, JOVIC",
+    "checker": "TORRES, JOSE RICHIE",
+    "pmc": "VICKY/EBOY",
     "cranes": 3,
     "forklifts": 6,
     "stevedores": 0
