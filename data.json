@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:11:43+08:00",
+  "updated_at": "2026-12-22T15:17:24+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 7500,
       "progress": 0.9117647058823529,
       "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "15:00",
+      "remarks": "LOADING POZZOLAN S5",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "08:17"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "08:17"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "08:17"
     },
     {
       "berth": "Berth 5",
@@ -67,14 +67,14 @@
       "voyage": 1,
       "booking": 50000,
       "dispatch": 17000,
-      "loaded": 15500,
-      "balance": 34500,
-      "progress": 0.31,
-      "stockpile": 1500,
-      "time": "13:00",
-      "remarks": "RESUME LOADING TONNER",
+      "loaded": 16500,
+      "balance": 33500,
+      "progress": 0.33,
+      "stockpile": 500,
+      "time": "13:37",
+      "remarks": "RESUME LOADING S1",
       "equipment": "FL 1",
-      "activity_time": "01:11"
+      "activity_time": "01:40"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:11"
+      "activity_time": "08:17"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 7500,
       "progress": 0.7115384615384616,
       "stockpile": 1500,
-      "time": "14:30",
-      "remarks": "OPENING HATCH",
+      "time": "15:00",
+      "remarks": "LOADING SLING",
       "equipment": "0",
-      "activity_time": "23:41"
+      "activity_time": "00:17"
     },
     {
       "berth": "Berth 9",
@@ -134,7 +134,7 @@
       "time": "13:42",
       "remarks": "LOADING SLING P15",
       "equipment": "FL 2",
-      "activity_time": "00:29"
+      "activity_time": "01:35"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "13:30",
       "remarks": "OPENING HATCH",
       "equipment": "0",
-      "activity_time": "00:41"
+      "activity_time": "01:47"
     },
     {
       "berth": "Jetty",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 346000,
     "dispatch": 207850,
-    "loaded": 194850,
-    "balance": 151150,
-    "progress": 0.5111201050220657,
-    "stockpile": 13000
+    "loaded": 195850,
+    "balance": 150150,
+    "progress": 0.5133423272442879,
+    "stockpile": 12000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:11"
+      "activity_time": "15:17"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:11"
+      "activity_time": "15:17"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:11"
+    "activity_time": "15:17"
   },
   "trucking": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 751410
+      "y2026": 752410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17013620
+    "y2026": 17014620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 9000
+      "qty": 10000
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 8000
+      "volume": 7000
     },
     {
       "client": "LAPU-LAPU",
