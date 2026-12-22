@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:58:28+08:00",
+  "updated_at": "2026-12-22T08:10:34+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 3",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "08:00",
       "remarks": "WAITING APLUS / PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "23:58"
+      "activity_time": "00:10"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "CRANE 4",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Berth 8",
@@ -119,22 +119,22 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Berth 9",
       "vessel": "EFG 5",
       "voyage": 8,
       "booking": 0,
-      "dispatch": 11500,
+      "dispatch": 14500,
       "loaded": 11500,
       "balance": -11500,
       "progress": 0,
-      "stockpile": 0,
+      "stockpile": 3000,
       "time": "08:00",
       "remarks": "LOADING SLING",
       "equipment": "0",
-      "activity_time": "23:58"
+      "activity_time": "00:10"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:58"
+      "activity_time": "01:10"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 316000,
-    "dispatch": 187850,
+    "dispatch": 190850,
     "loaded": 185850,
     "balance": 130150,
     "progress": 0.4929267848164907,
-    "stockpile": 2000
+    "stockpile": 5000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "07:58"
+      "activity_time": "08:10"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "07:58"
+      "activity_time": "08:10"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "07:58"
+    "activity_time": "08:10"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 481010,
-      "daily": 21500
+      "September": 482010,
+      "daily": 1000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -242,13 +242,13 @@
       "hauler": "BADIE",
       "August": 47130,
       "September": 29000,
-      "daily": 3000
+      "daily": "-"
     },
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 194370,
-      "daily": 7000
+      "September": 196370,
+      "daily": 2000
     },
     {
       "hauler": "UCES",
@@ -260,7 +260,7 @@
       "hauler": "APLUS",
       "August": 90320,
       "September": 34000,
-      "daily": 1000
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,17 +338,17 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 9000
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 25500
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 1000
+      "volume": 2000
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": 3000
     },
     {
       "client": "UCES",
