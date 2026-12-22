@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:30:33+08:00",
+  "updated_at": "2026-12-22T16:30:55+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -127,10 +127,10 @@
       "voyage": 8,
       "booking": 30000,
       "dispatch": 28500,
-      "loaded": 22500,
-      "balance": 7500,
-      "progress": 0.75,
-      "stockpile": 6000,
+      "loaded": 23500,
+      "balance": 6500,
+      "progress": 0.7833333333333333,
+      "stockpile": 5000,
       "time": "16:08",
       "remarks": "LOADING SLING P3",
       "equipment": "FL 2",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 346000,
     "dispatch": 212850,
-    "loaded": 203850,
-    "balance": 142150,
-    "progress": 0.5397634769007318,
-    "stockpile": 9000
+    "loaded": 204850,
+    "balance": 141150,
+    "progress": 0.5434671806044356,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 760410
+      "y2026": 761410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17022620
+    "y2026": 17023620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 18000
+      "qty": 19000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 2000
+      "volume": 1000
     },
     {
       "client": "UCES",
