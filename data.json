@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:26:14+08:00",
+  "updated_at": "2026-12-23T11:27:00+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "09:53",
       "remarks": "LOADING POZZOLAN A17",
       "equipment": "0",
-      "activity_time": "01:32"
+      "activity_time": "01:33"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "04:26"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING ADVISE",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "04:26"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "04:26"
     },
     {
       "berth": "Berth 5",
       "vessel": "ASCENSION OF THE LORD",
       "voyage": 1,
       "booking": 50000,
-      "dispatch": 28000,
-      "loaded": 28000,
-      "balance": 22000,
-      "progress": 0.56,
+      "dispatch": 29000,
+      "loaded": 29000,
+      "balance": 21000,
+      "progress": 0.58,
       "stockpile": 0,
       "time": "10:54",
       "remarks": "LOADING TONNER S58",
       "equipment": "FL 1",
-      "activity_time": "00:31"
+      "activity_time": "00:32"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "08:27",
       "remarks": "LOADING PORTLAND S43",
       "equipment": "0",
-      "activity_time": "02:58"
+      "activity_time": "02:59"
     },
     {
       "berth": "Berth 8",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:25"
+      "activity_time": "04:26"
     },
     {
       "berth": "Jetty",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 346000,
-    "dispatch": 233850,
-    "loaded": 232850,
-    "balance": 113150,
-    "progress": 0.6266463326071169,
+    "dispatch": 234850,
+    "loaded": 233850,
+    "balance": 112150,
+    "progress": 0.6288685548293391,
     "stockpile": 1000
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:25"
+      "activity_time": "11:26"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:25"
+      "activity_time": "11:26"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:25"
+    "activity_time": "11:26"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 498510,
-      "daily": 3000
+      "September": 499510,
+      "daily": 4000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 785410
+      "y2026": 786410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17047620
+    "y2026": 17048620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 5500
+      "qty": 6500
     },
     {
       "shift": "2ND SHIFT",
