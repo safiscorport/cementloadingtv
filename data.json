@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:38:54+08:00",
+  "updated_at": "2026-12-23T14:39:16+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -43,7 +43,7 @@
       "stockpile": 2000,
       "time": "14:00",
       "remarks": "ONBOARD FORKLIFT",
-      "equipment": "0",
+      "equipment": "FL 1",
       "activity_time": "00:38"
     },
     {
@@ -148,7 +148,7 @@
       "stockpile": 0,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
-      "equipment": "0",
+      "equipment": "FL 3",
       "activity_time": "07:38"
     },
     {
@@ -381,6 +381,6 @@
     "pmc": "JOAN / WILLIAM",
     "cranes": 3,
     "forklifts": 6,
-    "stevedores": 0
+    "stevedores": 44
   }
 }
