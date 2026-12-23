@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T14:46:20+08:00",
+  "updated_at": "2026-12-23T14:47:30+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "BARGE JB 5",
       "voyage": 3,
       "booking": 85000,
-      "dispatch": 83000,
-      "loaded": 83000,
-      "balance": 2000,
-      "progress": 0.9764705882352941,
+      "dispatch": 84000,
+      "loaded": 84000,
+      "balance": 1000,
+      "progress": 0.9882352941176471,
       "stockpile": 0,
       "time": "14:19",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "00:27"
+      "activity_time": "00:28"
     },
     {
       "berth": "Berth 2",
@@ -22,14 +22,14 @@
       "voyage": 10,
       "booking": 45000,
       "dispatch": 24000,
-      "loaded": 23000,
-      "balance": 22000,
-      "progress": 0.5111111111111111,
-      "stockpile": 1000,
+      "loaded": 24000,
+      "balance": 21000,
+      "progress": 0.5333333333333333,
+      "stockpile": 0,
       "time": "13:38",
       "remarks": "LOADING PORTLAND S59",
       "equipment": "0",
-      "activity_time": "01:08"
+      "activity_time": "01:09"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "14:00",
       "remarks": "ONBOARD FORKLIFT",
       "equipment": "FL 1",
-      "activity_time": "00:46"
+      "activity_time": "00:47"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:46"
+      "activity_time": "07:47"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "13:00",
       "remarks": "LOADING TONNER",
       "equipment": "CRANE 3",
-      "activity_time": "01:46"
+      "activity_time": "01:47"
     },
     {
       "berth": "Berth 6",
@@ -97,14 +97,14 @@
       "voyage": 18,
       "booking": 25000,
       "dispatch": 20000,
-      "loaded": 19000,
-      "balance": 6000,
-      "progress": 0.76,
-      "stockpile": 1000,
+      "loaded": 20000,
+      "balance": 5000,
+      "progress": 0.8,
+      "stockpile": 0,
       "time": "14:12",
       "remarks": "LOADING PORTLAND A1",
       "equipment": "CRANE 4",
-      "activity_time": "00:34"
+      "activity_time": "00:35"
     },
     {
       "berth": "Berth 8",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 3",
-      "activity_time": "07:46"
+      "activity_time": "07:47"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 320000,
-    "dispatch": 219850,
-    "loaded": 209850,
-    "balance": 110150,
-    "progress": 0.5864477124183006,
-    "stockpile": 10000
+    "dispatch": 220850,
+    "loaded": 212850,
+    "balance": 107150,
+    "progress": 0.5956960784313725,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:46"
+      "activity_time": "14:47"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:46"
+      "activity_time": "14:47"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:46"
+    "activity_time": "14:47"
   },
   "trucking": [
     {
@@ -247,8 +247,8 @@
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 208370,
-      "daily": 6000
+      "September": 209370,
+      "daily": 7000
     },
     {
       "hauler": "UCES",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 788410
+      "y2026": 791410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17050620
+    "y2026": 17053620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 8500
+      "qty": 11500
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 6000
+      "volume": 5000
     },
     {
       "client": "LAPU-LAPU",
@@ -368,7 +368,7 @@
     },
     {
       "client": "APLUS",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "FULACHE",
