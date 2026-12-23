@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:42:51+08:00",
+  "updated_at": "2026-12-23T14:02:25+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 2000,
       "progress": 0.9764705882352941,
       "stockpile": 0,
-      "time": "10:40",
-      "remarks": "LOADING POZZOLAN P9",
+      "time": "13:00",
+      "remarks": "LOADING POZZOLAN",
       "equipment": "0",
-      "activity_time": "03:02"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 22000,
       "progress": 0.5111111111111111,
       "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "13:00",
+      "remarks": "WAITING PTMS PLASTADA",
       "equipment": "0",
-      "activity_time": "06:42"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 20000,
       "progress": 0,
       "stockpile": 2000,
-      "time": "07:00",
-      "remarks": "WAITING ADVISE",
+      "time": "14:00",
+      "remarks": "ONBOARD FORKLIFT",
       "equipment": "0",
-      "activity_time": "06:42"
+      "activity_time": "00:02"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "06:42"
+      "activity_time": "07:02"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 20000,
       "progress": 0.6,
       "stockpile": 5000,
-      "time": "10:54",
-      "remarks": "LOADING TONNER S58",
+      "time": "13:00",
+      "remarks": "LOADING TONNER",
       "equipment": "CRANE 3",
-      "activity_time": "02:48"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 6000,
       "progress": 0.76,
       "stockpile": 1000,
-      "time": "08:27",
-      "remarks": "LOADING PORTLAND S43",
+      "time": "13:00",
+      "remarks": "LOADING PORTLAND A1",
       "equipment": "CRANE 4",
-      "activity_time": "05:15"
+      "activity_time": "01:02"
     },
     {
       "berth": "Berth 8",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "06:42"
+      "activity_time": "07:02"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:42"
+      "activity_time": "14:02"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:42"
+      "activity_time": "14:02"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "13:42"
+    "activity_time": "14:02"
   },
   "trucking": [
     {
