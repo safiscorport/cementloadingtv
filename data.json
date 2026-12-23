@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T18:06:27+08:00",
+  "updated_at": "2026-12-23T19:33:30+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "BARGE JB 5",
       "voyage": 3,
       "booking": 85000,
-      "dispatch": 84000,
-      "loaded": 84000,
-      "balance": 1000,
-      "progress": 0.9882352941176471,
+      "dispatch": 85000,
+      "loaded": 85000,
+      "balance": 0,
+      "progress": 1,
       "stockpile": 0,
       "time": "14:19",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "03:47"
+      "activity_time": "05:14"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "16:30",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "01:36"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "16:30",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 1",
-      "activity_time": "01:36"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "16:30",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "01:36"
+      "activity_time": "03:03"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 3",
-      "activity_time": "02:06"
+      "activity_time": "03:33"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 4",
-      "activity_time": "02:06"
+      "activity_time": "03:33"
     },
     {
       "berth": "Berth 8",
@@ -149,7 +149,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 3",
-      "activity_time": "02:06"
+      "activity_time": "03:33"
     },
     {
       "berth": "Jetty",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 320000,
-    "dispatch": 227850,
-    "loaded": 219850,
-    "balance": 100150,
-    "progress": 0.6203488562091504,
+    "dispatch": 228850,
+    "loaded": 220850,
+    "balance": 99150,
+    "progress": 0.6218194444444445,
     "stockpile": 8000
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "18:06"
+      "activity_time": "19:33"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "18:06"
+      "activity_time": "19:33"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "18:06"
+    "activity_time": "19:33"
   },
   "trucking": [
     {
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 798410
+      "y2026": 799410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17060620
+    "y2026": 17061620
   },
   "daily_production": [
     {
@@ -376,11 +376,11 @@
     }
   ],
   "status": {
-    "supervisor": "BERNABE,A",
-    "checker": "OBIAL / DALUSA",
-    "pmc": "JOAN / WILLIAM",
+    "supervisor": "PELIMER, JOVIC",
+    "checker": "TORRES, J",
+    "pmc": "VICKY/EBOY",
     "cranes": 3,
     "forklifts": 6,
-    "stevedores": 44
+    "stevedores": 15
   }
 }
