@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:36:36+08:00",
+  "updated_at": "2026-12-23T15:37:06+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -67,10 +67,10 @@
       "voyage": 1,
       "booking": 50000,
       "dispatch": 37000,
-      "loaded": 30000,
-      "balance": 20000,
-      "progress": 0.6,
-      "stockpile": 7000,
+      "loaded": 32000,
+      "balance": 18000,
+      "progress": 0.64,
+      "stockpile": 5000,
       "time": "14:42",
       "remarks": "LOADING TONNER S35",
       "equipment": "CRANE 3",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 320000,
     "dispatch": 224850,
-    "loaded": 213850,
-    "balance": 106150,
-    "progress": 0.5984738562091504,
-    "stockpile": 11000
+    "loaded": 215850,
+    "balance": 104150,
+    "progress": 0.6034738562091504,
+    "stockpile": 9000
   },
   "alpha": [
     {
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 792410
+      "y2026": 794410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17054620
+    "y2026": 17056620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 12500
+      "qty": 14500
     },
     {
       "shift": "2ND SHIFT",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 7000
+      "volume": 5000
     },
     {
       "client": "LAPU-LAPU",
