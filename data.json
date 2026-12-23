@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:24:49+08:00",
+  "updated_at": "2026-12-23T10:34:30+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 4500,
       "progress": 0.9470588235294117,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "09:53",
+      "remarks": "LOADING POZZOLAN A17",
       "equipment": "0",
-      "activity_time": "23:54"
+      "activity_time": "00:41"
     },
     {
       "berth": "Berth 2",
@@ -26,10 +26,10 @@
       "balance": 22000,
       "progress": 0.5111111111111111,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "23:54"
+      "activity_time": "03:34"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 20000,
       "progress": 0,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "23:54"
+      "activity_time": "03:34"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 10150,
       "progress": 0.594,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "23:54"
+      "activity_time": "03:34"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 25000,
       "progress": 0.5,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE /  RAIN",
+      "time": "09:31",
+      "remarks": "LOADING TONNER P10",
       "equipment": "FL 1",
-      "activity_time": "23:54"
+      "activity_time": "01:03"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 7000,
       "progress": 0.72,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "08:27",
+      "remarks": "LOADING PORTLAND S43",
       "equipment": "0",
-      "activity_time": "23:54"
+      "activity_time": "02:07"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 0,
       "progress": 1,
       "stockpile": 0,
-      "time": "17:22",
-      "remarks": "LOADING COMPLETE",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "12:02"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 0,
       "progress": 1,
       "stockpile": 0,
-      "time": "20:39",
-      "remarks": "COMPLETE LOADING S24",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "FL 2",
-      "activity_time": "08:45"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 30000,
       "progress": 0.25,
       "stockpile": 0,
-      "time": "05:30",
-      "remarks": "VESSEL CLOSE / RAIN",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "23:54"
+      "activity_time": "03:34"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "05:24"
+      "activity_time": "10:34"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "05:24"
+      "activity_time": "10:34"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "05:24"
+    "activity_time": "10:34"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
       "September": 495510,
-      "daily": 19500
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -242,13 +242,13 @@
       "hauler": "BADIE",
       "August": 47130,
       "September": 35000,
-      "daily": 6000
+      "daily": "-"
     },
     {
       "hauler": "PTMS",
       "August": 290955,
       "September": 202370,
-      "daily": 9000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -260,7 +260,7 @@
       "hauler": "APLUS",
       "August": 90320,
       "September": 37000,
-      "daily": 3000
+      "daily": "-"
     },
     {
       "hauler": "FULACHE",
@@ -338,11 +338,11 @@
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 24000
+      "qty": 0
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 13500
+      "qty": 0
     }
   ],
   "trucking_stockpile": [
