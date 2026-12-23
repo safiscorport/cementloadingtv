@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:52:12+08:00",
+  "updated_at": "2026-12-23T13:12:46+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "10:40",
       "remarks": "LOADING POZZOLAN P9",
       "equipment": "0",
-      "activity_time": "01:53"
+      "activity_time": "02:32"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:33"
+      "activity_time": "06:12"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING ADVISE",
       "equipment": "0",
-      "activity_time": "05:33"
+      "activity_time": "06:12"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:33"
+      "activity_time": "06:12"
     },
     {
       "berth": "Berth 5",
@@ -73,8 +73,8 @@
       "stockpile": 0,
       "time": "10:54",
       "remarks": "LOADING TONNER S58",
-      "equipment": "FL 1",
-      "activity_time": "01:39"
+      "equipment": "CRANE 3",
+      "activity_time": "02:18"
     },
     {
       "berth": "Berth 6",
@@ -103,8 +103,8 @@
       "stockpile": 0,
       "time": "08:27",
       "remarks": "LOADING PORTLAND S43",
-      "equipment": "0",
-      "activity_time": "04:06"
+      "equipment": "CRANE 4",
+      "activity_time": "04:45"
     },
     {
       "berth": "Berth 8",
@@ -133,7 +133,7 @@
       "stockpile": 0,
       "time": "00:00",
       "remarks": "-",
-      "equipment": "FL 2",
+      "equipment": "0",
       "activity_time": "00:00"
     },
     {
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "05:33"
+      "activity_time": "06:12"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "12:33"
+      "activity_time": "13:12"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "12:33"
+      "activity_time": "13:12"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "12:33"
+    "activity_time": "13:12"
   },
   "trucking": [
     {
@@ -376,9 +376,9 @@
     }
   ],
   "status": {
-    "supervisor": "PELIMER, JOVIC",
-    "checker": "TORRES, JOSE RICHIE",
-    "pmc": "VICKY/EBOY",
+    "supervisor": "BERNABE,A",
+    "checker": "OBIAL / DALUSA",
+    "pmc": "JOAN / WILLIAM",
     "cranes": 3,
     "forklifts": 6,
     "stevedores": 0
