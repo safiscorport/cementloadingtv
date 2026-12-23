@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:19:32+08:00",
+  "updated_at": "2026-12-24T02:31:00+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "14:19",
       "remarks": "LOADING COMPLETE",
       "equipment": "0",
-      "activity_time": "07:00"
+      "activity_time": "12:11"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "16:30",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:49"
+      "activity_time": "10:00"
     },
     {
       "berth": "Berth 3",
@@ -37,14 +37,14 @@
       "voyage": 16,
       "booking": 20000,
       "dispatch": 4000,
-      "loaded": 1000,
-      "balance": 19000,
-      "progress": 0.05,
-      "stockpile": 3000,
+      "loaded": 3000,
+      "balance": 17000,
+      "progress": 0.15,
+      "stockpile": 1000,
       "time": "16:30",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 1",
-      "activity_time": "04:49"
+      "activity_time": "10:00"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "16:30",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "0",
-      "activity_time": "04:49"
+      "activity_time": "10:00"
     },
     {
       "berth": "Berth 5",
       "vessel": "ASCENSION OF THE LORD",
       "voyage": 1,
       "booking": 50000,
-      "dispatch": 37000,
-      "loaded": 33000,
-      "balance": 17000,
-      "progress": 0.66,
-      "stockpile": 4000,
+      "dispatch": 40000,
+      "loaded": 38000,
+      "balance": 12000,
+      "progress": 0.76,
+      "stockpile": 2000,
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 3",
-      "activity_time": "05:19"
+      "activity_time": "10:30"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "CRANE 4",
-      "activity_time": "05:19"
+      "activity_time": "10:30"
     },
     {
       "berth": "Berth 8",
@@ -142,14 +142,14 @@
       "voyage": 14,
       "booking": 40000,
       "dispatch": 12000,
-      "loaded": 11000,
-      "balance": 29000,
-      "progress": 0.275,
-      "stockpile": 1000,
+      "loaded": 12000,
+      "balance": 28000,
+      "progress": 0.3,
+      "stockpile": 0,
       "time": "16:00",
       "remarks": "VESSEL CLOSED / RAIN",
       "equipment": "FL 3",
-      "activity_time": "05:19"
+      "activity_time": "10:30"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 320000,
-    "dispatch": 232200,
-    "loaded": 220850,
-    "balance": 99150,
-    "progress": 0.6218194444444445,
-    "stockpile": 11350
+    "dispatch": 235200,
+    "loaded": 228850,
+    "balance": 91150,
+    "progress": 0.6499444444444444,
+    "stockpile": 6350
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:19"
+      "activity_time": "02:30"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:19"
+      "activity_time": "02:30"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "21:19"
+    "activity_time": "02:30"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 511860,
-      "daily": 16350
+      "September": 513860,
+      "daily": 18350
     },
     {
       "hauler": "LAPU-LAPU",
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 38000,
-      "daily": 3000
+      "September": 39000,
+      "daily": 4000
     },
     {
       "hauler": "PTMS",
@@ -328,12 +328,12 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 799410
+      "y2026": 807410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17061620
+    "y2026": 17069620
   },
   "daily_production": [
     {
@@ -342,13 +342,13 @@
     },
     {
       "shift": "2ND SHIFT",
-      "qty": 0
+      "qty": 8000
     }
   ],
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 7350
+      "volume": 5350
     },
     {
       "client": "LAPU-LAPU",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 4000
+      "volume": 1000
     },
     {
       "client": "UCES",
