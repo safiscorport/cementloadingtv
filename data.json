@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-24T10:31:36+08:00",
+  "updated_at": "2026-12-24T10:33:39+08:00",
   "berths": [
     {
       "berth": "Berth 1",
-      "vessel": "BARGE JB 5",
-      "voyage": 3,
-      "booking": 85000,
-      "dispatch": 85000,
-      "loaded": 85000,
+      "vessel": "NIEVES",
+      "voyage": 9,
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
       "balance": 0,
-      "progress": 1,
+      "progress": 0,
       "stockpile": 0,
-      "time": "14:19",
-      "remarks": "LOADING COMPLETE",
+      "time": "07:00",
+      "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "20:12"
+      "activity_time": "03:33"
     },
     {
       "berth": "Berth 2",
@@ -27,9 +27,9 @@
       "progress": 0.5555555555555556,
       "stockpile": 0,
       "time": "02:10",
-      "remarks": "WAITING APUS TRUCKING",
+      "remarks": "INFINITY 8",
       "equipment": "0",
-      "activity_time": "08:21"
+      "activity_time": "08:23"
     },
     {
       "berth": "Berth 3",
@@ -42,9 +42,9 @@
       "progress": 0.15,
       "stockpile": 1000,
       "time": "00:22",
-      "remarks": "VESSEL CLOSE /  RAIN",
+      "remarks": "STAR SOGOD",
       "equipment": "FL 1",
-      "activity_time": "10:09"
+      "activity_time": "10:11"
     },
     {
       "berth": "Berth 4",
@@ -57,9 +57,9 @@
       "progress": 0.634,
       "stockpile": 0,
       "time": "02:30",
-      "remarks": "WAITING MATERIAL",
+      "remarks": "LADY OF REMEDY",
       "equipment": "0",
-      "activity_time": "08:01"
+      "activity_time": "08:03"
     },
     {
       "berth": "Berth 5",
@@ -72,9 +72,9 @@
       "progress": 0.86,
       "stockpile": 0,
       "time": "05:01",
-      "remarks": "LOADING TONNER B2",
+      "remarks": "ASCENSION OF THE LORD",
       "equipment": "CRANE 3",
-      "activity_time": "05:30"
+      "activity_time": "05:32"
     },
     {
       "berth": "Berth 6",
@@ -102,9 +102,9 @@
       "progress": 0.8,
       "stockpile": 0,
       "time": "02:30",
-      "remarks": "WAITING MATERIAL",
+      "remarks": "STAR FREEDOM",
       "equipment": "CRANE 4",
-      "activity_time": "08:01"
+      "activity_time": "08:03"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": -4000,
       "progress": 0,
       "stockpile": 350,
-      "time": "05:00",
-      "remarks": "LOADING SLING P6",
+      "time": "00:00",
+      "remarks": "JERLYN KAYLO",
       "equipment": "0",
-      "activity_time": "05:31"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 9",
@@ -146,10 +146,10 @@
       "balance": 28000,
       "progress": 0.3,
       "stockpile": 0,
-      "time": "02:44",
+      "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 3",
-      "activity_time": "07:47"
+      "activity_time": "03:33"
     },
     {
       "berth": "Jetty",
@@ -168,11 +168,11 @@
     }
   ],
   "total": {
-    "booking": 320000,
-    "dispatch": 239200,
-    "loaded": 237850,
+    "booking": 235000,
+    "dispatch": 154200,
+    "loaded": 152850,
     "balance": 82150,
-    "progress": 0.6624444444444444,
+    "progress": 0.6142222222222221,
     "stockpile": 1350
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:31"
+      "activity_time": "10:33"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:31"
+      "activity_time": "10:33"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:31"
+    "activity_time": "10:33"
   },
   "trucking": [
     {
