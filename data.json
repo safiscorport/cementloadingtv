@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:11:56+08:00",
+  "updated_at": "2026-12-24T12:12:25+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "04:11"
+      "activity_time": "05:12"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "08:26",
       "remarks": "LOADING SLING A1",
       "equipment": "0",
-      "activity_time": "02:45"
+      "activity_time": "03:46"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "00:22",
       "remarks": "STAR SOGOD",
       "equipment": "FL 1",
-      "activity_time": "10:49"
+      "activity_time": "11:50"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "02:30",
       "remarks": "LADY OF REMEDY",
       "equipment": "0",
-      "activity_time": "08:41"
+      "activity_time": "09:42"
     },
     {
       "berth": "Berth 5",
       "vessel": "ASCENSION OF THE LORD",
       "voyage": 1,
       "booking": 50000,
-      "dispatch": 43000,
-      "loaded": 43000,
-      "balance": 7000,
-      "progress": 0.86,
+      "dispatch": 45000,
+      "loaded": 45000,
+      "balance": 5000,
+      "progress": 0.9,
       "stockpile": 0,
       "time": "09:22",
       "remarks": "LOADING TONNER S40",
       "equipment": "CRANE 3",
-      "activity_time": "01:49"
+      "activity_time": "02:50"
     },
     {
       "berth": "Berth 6",
@@ -96,24 +96,24 @@
       "vessel": "STAR FREEDOM",
       "voyage": 18,
       "booking": 25000,
-      "dispatch": 20000,
-      "loaded": 20000,
-      "balance": 5000,
-      "progress": 0.8,
+      "dispatch": 21000,
+      "loaded": 21000,
+      "balance": 4000,
+      "progress": 0.84,
       "stockpile": 0,
       "time": "02:30",
       "remarks": "STAR FREEDOM",
       "equipment": "CRANE 4",
-      "activity_time": "08:41"
+      "activity_time": "09:42"
     },
     {
       "berth": "Berth 8",
       "vessel": "JERLYN KAYLO",
       "voyage": 2,
       "booking": 0,
-      "dispatch": 4350,
-      "loaded": 4000,
-      "balance": -4000,
+      "dispatch": 8350,
+      "loaded": 8000,
+      "balance": -8000,
       "progress": 0,
       "stockpile": 350,
       "time": "00:00",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 3",
-      "activity_time": "04:11"
+      "activity_time": "05:12"
     },
     {
       "berth": "Jetty",
@@ -169,10 +169,10 @@
   ],
   "total": {
     "booking": 235000,
-    "dispatch": 155200,
-    "loaded": 153850,
-    "balance": 81150,
-    "progress": 0.6173968253968253,
+    "dispatch": 162200,
+    "loaded": 160850,
+    "balance": 74150,
+    "progress": 0.6288253968253967,
     "stockpile": 1350
   },
   "alpha": [
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:11"
+      "activity_time": "12:12"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "11:11"
+      "activity_time": "12:12"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "11:11"
+    "activity_time": "12:12"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 515860,
-      "daily": 2000
+      "September": 517860,
+      "daily": 4000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -241,14 +241,14 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 40000,
-      "daily": "-"
+      "September": 41000,
+      "daily": 1000
     },
     {
       "hauler": "PTMS",
       "August": 290955,
-      "September": 212370,
-      "daily": "-"
+      "September": 215370,
+      "daily": 3000
     },
     {
       "hauler": "UCES",
@@ -259,8 +259,8 @@
     {
       "hauler": "APLUS",
       "August": 90320,
-      "September": 39500,
-      "daily": 1000
+      "September": 40500,
+      "daily": 2000
     },
     {
       "hauler": "FULACHE",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 817410
+      "y2026": 824410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17079620
+    "y2026": 17086620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 3000
+      "qty": 10000
     },
     {
       "shift": "2ND SHIFT",
