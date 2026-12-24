@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:58:44+08:00",
+  "updated_at": "2026-12-24T15:24:18+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "07:58"
+      "activity_time": "08:23"
     },
     {
       "berth": "Berth 2",
@@ -29,22 +29,22 @@
       "time": "14:23",
       "remarks": "LOADING SLING S17",
       "equipment": "0",
-      "activity_time": "00:35"
+      "activity_time": "01:00"
     },
     {
       "berth": "Berth 3",
       "vessel": "STAR SOGOD",
       "voyage": 16,
       "booking": 20000,
-      "dispatch": 4000,
-      "loaded": 3000,
-      "balance": 17000,
-      "progress": 0.15,
-      "stockpile": 1000,
+      "dispatch": 6000,
+      "loaded": 6000,
+      "balance": 14000,
+      "progress": 0.3,
+      "stockpile": 0,
       "time": "00:22",
       "remarks": "STAR SOGOD",
       "equipment": "FL 1",
-      "activity_time": "14:36"
+      "activity_time": "15:01"
     },
     {
       "berth": "Berth 4",
@@ -59,22 +59,22 @@
       "time": "02:30",
       "remarks": "LADY OF REMEDY",
       "equipment": "0",
-      "activity_time": "12:28"
+      "activity_time": "12:53"
     },
     {
       "berth": "Berth 5",
       "vessel": "ASCENSION OF THE LORD",
       "voyage": 1,
       "booking": 50000,
-      "dispatch": 45000,
-      "loaded": 45000,
-      "balance": 5000,
-      "progress": 0.9,
+      "dispatch": 47000,
+      "loaded": 47000,
+      "balance": 3000,
+      "progress": 0.94,
       "stockpile": 0,
       "time": "11:14",
       "remarks": "LOADING TONNER B2",
       "equipment": "CRANE 3",
-      "activity_time": "03:44"
+      "activity_time": "04:09"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "13:46",
       "remarks": "LOADING SLING A1",
       "equipment": "CRANE 4",
-      "activity_time": "01:12"
+      "activity_time": "01:37"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "11:21",
       "remarks": "LOADING SLING P12",
       "equipment": "0",
-      "activity_time": "03:37"
+      "activity_time": "04:02"
     },
     {
       "berth": "Berth 9",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "FL 3",
-      "activity_time": "07:58"
+      "activity_time": "08:23"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 235000,
-    "dispatch": 164200,
-    "loaded": 162850,
-    "balance": 72150,
-    "progress": 0.6377142857142857,
-    "stockpile": 1350
+    "dispatch": 168200,
+    "loaded": 167850,
+    "balance": 67150,
+    "progress": 0.6648571428571427,
+    "stockpile": 350
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:58"
+      "activity_time": "15:23"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "14:58"
+      "activity_time": "15:23"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "14:58"
+    "activity_time": "15:23"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 518860,
-      "daily": 5000
+      "September": 520860,
+      "daily": 7000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -241,8 +241,8 @@
     {
       "hauler": "BADIE",
       "August": 47130,
-      "September": 41000,
-      "daily": 1000
+      "September": 43000,
+      "daily": 3000
     },
     {
       "hauler": "PTMS",
@@ -328,17 +328,17 @@
     {
       "month": "December",
       "y2025": 1193484,
-      "y2026": 826410
+      "y2026": 831410
     }
   ],
   "monthly_total": {
     "y2025": 16616958,
-    "y2026": 17088620
+    "y2026": 17093620
   },
   "daily_production": [
     {
       "shift": "1st SHIFT",
-      "qty": 12000
+      "qty": 17000
     },
     {
       "shift": "2ND SHIFT",
@@ -360,7 +360,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "UCES",
