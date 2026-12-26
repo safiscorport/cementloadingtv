@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:18:34+08:00",
+  "updated_at": "2026-12-26T10:22:03+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 3000,
       "progress": 0.88,
       "stockpile": 1000,
-      "time": "07:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "10:20",
+      "remarks": "LOADING SLING A1",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "00:01"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Berth 9",
@@ -131,10 +131,10 @@
       "balance": 21500,
       "progress": 0.044444444444444446,
       "stockpile": 2000,
-      "time": "07:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "10:15",
+      "remarks": "LOADING SLING S17",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "00:06"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:18"
+      "activity_time": "03:21"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:18"
+      "activity_time": "10:21"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:18"
+      "activity_time": "10:21"
     }
   ],
   "foreign": {
@@ -223,7 +223,7 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:18"
+    "activity_time": "10:21"
   },
   "trucking": [
     {
