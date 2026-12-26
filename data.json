@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:16:45+08:00",
+  "updated_at": "2026-12-26T10:18:34+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 2",
@@ -29,7 +29,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 6",
@@ -104,37 +104,37 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 8",
       "vessel": "JERLYN KAYLO",
       "voyage": 2,
       "booking": 25000,
-      "dispatch": 16350,
+      "dispatch": 17350,
       "loaded": 16350,
       "balance": 8650,
       "progress": 0.654,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 9",
       "vessel": "EMERALD STAR",
       "voyage": 18,
       "booking": 22500,
-      "dispatch": 2000,
+      "dispatch": 3000,
       "loaded": 1000,
       "balance": 21500,
       "progress": 0.044444444444444446,
-      "stockpile": 1000,
+      "stockpile": 2000,
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "03:16"
+      "activity_time": "03:18"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 252500,
-    "dispatch": 153850,
+    "dispatch": 155850,
     "loaded": 151850,
     "balance": 100650,
     "progress": 0.5660555555555555,
-    "stockpile": 2000
+    "stockpile": 4000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:16"
+      "activity_time": "10:18"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "10:16"
+      "activity_time": "10:18"
     }
   ],
   "foreign": {
@@ -223,14 +223,14 @@
     "time": "00:00",
     "remarks": "0",
     "equip": "0",
-    "activity_time": "10:16"
+    "activity_time": "10:18"
   },
   "trucking": [
     {
       "hauler": "SAFISCOR",
       "August": 976525,
-      "September": 530010,
-      "daily": 1000
+      "September": 532010,
+      "daily": 3000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -348,7 +348,7 @@
   "trucking_stockpile": [
     {
       "client": "SAFISCOR",
-      "volume": 1000
+      "volume": 3000
     },
     {
       "client": "LAPU-LAPU",
