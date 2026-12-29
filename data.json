@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:44:38+08:00",
+  "updated_at": "2026-12-29T16:49:50+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -7,29 +7,29 @@
       "voyage": 6,
       "booking": 60000,
       "dispatch": 31000,
-      "loaded": 18000,
-      "balance": 42000,
-      "progress": 0.3,
-      "stockpile": 13000,
+      "loaded": 19000,
+      "balance": 41000,
+      "progress": 0.31666666666666665,
+      "stockpile": 12000,
       "time": "14:53",
       "remarks": "LOADING SLING S55",
       "equipment": "CRANE3/FL19",
-      "activity_time": "01:51"
+      "activity_time": "01:56"
     },
     {
       "berth": "Berth 2",
       "vessel": "INFINITY 8",
       "voyage": 10,
       "booking": 45000,
-      "dispatch": 37000,
-      "loaded": 37000,
-      "balance": 8000,
-      "progress": 0.8222222222222222,
+      "dispatch": 38000,
+      "loaded": 38000,
+      "balance": 7000,
+      "progress": 0.8444444444444444,
       "stockpile": 0,
       "time": "14:52",
       "remarks": "LOADING SLING S22",
       "equipment": "0",
-      "activity_time": "01:52"
+      "activity_time": "01:57"
     },
     {
       "berth": "Berth 3",
@@ -44,7 +44,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "09:44"
+      "activity_time": "09:49"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "09:44"
+      "activity_time": "09:49"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "09:44"
+      "activity_time": "09:49"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "08:42",
       "remarks": "LOADING TONNER S61",
       "equipment": "0",
-      "activity_time": "08:02"
+      "activity_time": "08:07"
     },
     {
       "berth": "Berth 8",
@@ -119,7 +119,7 @@
       "time": "15:08",
       "remarks": "COMPLETE LOADING P9",
       "equipment": "0",
-      "activity_time": "01:36"
+      "activity_time": "01:41"
     },
     {
       "berth": "Berth 9",
@@ -127,14 +127,14 @@
       "voyage": 2,
       "booking": 29000,
       "dispatch": 27850,
-      "loaded": 13850,
-      "balance": 15150,
-      "progress": 0.47758620689655173,
-      "stockpile": 14000,
+      "loaded": 15850,
+      "balance": 13150,
+      "progress": 0.5465517241379311,
+      "stockpile": 12000,
       "time": "15:03",
       "remarks": "LOADING SLING P2",
       "equipment": "CRANE4/FL1",
-      "activity_time": "01:41"
+      "activity_time": "01:46"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "09:44"
+      "activity_time": "09:49"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 270000,
-    "dispatch": 190350,
-    "loaded": 160350,
-    "balance": 109650,
-    "progress": 0.6419952844090775,
-    "stockpile": 30000
+    "dispatch": 191350,
+    "loaded": 164350,
+    "balance": 105650,
+    "progress": 0.6554770851753611,
+    "stockpile": 27000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:44"
+      "activity_time": "16:49"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:44"
+      "activity_time": "16:49"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:44"
+      "activity_time": "16:49"
     }
   ],
   "foreign": {
@@ -241,8 +241,8 @@
     {
       "hauler": "SAFISCOR",
       "august": 976525,
-      "september": 604010,
-      "daily": 18000
+      "september": 605010,
+      "daily": 19000
     },
     {
       "hauler": "LAPU-LAPU",
@@ -356,7 +356,7 @@
     },
     {
       "client": "SAFISCOR",
-      "volume": 21000
+      "volume": 19000
     },
     {
       "client": "LAPU-LAPU",
@@ -364,7 +364,7 @@
     },
     {
       "client": "BADIE",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "PTMS",
