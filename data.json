@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:48:41+08:00",
+  "updated_at": "2026-12-30T19:56:12+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 40000,
       "progress": 0.3333333333333333,
       "stockpile": 14000,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "19:40",
+      "remarks": "LOADING SLING",
       "equipment": "FL 1",
-      "activity_time": "00:48"
+      "activity_time": "00:15"
     },
     {
       "berth": "Berth 2",
@@ -42,9 +42,9 @@
       "progress": 0.675,
       "stockpile": 0,
       "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "00:48"
+      "activity_time": "00:55"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:48"
+      "activity_time": "00:55"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:48"
+      "activity_time": "00:55"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "15:20",
       "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "04:28"
+      "activity_time": "04:35"
     },
     {
       "berth": "Berth 8",
@@ -116,10 +116,10 @@
       "balance": 19000,
       "progress": 0,
       "stockpile": 0,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "19:40",
+      "remarks": "LOADING SLING",
       "equipment": "FL 2",
-      "activity_time": "00:48"
+      "activity_time": "00:15"
     },
     {
       "berth": "Berth 9",
@@ -146,10 +146,10 @@
       "balance": 25000,
       "progress": 0.375,
       "stockpile": 0,
-      "time": "19:00",
-      "remarks": "KY TOOLBOX",
+      "time": "19:40",
+      "remarks": "LOADING PORTLAND A1",
       "equipment": "0",
-      "activity_time": "00:48"
+      "activity_time": "00:15"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:48"
+      "activity_time": "19:55"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:48"
+      "activity_time": "19:55"
     },
     {
       "berth": "R3",
@@ -210,17 +210,17 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:48"
+      "activity_time": "19:55"
     }
   ],
   "foreign": {
     "berth": "Jetty",
-    "vessel": "LFG ACE",
-    "materials": "COAL",
-    "discharge": "100%",
+    "vessel": "-",
+    "materials": "-",
+    "discharge": "0%",
     "balance": "0%",
-    "progress": "100%",
-    "time": "0700H",
+    "progress": "0%",
+    "time": "00:00",
     "remarks": "0",
     "equip": "0",
     "activity_time": "00:00"
@@ -378,7 +378,7 @@
   "status": {
     "supervisor": "-",
     "checker": "Officer on Duty",
-    "pmc": "PELIMER, JOVIC",
+    "pmc": "BERNABE,A",
     "cranes": 0,
     "forklifts": 0,
     "stevedores": 0
