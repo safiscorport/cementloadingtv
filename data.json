@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:29:37+08:00",
+  "updated_at": "2026-12-30T19:48:41+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,25 +11,25 @@
       "balance": 40000,
       "progress": 0.3333333333333333,
       "stockpile": 14000,
-      "time": "17:12",
-      "remarks": "LOADING SLING S17",
-      "equipment": "CRANE3/FL19",
-      "activity_time": "00:17"
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
+      "equipment": "FL 1",
+      "activity_time": "00:48"
     },
     {
       "berth": "Berth 2",
-      "vessel": "INFINITY 8",
-      "voyage": 10,
-      "booking": 45000,
-      "dispatch": 38000,
-      "loaded": 38000,
-      "balance": 7000,
-      "progress": 0.8444444444444444,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
       "stockpile": 0,
-      "time": "16:07",
-      "remarks": "LOADING SLING S57",
+      "time": "00:00",
+      "remarks": "-",
       "equipment": "0",
-      "activity_time": "01:22"
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 3",
@@ -41,10 +41,10 @@
       "balance": 6500,
       "progress": 0.675,
       "stockpile": 0,
-      "time": "17:30",
-      "remarks": "WAITING MATERIAL",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "23:59"
+      "activity_time": "00:48"
     },
     {
       "berth": "Berth 4",
@@ -56,25 +56,25 @@
       "balance": 9000,
       "progress": 0.64,
       "stockpile": 0,
-      "time": "17:30",
+      "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "23:59"
+      "activity_time": "00:48"
     },
     {
       "berth": "Berth 5",
       "vessel": "LADY OF GOOD SUCCESS",
       "voyage": 3,
-      "booking": 0,
+      "booking": 20000,
       "dispatch": 0,
       "loaded": 0,
-      "balance": 0,
+      "balance": 20000,
       "progress": 0,
       "stockpile": 0,
-      "time": "17:30",
+      "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "23:59"
+      "activity_time": "00:48"
     },
     {
       "berth": "Berth 6",
@@ -93,48 +93,48 @@
     },
     {
       "berth": "Berth 7",
-      "vessel": "NIEVES",
-      "voyage": 9,
+      "vessel": "NAPOLI",
+      "voyage": 19,
       "booking": 26000,
-      "dispatch": 26000,
-      "loaded": 22000,
-      "balance": 4000,
-      "progress": 0.8461538461538461,
-      "stockpile": 4000,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 26000,
+      "progress": 0,
+      "stockpile": 0,
       "time": "15:20",
-      "remarks": "WAITING POUCH",
+      "remarks": "DOCKED & SECURED",
       "equipment": "0",
-      "activity_time": "02:09"
+      "activity_time": "04:28"
     },
     {
       "berth": "Berth 8",
-      "vessel": "JERLYN KAYLO",
-      "voyage": 2,
-      "booking": 25000,
-      "dispatch": 25000,
-      "loaded": 25000,
-      "balance": 0,
-      "progress": 1,
+      "vessel": "KATE",
+      "voyage": 1,
+      "booking": 19000,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 19000,
+      "progress": 0,
       "stockpile": 0,
-      "time": "15:08",
-      "remarks": "COMPLETE LOADING P9",
-      "equipment": "0",
-      "activity_time": "02:21"
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
+      "equipment": "FL 2",
+      "activity_time": "00:48"
     },
     {
       "berth": "Berth 9",
-      "vessel": "KRISTINE UNO",
-      "voyage": 2,
-      "booking": 29000,
-      "dispatch": 27850,
-      "loaded": 15850,
-      "balance": 13150,
-      "progress": 0.5465517241379311,
-      "stockpile": 12000,
-      "time": "17:10",
-      "remarks": "LOADING SLING S25",
-      "equipment": "CRANE4/FL1",
-      "activity_time": "00:19"
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
+      "stockpile": 0,
+      "time": "00:00",
+      "remarks": "-",
+      "equipment": "0",
+      "activity_time": "00:00"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 25000,
       "progress": 0.375,
       "stockpile": 0,
-      "time": "17:30",
-      "remarks": "WAITING MATERIAL",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "23:59"
+      "activity_time": "00:48"
     },
     {
       "berth": "Jetty",
@@ -168,12 +168,12 @@
     }
   ],
   "total": {
-    "booking": 270000,
-    "dispatch": 195350,
-    "loaded": 165350,
-    "balance": 104650,
-    "progress": 0.6575604185086944,
-    "stockpile": 30000
+    "booking": 210000,
+    "dispatch": 78500,
+    "loaded": 64500,
+    "balance": 145500,
+    "progress": 0.28904761904761905,
+    "stockpile": 14000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:29"
+      "activity_time": "19:48"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:29"
+      "activity_time": "19:48"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:29"
+      "activity_time": "19:48"
     }
   ],
   "foreign": {
@@ -242,7 +242,7 @@
       "hauler": "SAFISCOR",
       "august": 976525,
       "september": 607010,
-      "daily": 21000
+      "daily": "-"
     },
     {
       "hauler": "LAPU-LAPU",
@@ -254,13 +254,13 @@
       "hauler": "BADIE",
       "august": 47130,
       "september": 59000,
-      "daily": 4000
+      "daily": "-"
     },
     {
       "hauler": "PTMS",
       "august": 290955,
       "september": 252370,
-      "daily": 6000
+      "daily": "-"
     },
     {
       "hauler": "UCES",
@@ -356,7 +356,7 @@
     },
     {
       "client": "SAFISCOR",
-      "volume": 20000
+      "volume": 8000
     },
     {
       "client": "LAPU-LAPU",
@@ -368,7 +368,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 7000
+      "volume": 3000
     },
     {
       "client": "UCES",
