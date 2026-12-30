@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-30T20:00:04+08:00",
+  "updated_at": "2026-12-30T20:56:36+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "SF JOURNEY",
       "voyage": 6,
       "booking": 60000,
-      "dispatch": 34000,
+      "dispatch": 35000,
       "loaded": 20000,
       "balance": 40000,
       "progress": 0.3333333333333333,
-      "stockpile": 14000,
+      "stockpile": 15000,
       "time": "19:40",
       "remarks": "LOADING SLING",
-      "equipment": "FL 1",
-      "activity_time": "00:19"
+      "equipment": "CRANE4/FL1",
+      "activity_time": "01:16"
     },
     {
       "berth": "Berth 2",
@@ -44,22 +44,22 @@
       "time": "19:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "00:59"
+      "activity_time": "01:56"
     },
     {
       "berth": "Berth 4",
       "vessel": "LADY OF REMEDY",
       "voyage": 15,
       "booking": 25000,
-      "dispatch": 16000,
+      "dispatch": 17000,
       "loaded": 16000,
       "balance": 9000,
       "progress": 0.64,
-      "stockpile": 0,
+      "stockpile": 1000,
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:59"
+      "activity_time": "01:56"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIAL",
       "equipment": "0",
-      "activity_time": "00:59"
+      "activity_time": "01:56"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "19:00",
       "remarks": "WAITING BADIE TRUCKING",
       "equipment": "0",
-      "activity_time": "00:59"
+      "activity_time": "01:56"
     },
     {
       "berth": "Berth 8",
@@ -118,8 +118,8 @@
       "stockpile": 0,
       "time": "19:40",
       "remarks": "LOADING SLING",
-      "equipment": "FL 2",
-      "activity_time": "00:19"
+      "equipment": "FL 3",
+      "activity_time": "01:16"
     },
     {
       "berth": "Berth 9",
@@ -149,7 +149,7 @@
       "time": "19:40",
       "remarks": "LOADING PORTLAND A1",
       "equipment": "0",
-      "activity_time": "00:19"
+      "activity_time": "01:16"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 210000,
-    "dispatch": 78500,
+    "dispatch": 80500,
     "loaded": 64500,
     "balance": 145500,
     "progress": 0.28904761904761905,
-    "stockpile": 14000
+    "stockpile": 16000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:59"
+      "activity_time": "20:56"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:59"
+      "activity_time": "20:56"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "19:59"
+      "activity_time": "20:56"
     }
   ],
   "foreign": {
