@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-30T20:56:36+08:00",
+  "updated_at": "2026-12-31T16:12:46+08:00",
   "berths": [
     {
       "berth": "Berth 1",
       "vessel": "SF JOURNEY",
       "voyage": 6,
       "booking": 60000,
-      "dispatch": 35000,
-      "loaded": 20000,
-      "balance": 40000,
-      "progress": 0.3333333333333333,
-      "stockpile": 15000,
-      "time": "19:40",
-      "remarks": "LOADING SLING",
+      "dispatch": 55000,
+      "loaded": 43000,
+      "balance": 17000,
+      "progress": 0.7166666666666667,
+      "stockpile": 12000,
+      "time": "10:01",
+      "remarks": "COMPLETE LOADING S53",
       "equipment": "CRANE4/FL1",
-      "activity_time": "01:16"
+      "activity_time": "06:11"
     },
     {
       "berth": "Berth 2",
@@ -36,30 +36,30 @@
       "vessel": "STAR SOGOD",
       "voyage": 16,
       "booking": 20000,
-      "dispatch": 13500,
-      "loaded": 13500,
-      "balance": 6500,
-      "progress": 0.675,
+      "dispatch": 14500,
+      "loaded": 14500,
+      "balance": 5500,
+      "progress": 0.725,
       "stockpile": 0,
-      "time": "19:00",
-      "remarks": "WAITING SHORECRANE ASSIST",
+      "time": "10:42",
+      "remarks": "LOADING SLING A1",
       "equipment": "0",
-      "activity_time": "01:56"
+      "activity_time": "05:30"
     },
     {
       "berth": "Berth 4",
       "vessel": "LADY OF REMEDY",
       "voyage": 15,
       "booking": 25000,
-      "dispatch": 17000,
-      "loaded": 16000,
-      "balance": 9000,
-      "progress": 0.64,
-      "stockpile": 1000,
-      "time": "19:00",
-      "remarks": "WAITING MATERIAL",
+      "dispatch": 18000,
+      "loaded": 18000,
+      "balance": 7000,
+      "progress": 0.72,
+      "stockpile": 0,
+      "time": "08:36",
+      "remarks": "LOADING SLING S39",
       "equipment": "0",
-      "activity_time": "01:56"
+      "activity_time": "07:36"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": 20000,
       "progress": 0,
       "stockpile": 0,
-      "time": "19:00",
-      "remarks": "WAITING MATERIAL",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:56"
+      "activity_time": "09:12"
     },
     {
       "berth": "Berth 6",
@@ -96,30 +96,30 @@
       "vessel": "NAPOLI",
       "voyage": 19,
       "booking": 26000,
-      "dispatch": 0,
-      "loaded": 0,
-      "balance": 26000,
-      "progress": 0,
+      "dispatch": 1000,
+      "loaded": 1000,
+      "balance": 25000,
+      "progress": 0.038461538461538464,
       "stockpile": 0,
-      "time": "19:00",
-      "remarks": "WAITING BADIE TRUCKING",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:56"
+      "activity_time": "09:12"
     },
     {
       "berth": "Berth 8",
       "vessel": "KATE",
       "voyage": 1,
       "booking": 19000,
-      "dispatch": 0,
-      "loaded": 0,
-      "balance": 19000,
-      "progress": 0,
+      "dispatch": 9000,
+      "loaded": 9000,
+      "balance": 10000,
+      "progress": 0.47368421052631576,
       "stockpile": 0,
-      "time": "19:40",
-      "remarks": "LOADING SLING",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "FL 3",
-      "activity_time": "01:16"
+      "activity_time": "09:12"
     },
     {
       "berth": "Berth 9",
@@ -141,15 +141,15 @@
       "vessel": "QUEEN CAROLYN",
       "voyage": 14,
       "booking": 40000,
-      "dispatch": 15000,
-      "loaded": 15000,
-      "balance": 25000,
-      "progress": 0.375,
-      "stockpile": 0,
-      "time": "19:40",
-      "remarks": "LOADING PORTLAND A1",
+      "dispatch": 19000,
+      "loaded": 17000,
+      "balance": 23000,
+      "progress": 0.425,
+      "stockpile": 2000,
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:16"
+      "activity_time": "09:12"
     },
     {
       "berth": "Jetty",
@@ -161,19 +161,19 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "00:00",
-      "remarks": "-",
+      "time": "07:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "00:00"
+      "activity_time": "09:12"
     }
   ],
   "total": {
     "booking": 210000,
-    "dispatch": 80500,
-    "loaded": 64500,
-    "balance": 145500,
-    "progress": 0.28904761904761905,
-    "stockpile": 16000
+    "dispatch": 116500,
+    "loaded": 102500,
+    "balance": 107500,
+    "progress": 0.44268748795064583,
+    "stockpile": 14000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "20:56"
+      "activity_time": "16:12"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "20:56"
+      "activity_time": "16:12"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "20:56"
+      "activity_time": "16:12"
     }
   ],
   "foreign": {
@@ -356,7 +356,7 @@
     },
     {
       "client": "SAFISCOR",
-      "volume": 8000
+      "volume": 7000
     },
     {
       "client": "LAPU-LAPU",
@@ -368,7 +368,7 @@
     },
     {
       "client": "PTMS",
-      "volume": 3000
+      "volume": 2000
     },
     {
       "client": "UCES",
