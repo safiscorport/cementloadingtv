@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:07:37+08:00",
+  "updated_at": "2027-01-02T14:00:15+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "09:00",
+      "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "02:29"
     },
     {
       "berth": "Berth 2",
@@ -36,45 +36,45 @@
       "vessel": "STAR SOGOD",
       "voyage": 16,
       "booking": 20000,
-      "dispatch": 14500,
-      "loaded": 14500,
-      "balance": 5500,
-      "progress": 0.725,
-      "stockpile": 0,
+      "dispatch": 16000,
+      "loaded": 15500,
+      "balance": 4500,
+      "progress": 0.775,
+      "stockpile": 500,
       "time": "09:00",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "04:59"
     },
     {
       "berth": "Berth 4",
       "vessel": "LADY OF REMEDY",
       "voyage": 15,
       "booking": 25000,
-      "dispatch": 18000,
+      "dispatch": 20000,
       "loaded": 18000,
       "balance": 7000,
       "progress": 0.72,
-      "stockpile": 0,
-      "time": "09:00",
+      "stockpile": 2000,
+      "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "02:29"
     },
     {
       "berth": "Berth 5",
-      "vessel": "LADY OF GOOD SUCCESS",
-      "voyage": 3,
-      "booking": 20000,
-      "dispatch": 0,
+      "vessel": "EFG 8",
+      "voyage": 10,
+      "booking": 0,
+      "dispatch": 1350,
       "loaded": 0,
-      "balance": 20000,
+      "balance": 0,
       "progress": 0,
-      "stockpile": 0,
-      "time": "09:00",
+      "stockpile": 1350,
+      "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "02:29"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 25000,
       "progress": 0.038461538461538464,
       "stockpile": 0,
-      "time": "09:00",
+      "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "02:29"
     },
     {
       "berth": "Berth 8",
@@ -123,14 +123,14 @@
     },
     {
       "berth": "Berth 9",
-      "vessel": "VACANT",
-      "voyage": "-",
-      "booking": 0,
-      "dispatch": 0,
+      "vessel": "LADY OF GOOD SUCCESS",
+      "voyage": 3,
+      "booking": 20000,
+      "dispatch": 2000,
       "loaded": 0,
-      "balance": 0,
+      "balance": 20000,
       "progress": 0,
-      "stockpile": 0,
+      "stockpile": 2000,
       "time": "00:00",
       "remarks": "-",
       "equipment": "0",
@@ -141,15 +141,15 @@
       "vessel": "QUEEN CAROLYN",
       "voyage": 14,
       "booking": 40000,
-      "dispatch": 19000,
+      "dispatch": 27000,
       "loaded": 17000,
       "balance": 23000,
       "progress": 0.425,
-      "stockpile": 2000,
-      "time": "09:00",
+      "stockpile": 10000,
+      "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:07"
+      "activity_time": "02:29"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 131000,
-    "dispatch": 52500,
-    "loaded": 50500,
-    "balance": 80500,
-    "progress": 0.38169230769230766,
-    "stockpile": 2000
+    "dispatch": 67350,
+    "loaded": 51500,
+    "balance": 79500,
+    "progress": 0.39169230769230773,
+    "stockpile": 15850
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:07"
+      "activity_time": "13:59"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:07"
+      "activity_time": "13:59"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "09:07"
+      "activity_time": "13:59"
     }
   ],
   "foreign": {
