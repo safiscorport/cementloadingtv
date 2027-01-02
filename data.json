@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:38:03+08:00",
+  "updated_at": "2027-01-02T17:39:15+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "06:07"
+      "activity_time": "06:08"
     },
     {
       "berth": "Berth 2",
@@ -44,7 +44,7 @@
       "time": "15:00",
       "remarks": "COMPLETE LOAD P15",
       "equipment": "0",
-      "activity_time": "02:37"
+      "activity_time": "02:38"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 6000,
       "progress": 0.76,
       "stockpile": 2000,
-      "time": "11:30",
-      "remarks": "WAITING MATERIALS",
+      "time": "15:43",
+      "remarks": "LOADING SLING P11",
       "equipment": "0",
-      "activity_time": "06:07"
+      "activity_time": "01:55"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": -1350,
       "progress": 0,
       "stockpile": 0,
-      "time": "11:30",
-      "remarks": "WAITING MATERIALS",
+      "time": "16:46",
+      "remarks": "LOADING SLING P15",
       "equipment": "0",
-      "activity_time": "06:07"
+      "activity_time": "00:52"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "06:07"
+      "activity_time": "06:08"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "06:07"
+      "activity_time": "06:08"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "16:33",
       "remarks": "LOADING SLING S9",
       "equipment": "0",
-      "activity_time": "01:04"
+      "activity_time": "01:05"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:37"
+      "activity_time": "17:38"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:37"
+      "activity_time": "17:38"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:37"
+      "activity_time": "17:38"
     }
   ],
   "foreign": {
