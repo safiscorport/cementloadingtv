@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:00:15+08:00",
+  "updated_at": "2027-01-02T14:37:43+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:29"
+      "activity_time": "03:07"
     },
     {
       "berth": "Berth 2",
@@ -41,10 +41,10 @@
       "balance": 4500,
       "progress": 0.775,
       "stockpile": 500,
-      "time": "09:00",
-      "remarks": "WAITING MATERIALS",
+      "time": "10:05",
+      "remarks": "LOADING SLING A1",
       "equipment": "0",
-      "activity_time": "04:59"
+      "activity_time": "04:32"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:29"
+      "activity_time": "03:07"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:29"
+      "activity_time": "03:07"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:29"
+      "activity_time": "03:07"
     },
     {
       "berth": "Berth 8",
@@ -126,11 +126,11 @@
       "vessel": "LADY OF GOOD SUCCESS",
       "voyage": 3,
       "booking": 20000,
-      "dispatch": 2000,
+      "dispatch": 4000,
       "loaded": 0,
       "balance": 20000,
       "progress": 0,
-      "stockpile": 2000,
+      "stockpile": 4000,
       "time": "00:00",
       "remarks": "-",
       "equipment": "0",
@@ -149,7 +149,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:29"
+      "activity_time": "03:07"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 131000,
-    "dispatch": 67350,
+    "dispatch": 69350,
     "loaded": 51500,
     "balance": 79500,
     "progress": 0.39169230769230773,
-    "stockpile": 15850
+    "stockpile": 17850
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:59"
+      "activity_time": "14:37"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:59"
+      "activity_time": "14:37"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "13:59"
+      "activity_time": "14:37"
     }
   ],
   "foreign": {
