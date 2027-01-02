@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T21:44:26+08:00",
+  "updated_at": "2027-01-02T23:44:45+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:44"
+      "activity_time": "04:44"
     },
     {
       "berth": "Berth 2",
@@ -44,7 +44,7 @@
       "time": "15:00",
       "remarks": "COMPLETE LOAD P15",
       "equipment": "0",
-      "activity_time": "06:44"
+      "activity_time": "08:44"
     },
     {
       "berth": "Berth 4",
@@ -59,7 +59,7 @@
       "time": "19:00",
       "remarks": "WAITING SHOERCRANE ASSIST",
       "equipment": "0",
-      "activity_time": "02:44"
+      "activity_time": "04:44"
     },
     {
       "berth": "Berth 5",
@@ -74,7 +74,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:44"
+      "activity_time": "04:44"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "19:00",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "02:44"
+      "activity_time": "04:44"
     },
     {
       "berth": "Berth 8",
@@ -126,30 +126,30 @@
       "vessel": "LADY OF GOOD SUCCESS",
       "voyage": 3,
       "booking": 20000,
-      "dispatch": 9000,
+      "dispatch": 10000,
       "loaded": 0,
       "balance": 20000,
       "progress": 0,
-      "stockpile": 9000,
+      "stockpile": 10000,
       "time": "19:00",
       "remarks": "WAITING SHORECRANE ASSIST",
       "equipment": "0",
-      "activity_time": "02:44"
+      "activity_time": "04:44"
     },
     {
       "berth": "Berth 10",
       "vessel": "QUEEN CAROLYN",
       "voyage": 14,
       "booking": 40000,
-      "dispatch": 30000,
-      "loaded": 23000,
-      "balance": 17000,
-      "progress": 0.575,
-      "stockpile": 7000,
-      "time": "20:05",
-      "remarks": "LOADING PORTLAND S33",
+      "dispatch": 31000,
+      "loaded": 35000,
+      "balance": 5000,
+      "progress": 0.875,
+      "stockpile": -4000,
+      "time": "21:19",
+      "remarks": "LOADINGTONNER S39",
       "equipment": "0",
-      "activity_time": "01:39"
+      "activity_time": "02:25"
     },
     {
       "berth": "Jetty",
@@ -169,11 +169,11 @@
   ],
   "total": {
     "booking": 131000,
-    "dispatch": 79350,
-    "loaded": 61350,
-    "balance": 69650,
-    "progress": 0.44469230769230766,
-    "stockpile": 18000
+    "dispatch": 81350,
+    "loaded": 73350,
+    "balance": 57650,
+    "progress": 0.5046923076923078,
+    "stockpile": 8000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:44"
+      "activity_time": "23:44"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:44"
+      "activity_time": "23:44"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "21:44"
+      "activity_time": "23:44"
     }
   ],
   "foreign": {
