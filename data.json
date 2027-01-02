@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:55:56+08:00",
+  "updated_at": "2027-01-02T17:38:03+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -14,7 +14,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "05:25"
+      "activity_time": "06:07"
     },
     {
       "berth": "Berth 2",
@@ -44,7 +44,7 @@
       "time": "15:00",
       "remarks": "COMPLETE LOAD P15",
       "equipment": "0",
-      "activity_time": "01:55"
+      "activity_time": "02:37"
     },
     {
       "berth": "Berth 4",
@@ -52,14 +52,14 @@
       "voyage": 15,
       "booking": 25000,
       "dispatch": 21000,
-      "loaded": 18000,
-      "balance": 7000,
-      "progress": 0.72,
-      "stockpile": 3000,
+      "loaded": 19000,
+      "balance": 6000,
+      "progress": 0.76,
+      "stockpile": 2000,
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "05:25"
+      "activity_time": "06:07"
     },
     {
       "berth": "Berth 5",
@@ -67,14 +67,14 @@
       "voyage": 10,
       "booking": 0,
       "dispatch": 1350,
-      "loaded": 0,
-      "balance": 0,
+      "loaded": 1350,
+      "balance": -1350,
       "progress": 0,
-      "stockpile": 1350,
+      "stockpile": 0,
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "05:25"
+      "activity_time": "06:07"
     },
     {
       "berth": "Berth 6",
@@ -104,7 +104,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "05:25"
+      "activity_time": "06:07"
     },
     {
       "berth": "Berth 8",
@@ -134,7 +134,7 @@
       "time": "11:30",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "05:25"
+      "activity_time": "06:07"
     },
     {
       "berth": "Berth 10",
@@ -149,7 +149,7 @@
       "time": "16:33",
       "remarks": "LOADING SLING S9",
       "equipment": "0",
-      "activity_time": "00:22"
+      "activity_time": "01:04"
     },
     {
       "berth": "Jetty",
@@ -170,10 +170,10 @@
   "total": {
     "booking": 131000,
     "dispatch": 72350,
-    "loaded": 58000,
-    "balance": 73000,
-    "progress": 0.4316923076923077,
-    "stockpile": 14350
+    "loaded": 60350,
+    "balance": 70650,
+    "progress": 0.4396923076923077,
+    "stockpile": 12000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:55"
+      "activity_time": "17:37"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:55"
+      "activity_time": "17:37"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:55"
+      "activity_time": "17:37"
     }
   ],
   "foreign": {
