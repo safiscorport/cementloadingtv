@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:39:15+08:00",
+  "updated_at": "2027-01-02T19:28:05+08:00",
   "berths": [
     {
       "berth": "Berth 1",
@@ -11,10 +11,10 @@
       "balance": 0,
       "progress": 0,
       "stockpile": 0,
-      "time": "11:30",
+      "time": "19:00",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "06:08"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 2",
@@ -44,7 +44,7 @@
       "time": "15:00",
       "remarks": "COMPLETE LOAD P15",
       "equipment": "0",
-      "activity_time": "02:38"
+      "activity_time": "04:27"
     },
     {
       "berth": "Berth 4",
@@ -56,10 +56,10 @@
       "balance": 6000,
       "progress": 0.76,
       "stockpile": 2000,
-      "time": "15:43",
-      "remarks": "LOADING SLING P11",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:55"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 5",
@@ -71,10 +71,10 @@
       "balance": -1350,
       "progress": 0,
       "stockpile": 0,
-      "time": "16:46",
-      "remarks": "LOADING SLING P15",
+      "time": "19:00",
+      "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "00:52"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 6",
@@ -101,10 +101,10 @@
       "balance": 25000,
       "progress": 0.038461538461538464,
       "stockpile": 0,
-      "time": "11:30",
+      "time": "19:00",
       "remarks": "WAITING MATERIALS",
       "equipment": "0",
-      "activity_time": "06:08"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 8",
@@ -131,10 +131,10 @@
       "balance": 20000,
       "progress": 0,
       "stockpile": 4000,
-      "time": "11:30",
-      "remarks": "WAITING MATERIALS",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "06:08"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 10",
@@ -146,10 +146,10 @@
       "balance": 18000,
       "progress": 0.55,
       "stockpile": 6000,
-      "time": "16:33",
-      "remarks": "LOADING SLING S9",
+      "time": "19:00",
+      "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "01:05"
+      "activity_time": "00:27"
     },
     {
       "berth": "Jetty",
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:38"
+      "activity_time": "19:27"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:38"
+      "activity_time": "19:27"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "17:38"
+      "activity_time": "19:27"
     }
   ],
   "foreign": {
