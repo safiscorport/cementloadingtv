@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-02T07:49:49+08:00",
+  "updated_at": "2027-01-02T09:03:42+08:00",
   "berths": [
     {
       "berth": "Berth 1",
-      "vessel": "SF JOURNEY",
-      "voyage": 6,
-      "booking": 60000,
-      "dispatch": 55000,
-      "loaded": 43000,
-      "balance": 17000,
-      "progress": 0.7166666666666667,
-      "stockpile": 12000,
+      "vessel": "SF BEACON",
+      "voyage": 1,
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
+      "stockpile": 0,
       "time": "10:01",
-      "remarks": "COMPLETE LOADING S53",
-      "equipment": "CRANE4/FL1",
-      "activity_time": "06:11"
+      "remarks": "SF BEACON",
+      "equipment": "0",
+      "activity_time": "23:02"
     },
     {
       "berth": "Berth 2",
@@ -42,9 +42,9 @@
       "progress": 0.725,
       "stockpile": 0,
       "time": "10:42",
-      "remarks": "LOADING SLING A1",
+      "remarks": "STAR SOGOD",
       "equipment": "0",
-      "activity_time": "05:30"
+      "activity_time": "22:21"
     },
     {
       "berth": "Berth 4",
@@ -57,9 +57,9 @@
       "progress": 0.72,
       "stockpile": 0,
       "time": "08:36",
-      "remarks": "LOADING SLING S39",
+      "remarks": "LADY OF REMEDY",
       "equipment": "0",
-      "activity_time": "07:36"
+      "activity_time": "00:27"
     },
     {
       "berth": "Berth 5",
@@ -72,9 +72,9 @@
       "progress": 0,
       "stockpile": 0,
       "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "remarks": "LADY OF GOOD SUCCESS",
       "equipment": "0",
-      "activity_time": "09:12"
+      "activity_time": "02:03"
     },
     {
       "berth": "Berth 6",
@@ -102,24 +102,24 @@
       "progress": 0.038461538461538464,
       "stockpile": 0,
       "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "remarks": "NAPOLI",
       "equipment": "0",
-      "activity_time": "09:12"
+      "activity_time": "02:03"
     },
     {
       "berth": "Berth 8",
-      "vessel": "KATE",
-      "voyage": 1,
-      "booking": 19000,
-      "dispatch": 9000,
-      "loaded": 9000,
-      "balance": 10000,
-      "progress": 0.47368421052631576,
+      "vessel": "VACANT",
+      "voyage": "-",
+      "booking": 0,
+      "dispatch": 0,
+      "loaded": 0,
+      "balance": 0,
+      "progress": 0,
       "stockpile": 0,
       "time": "07:00",
-      "remarks": "KY TOOLBOX",
-      "equipment": "FL 3",
-      "activity_time": "09:12"
+      "remarks": "KATE",
+      "equipment": "0",
+      "activity_time": "02:03"
     },
     {
       "berth": "Berth 9",
@@ -147,9 +147,9 @@
       "progress": 0.425,
       "stockpile": 2000,
       "time": "07:00",
-      "remarks": "KY TOOLBOX",
+      "remarks": "QUEEN CAROLYN",
       "equipment": "0",
-      "activity_time": "09:12"
+      "activity_time": "02:03"
     },
     {
       "berth": "Jetty",
@@ -164,16 +164,16 @@
       "time": "07:00",
       "remarks": "KY TOOLBOX",
       "equipment": "0",
-      "activity_time": "09:12"
+      "activity_time": "02:03"
     }
   ],
   "total": {
-    "booking": 210000,
-    "dispatch": 116500,
-    "loaded": 102500,
-    "balance": 107500,
-    "progress": 0.44268748795064583,
-    "stockpile": 14000
+    "booking": 131000,
+    "dispatch": 52500,
+    "loaded": 50500,
+    "balance": 80500,
+    "progress": 0.38169230769230766,
+    "stockpile": 2000
   },
   "alpha": [
     {
@@ -186,7 +186,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:12"
+      "activity_time": "09:03"
     },
     {
       "berth": "R2",
@@ -198,7 +198,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:12"
+      "activity_time": "09:03"
     },
     {
       "berth": "R3",
@@ -210,7 +210,7 @@
       "time": "00:00",
       "remarks": "0",
       "equip": "0",
-      "activity_time": "16:12"
+      "activity_time": "09:03"
     }
   ],
   "foreign": {
@@ -240,8 +240,8 @@
     },
     {
       "hauler": "SAFISCOR",
-      "august": 976525,
-      "september": 607010,
+      "august": 607010,
+      "september": "-",
       "daily": "-"
     },
     {
@@ -252,20 +252,20 @@
     },
     {
       "hauler": "BADIE",
-      "august": 47130,
-      "september": 59000,
+      "august": 59000,
+      "september": "-",
       "daily": "-"
     },
     {
       "hauler": "PTMS",
-      "august": 290955,
-      "september": 252370,
+      "august": 252370,
+      "september": "-",
       "daily": "-"
     },
     {
       "hauler": "UCES",
-      "august": 10080,
-      "september": 1000,
+      "august": 1000,
+      "september": "-",
       "daily": "-"
     }
   ],
@@ -356,7 +356,7 @@
     },
     {
       "client": "SAFISCOR",
-      "volume": 7000
+      "volume": "-"
     },
     {
       "client": "LAPU-LAPU",
@@ -364,11 +364,11 @@
     },
     {
       "client": "BADIE",
-      "volume": 1000
+      "volume": "-"
     },
     {
       "client": "PTMS",
-      "volume": 2000
+      "volume": "-"
     },
     {
       "client": "UCES",
